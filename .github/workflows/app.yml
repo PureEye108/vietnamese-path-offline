@@ -1,0 +1,68 @@
+name: app
+on:
+  push:
+    branches: [app]
+permissions:
+  contents: write
+concurrency: { group: app, cancel-in-progress: true }
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir windows/packs; copy packs/*.bin windows/packs/
+          cd windows; cargo build --release; mkdir out; copy target/release/vietnamese-path.exe "out/Vietnamese-Path.exe"
+          $v = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"; if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          & $iscc "/DV=$v" setup.iss; if ($LASTEXITCODE) { exit 1 }
+          dir out
+      - uses: actions/upload-artifact@v4
+        with: { name: windows, path: windows/out/*.exe }
+      - run: |
+          pip install websocket-client
+          python test/app_test.py windows shots windows/out/Vietnamese-Path.exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-windows, path: shots }
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          pip install websocket-client
+          mkdir -p site keys; tar xzf site.tar.gz -C site
+          echo testtest > keys/password.txt; keytool -genkeypair -keystore keys/vietnamese-path.jks -alias vietnamesepath -keyalg RSA -validity 100 -dname CN=test -storepass testtest -keypass testtest
+          sed -i 's/<application /<application android:debuggable="true" /' android/AndroidManifest.xml
+          ANDROID=$ANDROID_HOME KEYS=$PWD/keys SITE=$PWD/site PACKS=$PWD/packs bash android/build.sh 0.0.1 1
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          script: |
+            adb install android/build/Vietnamese-Path.apk
+            python test/app_test.py android shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-android, path: shots }
+  report:
+    needs: [windows, android]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          v=$(grep -m1 '^version' windows/Cargo.toml | cut -d'"' -f2); sha=$(git rev-parse HEAD)
+          if [ "${{ needs.windows.result }}" = success ] && [ "${{ needs.android.result }}" = success ] && [ -f release/Vietnamese-Path.apk ] && ! gh release view "v$v" >/dev/null 2>&1; then
+            cp release/Vietnamese-Path.apk got/windows/; gh release create "v$v" got/windows/* --target "$sha" --title "Vietnamese Path $v" --notes-file release/notes.md; fi
+          mkdir r; echo "{\"sha\":\"$sha\",\"windows\":\"${{ needs.windows.result }}\",\"android\":\"${{ needs.android.result }}\",\"time\":\"$(date -u +%FT%TZ)\"}" > r/report.json
+          cp -r got/test-windows r/windows 2>/dev/null || true; cp -r got/test-android r/android 2>/dev/null || true
+          cd r; git init -q -b app-test; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "test of $sha"; git push -q --force "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}.git" app-test
