@@ -1,0 +1,187 @@
+name: app
+on:
+  push:
+    branches: [app]
+permissions:
+  contents: write
+concurrency: { group: app, cancel-in-progress: true }
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir windows/packs; copy packs/*.bin windows/packs/
+          cd windows; cargo build --release; mkdir out; copy target/release/vietnamese-path.exe "out/Vietnamese-Path.exe"
+          $v = (Select-String -Path Cargo.toml -Pattern '^version = "(.+)"').Matches[0].Groups[1].Value
+          $iscc = "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"; if (-not (Test-Path $iscc)) { choco install innosetup -y --no-progress | Out-Null }
+          & $iscc "/DV=$v" setup.iss; if ($LASTEXITCODE) { exit 1 }
+          dir out
+      - uses: actions/upload-artifact@v4
+        with: { name: windows, path: windows/out/*.exe }
+      - run: |
+          pip install websocket-client
+          python test/app_test.py windows shots windows/out/Vietnamese-Path.exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-windows, path: shots }
+  linux:         # not older: on Ubuntu 22.04 (GStreamer 1.20, WebKitGTK 2.50) the web process died after a saved film in 12 of 15 tries, on 24.04 never (1 Jan 2027)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash linux/ci.sh build
+      - uses: actions/upload-artifact@v4
+        with: { name: linux, path: out/*.deb }
+      - uses: actions/upload-artifact@v4
+        with: { name: linux-test-program, path: vnp-test }
+      - run: bash linux/ci.sh test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-linux, path: shots }
+  linux2:       # the same few steps many times, does the page always answer?
+    needs: [linux]
+    if: always() && needs.linux.result != 'skipped'
+    strategy:
+      fail-fast: false
+      matrix: { os: [ubuntu-24.04] }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: linux-test-program }
+      - run: bash linux/ci.sh loop
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "test-loop-${{ matrix.os }}", path: shots }
+  mac:          # GitHub often has no free Mac and gives up after 15 minutes ("abandoned"): then the same again on another kind of Mac
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac/ci.sh build
+      - uses: actions/upload-artifact@v4
+        with: { name: mac, path: out/*.dmg, overwrite: true }
+      - run: bash mac/ci.sh test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-mac, path: shots, overwrite: true }
+  mac2:
+    needs: [mac]
+    if: always() && needs.mac.result != 'success' && needs.mac.result != 'failure'
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac/ci.sh build
+      - uses: actions/upload-artifact@v4
+        with: { name: mac, path: out/*.dmg, overwrite: true }
+      - run: bash mac/ci.sh test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-mac, path: shots, overwrite: true }
+  mac3:
+    needs: [mac, mac2]
+    if: always() && needs.mac.result != 'success' && needs.mac.result != 'failure' && needs.mac2.result != 'success' && needs.mac2.result != 'failure'
+    runs-on: macos-15-intel
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac/ci.sh build
+      - uses: actions/upload-artifact@v4
+        with: { name: mac, path: out/*.dmg, overwrite: true }
+      - run: bash mac/ci.sh test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-mac, path: shots, overwrite: true }
+  mac4:
+    needs: [mac, mac2, mac3]
+    if: always() && needs.mac.result != 'success' && needs.mac.result != 'failure' && needs.mac2.result != 'success' && needs.mac2.result != 'failure' && needs.mac3.result != 'success' && needs.mac3.result != 'failure'
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac/ci.sh build
+      - uses: actions/upload-artifact@v4
+        with: { name: mac, path: out/*.dmg, overwrite: true }
+      - run: bash mac/ci.sh test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-mac, path: shots, overwrite: true }
+  mac5:
+    needs: [mac, mac2, mac3, mac4]
+    if: always() && needs.mac.result != 'success' && needs.mac.result != 'failure' && needs.mac2.result != 'success' && needs.mac2.result != 'failure' && needs.mac3.result != 'success' && needs.mac3.result != 'failure' && needs.mac4.result != 'success' && needs.mac4.result != 'failure'
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash mac/ci.sh build
+      - uses: actions/upload-artifact@v4
+        with: { name: mac, path: out/*.dmg, overwrite: true }
+      - run: bash mac/ci.sh test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: test-mac, path: shots, overwrite: true }
+  android:
+    # several imitated phones, because one of them sometimes disappears in the middle of the test (30 and 31 Dec 2026). test/verdict.py decides: one must pass everything, and no phone may show a fault of the app
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: a34-plain, api: 34, target: default, cores: 4, ram: 4096M, more: "-feature -HardwareDecoder" }
+          - { name: a34-google, api: 34, target: google_apis, cores: 2, ram: 3072M, more: "" }
+          - { name: a33, api: 33, target: google_apis, cores: 3, ram: 3072M, more: "" }
+          - { name: a35, api: 35, target: google_apis, cores: 4, ram: 4096M, more: "" }
+          # the imitator itself (version 37.3.10) stops about every second time, so some of them twice and with another way of drawing
+          - { name: a33-b, api: 33, target: google_apis, cores: 4, ram: 4096M, more: "-feature -HardwareDecoder" }
+          - { name: a33-c, api: 33, target: google_apis, cores: 3, ram: 3072M, more: "-gpu swangle_indirect" }
+          - { name: a35-b, api: 35, target: google_apis, cores: 3, ram: 4096M, more: "-feature -HardwareDecoder" }
+          - { name: a35-c, api: 35, target: google_apis, cores: 4, ram: 4096M, more: "-gpu swangle_indirect" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules; sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          pip install websocket-client
+          mkdir -p site keys; tar xzf site.tar.gz -C site
+          echo testtest > keys/password.txt; keytool -genkeypair -keystore keys/vietnamese-path.jks -alias vietnamesepath -keyalg RSA -validity 100 -dname CN=test -storepass testtest -keypass testtest
+          sed -i 's/<application /<application android:debuggable="true" /' android/AndroidManifest.xml
+          ANDROID=$ANDROID_HOME KEYS=$PWD/keys SITE=$PWD/site PACKS=$PWD/packs bash android/build.sh 0.0.1 1
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          target: ${{ matrix.target }}
+          arch: x86_64
+          profile: pixel_6
+          cores: ${{ matrix.cores }}
+          ram-size: ${{ matrix.ram }}
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none ${{ matrix.more }}
+          script: |
+            adb install android/build/Vietnamese-Path.apk
+            python test/app_test.py android shots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "test-android-${{ matrix.name }}", path: shots }
+  report:
+    needs: [windows, linux, linux2, mac, mac2, mac3, mac4, mac5, android]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: got }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          v=$(grep -m1 '^version' windows/Cargo.toml | cut -d'"' -f2); sha=$(git rev-parse HEAD)
+          M="${{ needs.mac.result }} ${{ needs.mac2.result }} ${{ needs.mac3.result }} ${{ needs.mac4.result }} ${{ needs.mac5.result }}"; case "$M" in *success*) m=success;; *failure*) m=failure;; *) m="no free Mac";; esac
+          a=$(python3 test/verdict.py got); echo "android: $a"
+          if [ "${{ needs.windows.result }}${{ needs.linux.result }}${{ needs.linux2.result }}$m" = successsuccesssuccesssuccess ] && [ "$a" = success ] && [ -f release/Vietnamese-Path.apk ] && ! gh release view "v$v" >/dev/null 2>&1; then
+            cp release/Vietnamese-Path.apk got/linux/*.deb got/mac/*.dmg got/windows/; gh release create "v$v" got/windows/* --target "$sha" --title "Vietnamese Path $v" --notes-file release/notes.md; fi
+          mkdir r; echo "{\"sha\":\"$sha\",\"windows\":\"${{ needs.windows.result }}\",\"linux\":\"${{ needs.linux.result }}\",\"linux_loop\":\"${{ needs.linux2.result }}\",\"mac\":\"$m\",\"macs\":\"$M\",\"android\":\"$a\",\"time\":\"$(date -u +%FT%TZ)\"}" > r/report.json
+          for k in windows linux mac loop-ubuntu-24.04; do cp -r got/test-$k r/$k 2>/dev/null || true; done; rm -rf r/*/box; cp -r got/best r/android 2>/dev/null || true; for d in got/test-android-*; do n=$(basename $d); mkdir -p r/$n; cp $d/*.json $d/*.txt r/$n/ 2>/dev/null || true; done; cp got/verdict.txt r/ 2>/dev/null || true
+          cd r; git init -q -b app-test; git config user.name bot; git config user.email bot@users.noreply.github.com; git add -A; git commit -qm "test of $sha"; git push -q --force "https://x-access-token:$GH_TOKEN@github.com/${{ github.repository }}.git" app-test
