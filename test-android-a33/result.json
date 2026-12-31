@@ -1,0 +1,122 @@
+[
+ [
+  "first start without internet: page",
+  true,
+  "Xin ch\u00e0o!\n0\ndays in a row\n0/300\nlessons finished\n0\nwords and sentences in traini"
+ ],
+ [
+  "first start without internet: voices of the first level are on the device",
+  true,
+  "1064"
+ ],
+ [
+  "first start without internet: voices in lesson s01",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "first start without internet: voices in lesson t01",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/t/....mp3\"}"
+ ],
+ [
+  "first start without internet: voices in lesson d03",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "first start without internet: #/advanced",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/read/rd-02/2",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/exam",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/tones",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/offline",
+  true,
+  ""
+ ],
+ [
+  "connected but no internet: page",
+  true,
+  "Xin ch\u00e0o!\n0\ndays in a row\n0/300\nlessons finished\n0\nwords and sentences in traini"
+ ],
+ [
+  "connected but no internet: voices",
+  true,
+  ""
+ ],
+ [
+  "online: newest page",
+  true,
+  "7804281b"
+ ],
+ [
+  "online: same version as the website",
+  true,
+  "7804281b"
+ ],
+ [
+  "online: film",
+  true,
+  ""
+ ],
+ [
+  "film from YouTube in the app",
+  true,
+  "{\"here\":\"#/videos/t01\",\"frame\":true,\"answers\":6,\"at\":null,\"first\":\"{\\\"event\\\":\\\"onReady\\\",\\\"info\\\":null,\\\"channel\\\":\\\"widget\\\",\\\"id\\\":1}\"}"
+ ],
+ [
+  "back button",
+  true,
+  "#/home"
+ ],
+ [
+  "one more level from GitHub",
+  true,
+  "Everything you chose is on this device. You can switch the internet off now."
+ ],
+ [
+  "save a film from GitHub",
+  true,
+  "1 | \u2713 Saved on this device. It plays without internet.\nRemove"
+ ],
+ [
+  "again without internet",
+  true,
+  ""
+ ],
+ [
+  "saved film without internet",
+  true,
+  "{\"t\":4.766842,\"w\":1280,\"from\":\"/off/video/f_s01_sd.mp4\"}"
+ ],
+ [
+  "voice of the second level without internet",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/sf/....mp3\"}"
+ ],
+ [
+  "crashes",
+  true,
+  ""
+ ],
+ [
+  "all steps done",
+  true,
+  ""
+ ]
+]

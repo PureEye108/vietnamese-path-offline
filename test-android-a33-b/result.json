@@ -1,0 +1,32 @@
+[
+ [
+  "the test stopped",
+  false,
+  "WebSocketConnectionClosedException('Connection to remote host was lost.') | l/lib/python3.14/site-packages/websocket/_socket.py\", line 143, in recv\n    raise WebSocketConnectionClosedException(\"Connection to remote host was lost.\")\nwebsocket._exceptions.WebSocketConnectionClosedException: Connection to remote host was lost.\n"
+ ],
+ [
+  "computer behind the phone",
+  true,
+  "   2768 5168112 Sl       01:02 qemu-system-x86"
+ ],
+ [
+  "Google's services on the test phone restarted and ended the app",
+  true,
+  ".038 I/ActivityManager(  511): Killing 6234:art.pureeye.vietnamesepath/u0a174 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)"
+ ],
+ [
+  "the test phone itself",
+  true,
+  "List of devices attached\nemulator-5554\tdevice | uptime 20:19:24 up 1 min,  0 users,  load average: 10.33, 2.95, 1.01"
+ ],
+ [
+  "crash log",
+  true,
+  ""
+ ],
+ [
+  "still running",
+  false,
+  ""
+ ]
+]

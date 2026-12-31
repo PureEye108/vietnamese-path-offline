@@ -1,0 +1,249 @@
+12-31 20:19:23.741 I/MlBenchmarkInstaller( 1564): Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-31 20:19:23.741 I/MlBenchmarkInstaller( 1564): COMMITTED Extra package name: com.google.android.gms.family [CONTEXT service_id=340 ]
+12-31 20:19:23.742 W/ModuleInitIntentOp( 1564): Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-31 20:19:23.742 I/GmsSyncPolicyEngine( 1564): Periodic sync 1 disabled by policy, cancelled.
+12-31 20:19:23.742 I/GmsSyncPolicyEngine( 1564): Periodic sync 2 disabled by policy, cancelled.
+12-31 20:19:23.743 I/GmsSyncPolicyEngine( 1564): Periodic sync 3 disabled by policy, cancelled.
+12-31 20:19:23.743 I/LocationHistory( 1564): [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-31 20:19:23.748 W/PackageParser( 1564): Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-31 20:19:23.755 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.auth_proximity"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.755 D/PackageManager(  511): Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 20:19:23.755 D/PackageManager(  511): Clear ephemeral installer activity
+12-31 20:19:23.756 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.auth_proximity"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.757 D/PackageManager(  511): Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 20:19:23.757 D/PackageManager(  511): Clear ephemeral installer activity
+12-31 20:19:23.761 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.auth_proximity"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.762 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.auth_proximity"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.762 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.auth_proximity"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.763 W/ChimeraUtils( 1297): Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 20:19:23.764 I/SystemUpdate( 1564): [Installation,ReceiverIntentOperation] Received intent: Intent { act=com.google.android.gms.phenotype.com.google.android.gms.update.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-31 20:19:23.766 D/PackageManager(  511): Instant App installer not found with android.intent.action.INSTALL_INSTANT_APP_PACKAGE
+12-31 20:19:23.766 D/PackageManager(  511): Clear ephemeral installer activity
+12-31 20:19:23.767 W/PackageParser( 1564): Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk Binary XML file line #15
+12-31 20:19:23.770 W/ModuleInitIntentOp( 1564): Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-31 20:19:23.770 W/ModuleInitIntentOp( 1564): Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-31 20:19:23.770 W/ModuleInitIntentOp( 1564): Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-31 20:19:23.771 V/Backup  ( 1564): [PhenotypeConfigIO] Phenotype broadcast received for different package
+12-31 20:19:23.771 I/SyncIntentOperation( 1564): Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-31 20:19:23.771 I/MdiSyncModule( 1564): flag handling is skipping irrelevant intent.
+12-31 20:19:23.771 I/MlBenchmarkInstaller( 1564): Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-31 20:19:23.771 I/MlBenchmarkInstaller( 1564): COMMITTED Extra package name: com.google.android.gms.smart_profile [CONTEXT service_id=340 ]
+12-31 20:19:23.773 W/ModuleInitIntentOp( 1564): Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-31 20:19:23.773 I/GmsSyncPolicyEngine( 1564): Periodic sync 1 disabled by policy, cancelled.
+12-31 20:19:23.774 I/GmsSyncPolicyEngine( 1564): Periodic sync 2 disabled by policy, cancelled.
+12-31 20:19:23.775 I/LocationHistory( 1564): [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-31 20:19:23.776 I/GmsSyncPolicyEngine( 1564): Periodic sync 3 disabled by policy, cancelled.
+12-31 20:19:23.778 I/NearbySharing( 1564): onBindSlice failed since shareTargets is empty [CONTEXT service_id=194 ]
+12-31 20:19:23.781 I/NearbySharing( 1564): Granted slice and Uri permissions to android [CONTEXT service_id=194 ]
+12-31 20:19:23.783 I/NearbySharing( 1564): Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-31 20:19:23.784 I/ProximityAuth( 1297): [FeatureLoader] auth_easyunlock module load status: 2, auth_magictether module load status: 2
+12-31 20:19:23.786 I/ProximityAuth( 1297): [PhoneHubService] Handling intent for PhoneHubChimeraService.
+12-31 20:19:23.786 I/NearbySharing( 1297): ReceiveSurfaceService started [CONTEXT service_id=194 ]
+12-31 20:19:23.799 W/rules.WifiRx( 5828): FenceState currentState is not true
+12-31 20:19:23.800 I/DropBoxManagerService(  511): add tag=system_server_strictmode isTagEnabled=true flags=0x2
+12-31 20:19:23.805 W/ctxmgr  ( 1297): [WorkManager] Long workInfo: pkg=com.google.android.gms, lbl=DispatcherDeliver, start=2026-12-31 20:19:16.070+0000, stop=2026-12-31 20:19:23.805+0000, durtn=7735ms [CONTEXT service_id=47 ]
+12-31 20:19:23.809 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.wallet"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.827 I/MobileDataHub( 1564): Scheduling periodic tasks
+12-31 20:19:23.827 W/MobileDataHub( 1564): [Service] appsupload-periodic periodic task disabled
+12-31 20:19:23.836 I/Herrevad( 1297): [407] aqwl.a: updateListenState
+12-31 20:19:23.840 I/AppDoctorConfigChanged( 1297): Refreshing configuration on flag commit.
+12-31 20:19:23.845 I/AppDoctorManager( 1297): Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-31 20:19:23.854 W/BroadcastQueue(  511): Background execution not allowed: receiving Intent { act=com.google.android.chimera.MODULE_CONFIGURATION_CHANGED flg=0x10 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentInternalReceiver
+12-31 20:19:23.864 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.location__nonwearable"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.864 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.location__nonwearable"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.865 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.location__nonwearable"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.865 W/SyntheticOperationsLogg( 1297): SyntheticOperationsLogger unable to log "com.google.android.gms.location__nonwearable"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.870 I/DckStubModuleInit( 1564): Loading stub module components [CONTEXT service_id=289 ]
+12-31 20:19:23.871 I/Dck     ( 1564): doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:3, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-31 20:19:23.872 I/Dck     ( 1564): isDckModuleEligible: isAtLeastR:true, hasWccSupport:false, downloadAllowed:false [CONTEXT service_id=289 ]
+12-31 20:19:23.872 W/Dck     ( 1564): Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-31 20:19:23.872 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.872 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.872 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.873 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.873 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.873 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.873 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.873 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.874 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.874 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.874 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.875 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.dck_stub"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.890 W/PrereqChecker( 1564): No rear-facing camera detected.
+12-31 20:19:23.890 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.ocr"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.890 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.ocr"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.891 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.ocr"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.891 I/OcrModelUpStIntentOp( 1564): Downloading text recognizer
+12-31 20:19:23.893 I/Pay     ( 1564): A Phenotype flag has been updated. [CONTEXT service_id=198 ]
+12-31 20:19:23.893 I/Pay     ( 1564): Requested check of feature migrations. [CONTEXT service_id=198 ]
+12-31 20:19:23.894 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.pay"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.894 W/SyntheticOperationsLogg( 1564): SyntheticOperationsLogger unable to log "com.google.android.gms.pay"'s use of "change_component_enabled_state" because installOperationsCollector never executed [CONTEXT service_id=238 ]
+12-31 20:19:23.908 W/ChimeraUtils( 1297): Module com.google.android.gms.nearby_en missing resource null(0)
+12-31 20:19:23.911 E/PhenotypeRegOp( 1564): Attempting to overwrite config package for com.google.android.gms.games [CONTEXT service_id=231 ]
+12-31 20:19:23.921 I/ProximityAuth( 1297): [AccountEligibilityMediator] Cannot check accounts eligibility in cross profile, checking accounts in current profiles
+12-31 20:19:23.931 I/ProximityAuth( 1297): [PhoneHubService] No enabled account, stopping service
+12-31 20:19:23.935 I/ChimeraCfgMgr( 1564): Updating module config: container:2318189190800 -> container:2318189190800
+12-31 20:19:23.936 E/DowngradeHelper( 1564): isModuleDowngradeRequired false
+12-31 20:19:23.938 E/PhenotypeRegOp( 1564): Attempting to overwrite config package for com.google.android.gms.maps#com.google.android.gms [CONTEXT service_id=231 ]
+12-31 20:19:23.938 E/PhenotypeRegOp( 1564): Attempting to overwrite config package for com.google.android.gms.cast [CONTEXT service_id=231 ]
+12-31 20:19:23.938 E/PhenotypeRegOp( 1564): Attempting to overwrite config package for com.google.android.gms.mobile_data_plan [CONTEXT service_id=231 ]
+12-31 20:19:23.939 E/PhenotypeRegOp( 1564): Attempting to overwrite config package for com.google.android.gms.udc [CONTEXT service_id=231 ]
+12-31 20:19:23.961 I/GmsDebugLogger( 1564): [46] container:2318189190800
+12-31 20:19:23.966 W/NetworkScheduler( 1297): The extras of the task (com.google.android.gms.ocr.service.ModelCleanUpTaskService:type_[2]) are not valid to be persisted so that the task is not persisted [CONTEXT service_id=218 ]
+12-31 20:19:23.966 W/NetworkScheduler( 1297): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at awaz.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at byui.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):44)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at bytb.n(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at bytb.u(:com.google.android.gms@231818047@23.18.18 (190800-535401451):20)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at bytb.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at byot.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 20:19:23.966 W/NetworkScheduler( 1297): 	at java.lang.Thread.run(Thread.java:1012)
+12-31 20:19:23.969 E/MDD     ( 1564): FileGroupManager: Trying to add expired group enpromo-state-config.
+12-31 20:19:23.969 W/MDD     ( 1564): MDDManager class cqfz
+12-31 20:19:23.969 I/ChimeraModuleLdr( 5115): Module config changed, forcing restart due to module com.google.android.gms.core_download
+12-31 20:19:23.969 I/Process ( 5115): Sending signal. PID: 5115 SIG: 9
+12-31 20:19:23.980 I/ChimeraModuleLdr( 1297): Module config changed, forcing restart due to module com.google.android.gms.herrevad
+12-31 20:19:23.980 I/Process ( 1297): Sending signal. PID: 1297 SIG: 9
+12-31 20:19:23.982 I/Zygote  (  313): Process 5115 exited due to signal 9 (Killed)
+12-31 20:19:23.982 I/ActivityManager(  511): Process com.google.android.gms.ui (pid 5115) has died: cch+55 CEM 
+12-31 20:19:23.983 I/libprocessgroup(  511): Successfully killed process cgroup uid 10119 pid 5115 in 0ms
+12-31 20:19:23.986 I/ChimeraModuleLdr( 1564): Module config changed, forcing restart due to module com.google.android.gms.matchstick
+12-31 20:19:23.986 I/Process ( 1564): Sending signal. PID: 1564 SIG: 9
+12-31 20:19:23.989 I/AiAi    ( 1863): onTrimMemory() with level 5
+12-31 20:19:23.996 I/AppBase ( 1762): AppBase.onTrimMemory():497 onTrimMemory(): 5
+12-31 20:19:23.997 I/GoogleInputMethodService( 1762): GoogleInputMethodService.onTrimMemory():4406 onTrimMemory(): 5
+12-31 20:19:24.015 I/Zygote  (  313): Process 1297 exited due to signal 9 (Killed)
+12-31 20:19:24.019 I/Zygote  (  313): Process 1564 exited due to signal 9 (Killed)
+12-31 20:19:24.228 I/binder  (    0): release 1297:1319 transaction 426787 in, still active
+12-31 20:19:24.231 I/binder  (    0): send failed reply for transaction 426787 to 1762:6336
+12-31 20:19:24.233 I/binder  (    0): release 1297:2020 transaction 426754 in, still active
+12-31 20:19:24.020 I/ActivityThread( 1762): Removing dead content provider:android.content.ContentProviderProxy@63c032d
+12-31 20:19:24.020 I/ActivityThread( 1762): Removing dead content provider:android.content.ContentProviderProxy@63c032d
+12-31 20:19:24.237 I/binder  (    0): send failed reply for transaction 426754 to 1564:2074
+12-31 20:19:24.238 I/binder_alloc(    0): 1297: binder_alloc_buf, no vma
+12-31 20:19:24.240 I/binder  (    0): release 1297:2277 transaction 426803 in, still active
+12-31 20:19:24.245 I/binder  (    0): 511:686 transaction failed 29189/-3, size 0-0 line 3371
+12-31 20:19:24.245 I/binder  (    0): send failed reply for transaction 426803 to 1787:6338
+12-31 20:19:24.031 I/ActivityManager(  511): Process com.google.android.gms.persistent (pid 1297) early provider death
+12-31 20:19:24.031 I/ActivityManager(  511): Process com.google.android.gms.persistent (pid 1297) has died: fg  BTOP
+12-31 20:19:24.032 I/libprocessgroup(  511): Successfully killed process cgroup uid 10119 pid 1297 in 0ms
+12-31 20:19:24.033 I/ActivityThread( 1959): Removing dead content provider:android.content.ContentProviderProxy@9cec3de
+12-31 20:19:24.033 I/ActivityThread( 1959): Removing dead content provider:android.content.ContentProviderProxy@9cec3de
+12-31 20:19:24.033 I/ActivityThread( 1787): Removing dead content provider:android.content.ContentProviderProxy@23a0108
+12-31 20:19:24.033 I/ActivityThread( 1787): Removing dead content provider:android.content.ContentProviderProxy@23a0108
+12-31 20:19:24.034 I/ActivityThread( 1940): Removing dead content provider:android.content.ContentProviderProxy@5b03219
+12-31 20:19:24.034 I/ActivityThread( 1940): Removing dead content provider:android.content.ContentProviderProxy@5b03219
+12-31 20:19:24.034 I/ActivityThread( 3197): Removing dead content provider:android.content.ContentProviderProxy@458e078
+12-31 20:19:24.034 I/ActivityThread( 3197): Removing dead content provider:android.content.ContentProviderProxy@458e078
+12-31 20:19:24.250 I/binder  (    0): release 1297:3193 transaction 426811 in, still active
+12-31 20:19:24.251 I/binder_alloc(    0): 1564: binder_alloc_buf, no vma
+12-31 20:19:24.253 I/binder  (    0): send failed reply for transaction 426811 to 1959:6341
+12-31 20:19:24.254 I/binder  (    0): 511:686 transaction failed 29189/-3, size 108-8 line 3371
+12-31 20:19:24.038 I/ActivityManager(  511): Killing 6234:art.pureeye.vietnamesepath/u0a174 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 10000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 30000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 50000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 70000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 90000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 110000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 130000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 150000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 170000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 190000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 210000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.lockbox.service.LockboxBrokerService in 230000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.presencemanager.service.PresenceManagerPresenceReportService in 250000ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.fido.fido2.pollux.CableAuthenticatorService in 269998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 289998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 309998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 329998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 349998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.reporting.service.ReportingAndroidService in 369998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 389998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 409998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 429998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 449998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 469998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 489998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps in 509998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 529998ms for connection
+12-31 20:19:24.046 W/ActivityManager(  511): ProcessRecord{a5bd0b8 0:com.google.android.gms.persistent/u0a119} is attached to a previous process 1297
+12-31 20:19:24.046 D/CompatibilityChangeReporter(  511): Compat change id reported: 135634846; UID 10119; state: DISABLED
+12-31 20:19:24.046 W/ActivityManager(  511): ProcessRecord{a5bd0b8 0:com.google.android.gms.persistent/u0a119} is attached to a previous process 1297
+12-31 20:19:24.047 I/libprocessgroup(  511): Successfully killed process cgroup uid 10174 pid 6234 in 5ms
+12-31 20:19:24.263 I/binder_alloc(    0): 1297: binder_alloc_buf, no vma
+12-31 20:19:24.265 I/binder  (    0): 511:690 transaction failed 29189/-3, size 88-0 line 3371
+12-31 20:19:24.268 I/binder_alloc(    0): 1297: binder_alloc_buf, no vma
+12-31 20:19:24.270 I/binder  (    0): 511:690 transaction failed 29189/-3, size 88-0 line 3371
+12-31 20:19:24.061 I/Zygote  (  313): Process 6234 exited due to signal 9 (Killed)
+12-31 20:19:24.274 I/binder  (    0): release 1297:3451 transaction 426814 in, still active
+12-31 20:19:24.275 I/binder  (    0): send failed reply for transaction 426814 to 3197:6337
+12-31 20:19:24.278 I/binder  (    0): release 1297:3502 transaction 426820 in, still active
+12-31 20:19:24.280 I/binder  (    0): send failed reply for transaction 426820 to 1940:6339
+12-31 20:19:24.282 I/binder  (    0): undelivered transaction 427084, process died.
+12-31 20:19:24.072 V/ActivityManager(  511): Got obituary of 1297:com.google.android.gms.persistent
+12-31 20:19:24.286 I/binder  (    0): undelivered transaction 427160, process died.
+12-31 20:19:24.074 I/ServiceWatcher(  511): [network] disconnected from 10119/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+12-31 20:19:24.074 D/CompatibilityChangeReporter(  511): Compat change id reported: 143937733; UID 10119; state: ENABLED
+12-31 20:19:24.074 D/PackageManager(  511): Binder to instant app resolver died
+12-31 20:19:24.075 I/ServiceWatcher(  511): [GeocoderProxy] disconnected from 10119/com.google.android.gms/.location.geocode.GeocodeService@2
+12-31 20:19:24.075 I/ServiceWatcher(  511): [HardwareActivityRecognitionProxy] disconnected from 10119/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+12-31 20:19:24.075 I/ServiceWatcher(  511): [GeofenceProxy] disconnected from 10119/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
+12-31 20:19:24.075 I/ServiceWatcher(  511): [fused] disconnected from 10119/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+12-31 20:19:24.075 I/ServiceWatcher(  511): [RealLocationTimeZoneProviderProxy] disconnected from 10119/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
+12-31 20:19:24.077 D/ConnectivityService(  511): releasing NetworkRequest [ REQUEST id=110, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10119 RequestorUid: 10119 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:24.079 E/WifiBackgroundScanStateMachine(  511): Failed to update schedule because WifiScanningService is not initialized
+12-31 20:19:24.080 D/PackageManager(  511): Disconnected from instant app resolver
+12-31 20:19:24.080 V/PackageManager(  511): [Optimistic Bind] Binding to instant app resolver
+12-31 20:19:24.082 D/Zygote  (  313): Forked child process 6405
+12-31 20:19:24.082 I/ActivityManager(  511): Start proc 6405:com.google.android.gms.persistent/u0a119 for broadcast {com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService$PersistentInternalReceiver}
+12-31 20:19:24.085 I/ActivityManager(  511): Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 6267) has died: fg  BTOP
+12-31 20:19:24.085 I/Zygote  ( 1137): Process 6267 exited cleanly (0)
+12-31 20:19:24.085 W/ActivityManager(  511): Scheduling restart of crashed service art.pureeye.vietnamesepath/org.chromium.content.app.SandboxedProcessService0:0 in 549958ms for connection
+12-31 20:19:24.085 I/WindowManager(  511): WIN DEATH: Window{c6323cf u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:19:24.085 W/InputManager-JNI(  511): Input channel object 'c6323cf art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main (client)' was disposed without first being removed with the input manager!
+12-31 20:19:24.086 D/ConnectivityService(  511): releasing NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:24.086 D/ConnectivityService(  511): releasing NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:24.295 I/binder  (    0): undelivered transaction 427083, process died.
+12-31 20:19:24.299 I/binder  (    0): send failed reply for transaction 427181 to 3408:3530
+12-31 20:19:24.088 I/libprocessgroup(  511): Successfully killed process cgroup uid 99000 pid 6267 in 2ms
+12-31 20:19:24.089 W/ActivityManager(  511): Exception when unbinding service com.google.android.gms/.chimera.GmsBoundBrokerService
+12-31 20:19:24.089 W/ActivityManager(  511): android.os.DeadObjectException
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1346)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:4923)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActiveServices.killServicesLocked(ActiveServices.java:5441)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService.cleanUpApplicationRecordLocked(ActivityManagerService.java:12441)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService.handleAppDiedLocked(ActivityManagerService.java:3246)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService.appDiedLocked(ActivityManagerService.java:3353)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(ActivityManagerService.java:1478)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.IBinder$DeathRecipient.binderDied(IBinder.java:317)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.BinderProxy.sendDeathNotice(BinderProxy.java:704)
+12-31 20:19:24.091 I/.gms.persistent( 6405): Using CollectorTypeCC GC.
+12-31 20:19:24.091 W/ActivityTaskManager(  511): Force removing ActivityRecord{85901be u0 art.pureeye.vietnamesepath/.Main} t9}: app died, no saved state
+12-31 20:19:24.092 W/.gms.persistent( 6405): Unexpected CPU variant for x86: x86_64.
+12-31 20:19:24.092 W/.gms.persistent( 6405): Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 20:19:24.306 I/binder  (    0): undelivered TRANSACTION_COMPLETE
+12-31 20:19:24.308 I/binder  (    0): undelivered TRANSACTION_ERROR: 29189
+12-31 20:19:24.095 I/adbd    (  400): jdwp connection from 6405
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0aa750
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0aa9f0
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0aaf30
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0aa750
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0aa9f0
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0ab470
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0aa750
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0ad030
+12-31 20:19:24.097 W/TransactionTracing(  384): Could not find layer handle 0x71255f0ad450
+12-31 20:19:24.098 E/BpTransactionCompletedListener(  384): Failed to transact (-32)
+12-31 20:19:24.311 I/binder  (    0): undelivered transaction 427161, process died.
+12-31 20:19:24.102 W/ActivityManager(  511): setHasOverlayUi called on unknown pid: 6234
+12-31 20:19:24.104 V/WindowManager(  511): Unknown focus tokens, dropping reportFocusChanged
+12-31 20:19:24.107 D/EGL_emulation(  975): app_time_stats: avg=2950.03ms min=2950.03ms max=2950.03ms count=1
+12-31 20:19:24.110 I/ActivityManager(  511): Process com.google.android.gms (pid 1564) has died: fg  IMPF

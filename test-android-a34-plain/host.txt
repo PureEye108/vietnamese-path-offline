@@ -1,0 +1,59 @@
+[Thu Dec 31 20:16:33 2026] audit: type=1400 audit(1798748193.300:98): apparmor="STATUS" operation="profile_load" profile="unconfined" name="qpdf" pid=513 comm="apparmor_parser"
+[Thu Dec 31 20:16:33 2026] audit: type=1400 audit(1798748193.301:99): apparmor="STATUS" operation="profile_load" profile="unconfined" name="qcam" pid=511 comm="apparmor_parser"
+[Thu Dec 31 20:16:33 2026] /dev/sr0: Can't lookup blockdev
+[Thu Dec 31 20:16:33 2026] mlx5_core 022d:00:02.0 enP557s1: Link up
+[Thu Dec 31 20:16:33 2026] hv_netvsc 7c1e529b-5cb8-7c1e-529b-5cb87c1e529b eth0: Data path switched to VF: enP557s1
+[Thu Dec 31 20:16:33 2026] mlx5_core 022d:00:02.0 mlx5_0: Port: 1 Link ACTIVE
+[Thu Dec 31 20:16:33 2026] 8021q: 802.1Q VLAN Support v1.8
+[Thu Dec 31 20:16:33 2026] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[Thu Dec 31 20:16:33 2026] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[Thu Dec 31 20:16:33 2026] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[Thu Dec 31 20:16:33 2026] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[Thu Dec 31 20:16:33 2026] cfg80211: failed to load regulatory.db
+[Thu Dec 31 20:16:35 2026] hv_netvsc 7c1e529b-5cb8-7c1e-529b-5cb87c1e529b eth0: Data path switched from VF: enP557s1
+[Thu Dec 31 20:16:35 2026] mlx5_core 022d:00:02.0 mlx5_0: Port: 1 Link DOWN
+[Thu Dec 31 20:16:35 2026] mlx5_core 022d:00:02.0 enP557s1: Link up
+[Thu Dec 31 20:16:35 2026] hv_netvsc 7c1e529b-5cb8-7c1e-529b-5cb87c1e529b eth0: Data path switched to VF: enP557s1
+[Thu Dec 31 20:16:35 2026] mlx5_core 022d:00:02.0 mlx5_0: Port: 1 Link ACTIVE
+[Thu Dec 31 20:16:36 2026] EXT4-fs (nvme0n1p1): resizing filesystem from 19370235 to 39031035 blocks
+[Thu Dec 31 20:16:37 2026] EXT4-fs (nvme0n1p1): resized filesystem to 39031035
+[Thu Dec 31 20:16:37 2026] ephemeral0: Can't lookup blockdev
+[Thu Dec 31 20:16:37 2026] systemd-fstab-generator[863]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[Thu Dec 31 20:16:38 2026] kauditd_printk_skb: 86 callbacks suppressed
+[Thu Dec 31 20:16:38 2026] audit: type=1400 audit(1798748198.422:186): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1023 comm="apparmor_parser"
+[Thu Dec 31 20:16:38 2026] audit: type=1400 audit(1798748198.517:187): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1099 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[Thu Dec 31 20:16:38 2026] audit: type=1400 audit(1798748198.519:188): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1099 comm="systemd-detect-" capability=38  capname="perfmon"
+[Thu Dec 31 20:16:38 2026] audit: type=1400 audit(1798748198.527:189): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1099 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[Thu Dec 31 20:16:38 2026] ephemeral0: Can't lookup blockdev
+[Thu Dec 31 20:16:38 2026] loop0: detected capacity change from 0 to 8
+[Thu Dec 31 20:16:38 2026] block nvme0n1: No UUID available providing old NGUID
+[Thu Dec 31 20:16:39 2026] audit: type=1400 audit(1798748199.011:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1234 comm="apparmor_parser"
+[Thu Dec 31 20:16:39 2026] NET: Registered PF_QIPCRTR protocol family
+[Thu Dec 31 20:16:40 2026] audit: type=1400 audit(1798748200.045:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1445 comm="apparmor_parser"
+[Thu Dec 31 20:16:40 2026] Initializing XFRM netlink socket
+[Thu Dec 31 20:16:40 2026] systemd-fstab-generator[1689]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[Thu Dec 31 20:16:40 2026] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[Thu Dec 31 20:16:40 2026] systemd-fstab-generator[1838]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[Thu Dec 31 20:16:40 2026] Adding 3145724k swap on /swapfile.  Priority:-1 extents:4 across:67854332k SS
+[Thu Dec 31 20:16:43 2026] workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 7 times, consider switching to WQ_UNBOUND
+[Thu Dec 31 20:17:16 2026] hv_balloon: Max. dynamic memory size: 16384 MB
+[Thu Dec 31 20:17:50 2026] kvm: kvm [2753]: vcpu0, guest rIP: 0xffffffffbba03a51 Unhandled WRMSR(0xc0010007) = 0xffff
+               total        used        free      shared  buff/cache   available
+Mem:           15983         993       11846          48        3525       14989
+Swap:           3071           0        3071
+/dev/root       145G   63G   82G  44% /
+    PID   RSS STAT     ELAPSED COMMAND
+   1972 137524 Sl        06:50 Runner.Worker
+   1908 115544 Sl        06:56 provjobd2170796
+   1954 103532 Sl        06:52 Runner.Listener
+   1300 82500 Ssl        06:58 dockerd
+   2328 67516 Sl         06:25 MainThread
+    924 55900 Ss         06:59 php-fpm8.5
+   3018 45504 S          05:19 python
+total 16
+drwxr-xr-x 3 runner runner 4096 Dec 31 20:17 .
+drwxr-xr-x 3 runner runner 4096 Dec 31 20:17 ..
+drwxr-xr-x 4 runner runner 4096 Dec 31 20:18 test.avd
+-rw-r--r-- 1 runner runner   81 Dec 31 20:17 test.ini
+netsimd
+emu-crash-37.3.10.db

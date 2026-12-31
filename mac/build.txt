@@ -1,0 +1,390 @@
++ '[' build = build ']'
++ sw_vers
+ProductName:		macOS
+ProductVersion:		26.7.3
+BuildVersion:		25G342
++ rustup target add x86_64-apple-darwin aarch64-apple-darwin
+info: component rust-std is up to date
+info: downloading component rust-std
++ export MACOSX_DEPLOYMENT_TARGET=11.0
++ MACOSX_DEPLOYMENT_TARGET=11.0
++ mkdir -p windows/packs out real probe
++ cp packs/A1-n-1-52f2eb6c40.bin packs/A1-n-2-2a68444ef5.bin packs/A1-s-1-1387b6d64a.bin packs/A1-s-2-ea92fae6a3.bin packs/base-n-1-f9bfdfc245.bin packs/base-s-1-9cfc8d4693.bin packs/texts-1-dab0212b93.bin windows/packs/
++ cd windows
++ for a in aarch64 x86_64
++ cargo build --release --target aarch64-apple-darwin
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded icu_provider v2.4.0
+  Downloaded yoke v0.8.4
+  Downloaded crc32fast v1.5.6
+  Downloaded quote v1.0.47
+  Downloaded yoke-derive v0.8.4
+  Downloaded zerofrom v0.1.8
+  Downloaded zerofrom-derive v0.1.8
+  Downloaded zerovec-derive v0.11.7
+  Downloaded once_cell v1.21.4
+  Downloaded zerotrie v0.2.5
+  Downloaded zlib-rs v0.6.10
+  Downloaded zerovec v0.11.9
+  Downloaded cookie v0.18.4
+  Downloaded indexmap v2.15.0
+  Downloaded thiserror v2.0.27
+  Downloaded dpi v0.1.2
+  Downloaded dispatch2 v0.3.1
+  Downloaded foreign-types v0.5.0
+  Downloaded itoa v1.0.19
+  Downloaded shlex v2.0.1
+  Downloaded time-macros v0.2.32
+  Downloaded url v2.5.9
+  Downloaded find-msvc-tools v0.1.18
+  Downloaded flate2 v1.2.0
+  Downloaded form_urlencoded v1.2.3
+  Downloaded icu_locale_core v2.4.0
+  Downloaded objc2-app-kit v0.3.2
+  Downloaded icu_normalizer v2.4.0
+  Downloaded adler32furious v0.1.2
+  Downloaded core-graphics-types v0.2.0
+  Downloaded idna_adapter v1.2.2
+  Downloaded deranged v0.5.9
+  Downloaded miniz_oxide v0.9.1
+  Downloaded adler2 v2.0.1
+  Downloaded bitflags v2.13.3
+  Downloaded keyboard-types v0.7.0
+  Downloaded litemap v0.8.3
+  Downloaded raw-window-handle v0.6.2
+  Downloaded serde_spanned v1.1.3
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded syn v3.0.12
+  Downloaded tao v0.38.0
+  Downloaded toml v1.2.3+spec-1.1.0
+  Downloaded toml_writer v1.2.0+spec-1.1.0
+  Downloaded foreign-types-macros v0.2.4
+  Downloaded objc2 v0.6.5
+  Downloaded equivalent v1.0.3
+  Downloaded crossbeam-utils v0.8.23
+  Downloaded potential_utf v0.1.6
+  Downloaded serde_derive v1.0.230
+  Downloaded toml_datetime v1.1.3+spec-1.1.0
+  Downloaded winresource v0.1.34
+  Downloaded dirs-sys v0.5.0
+  Downloaded foreign-types-shared v0.3.1
+  Downloaded objc2-exception-helper v0.1.1
+  Downloaded version_check v0.9.5
+  Downloaded core-foundation-sys v0.8.7
+  Downloaded fdeflate v0.3.7
+  Downloaded option-ext v0.2.0
+  Downloaded displaydoc v0.2.7
+  Downloaded tinystr v0.8.5
+  Downloaded cfg-if v1.0.5
+  Downloaded dirs v7.0.0
+  Downloaded num-conv v0.2.2
+  Downloaded powerfmt v0.2.1
+  Downloaded thiserror-impl v2.0.27
+  Downloaded time-core v0.1.9
+  Downloaded utf8_iter v1.1.0
+  Downloaded utf_types v1.0.0
+  Downloaded bitflags v1.3.2
+  Downloaded core-foundation v0.10.1
+  Downloaded objc2-encode v4.1.0
+  Downloaded percent-encoding v2.3.2
+  Downloaded simd-adler32 v0.3.10
+  Downloaded smallvec v1.16.7
+  Downloaded synstructure v0.14.0
+  Downloaded writeable v0.6.4
+  Downloaded unicode-ident v1.0.27
+  Downloaded block2 v0.6.2
+  Downloaded log v0.4.35
+  Downloaded proc-macro2 v1.0.113
+  Downloaded serde_core v1.0.230
+  Downloaded toml_parser v1.1.7+spec-1.1.0
+  Downloaded bytes v1.12.2
+  Downloaded core-graphics v0.25.0
+  Downloaded miniz_oxide v0.8.9
+  Downloaded muda v0.17.2
+  Downloaded serde v1.0.230
+  Downloaded icu_normalizer_data v2.4.0
+  Downloaded memchr v2.8.4
+  Downloaded sirocco v0.4.3
+  Downloaded crossbeam-channel v0.5.17
+  Downloaded icu_collections v2.4.0
+  Downloaded png v0.17.16
+  Downloaded unicode-segmentation v1.14.0
+  Downloaded http v1.6.0
+  Downloaded idna v1.1.0
+  Downloaded objc2-web-kit v0.3.2
+  Downloaded icu_properties v2.4.0
+  Downloaded cc v1.16.0
+  Downloaded hashbrown v0.17.2
+  Downloaded objc2-core-foundation v0.3.2
+  Downloaded winnow v1.0.5
+  Downloaded icu_properties_data v2.4.0
+  Downloaded wry v0.58.2
+  Downloaded time v0.3.55
+  Downloaded objc2-foundation v0.3.2
+  Downloaded libc v0.2.192
+   Compiling proc-macro2 v1.0.113
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling find-msvc-tools v0.1.18
+   Compiling serde_core v1.0.230
+   Compiling shlex v2.0.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling cc v1.16.0
+   Compiling syn v3.0.12
+   Compiling objc2-exception-helper v0.1.1
+   Compiling bitflags v2.13.3
+   Compiling objc2 v0.6.5
+   Compiling objc2-encode v4.1.0
+   Compiling libc v0.2.192
+   Compiling writeable v0.6.4
+   Compiling litemap v0.8.3
+   Compiling synstructure v0.14.0
+   Compiling utf_types v1.0.0
+   Compiling utf8_iter v1.1.0
+   Compiling zerofrom-derive v0.1.8
+   Compiling yoke-derive v0.8.4
+   Compiling zerovec-derive v0.11.7
+   Compiling zerofrom v0.1.8
+   Compiling displaydoc v0.2.7
+   Compiling yoke v0.8.4
+   Compiling icu_properties_data v2.4.0
+   Compiling zerovec v0.11.9
+   Compiling zerotrie v0.2.5
+   Compiling icu_normalizer_data v2.4.0
+   Compiling tinystr v0.8.5
+   Compiling potential_utf v0.1.6
+   Compiling icu_collections v2.4.0
+   Compiling icu_locale_core v2.4.0
+   Compiling block2 v0.6.2
+   Compiling version_check v0.9.5
+   Compiling objc2-core-foundation v0.3.2
+   Compiling icu_provider v2.4.0
+   Compiling smallvec v1.16.7
+   Compiling simd-adler32 v0.3.10
+   Compiling icu_normalizer v2.4.0
+   Compiling icu_properties v2.4.0
+   Compiling objc2-foundation v0.3.2
+   Compiling crc32fast v1.5.6
+   Compiling winnow v1.0.5
+   Compiling adler2 v2.0.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling toml_parser v1.1.7+spec-1.1.0
+   Compiling idna_adapter v1.2.2
+   Compiling serde_spanned v1.1.3
+   Compiling toml_datetime v1.1.3+spec-1.1.0
+   Compiling core-foundation-sys v0.8.7
+   Compiling serde v1.0.230
+   Compiling percent-encoding v2.3.2
+   Compiling num-conv v0.2.2
+   Compiling cfg-if v1.0.5
+   Compiling thiserror v2.0.27
+   Compiling time-core v0.1.9
+   Compiling time-macros v0.2.32
+   Compiling form_urlencoded v1.2.3
+   Compiling core-foundation v0.10.1
+   Compiling objc2-app-kit v0.3.2
+   Compiling toml v1.2.3+spec-1.1.0
+   Compiling idna v1.1.0
+   Compiling miniz_oxide v0.9.1
+   Compiling cookie v0.18.4
+   Compiling serde_derive v1.0.230
+   Compiling thiserror-impl v2.0.27
+   Compiling foreign-types-macros v0.2.4
+   Compiling foreign-types-shared v0.3.1
+   Compiling powerfmt v0.2.1
+   Compiling deranged v0.5.9
+   Compiling dpi v0.1.2
+   Compiling option-ext v0.2.0
+   Compiling dirs-sys v0.5.0
+   Compiling foreign-types v0.5.0
+   Compiling time v0.3.55
+   Compiling flate2 v1.2.0
+   Compiling crossbeam-channel v0.5.17
+   Compiling url v2.5.9
+   Compiling winresource v0.1.34
+   Compiling core-graphics-types v0.2.0
+   Compiling wry v0.58.2
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling bitflags v1.3.2
+   Compiling bytes v1.12.2
+   Compiling unicode-segmentation v1.14.0
+   Compiling itoa v1.0.19
+   Compiling raw-window-handle v0.6.2
+   Compiling keyboard-types v0.7.0
+   Compiling http v1.6.0
+   Compiling png v0.17.16
+   Compiling core-graphics v0.25.0
+   Compiling vietnamese-path v1.0.2 (/Users/runner/work/vietnamese-path-offline/vietnamese-path-offline/windows)
+   Compiling dirs v7.0.0
+   Compiling objc2-web-kit v0.3.2
+   Compiling dispatch2 v0.3.1
+   Compiling log v0.4.35
+   Compiling once_cell v1.21.4
+   Compiling muda v0.17.2
+   Compiling tao v0.38.0
+    Finished `release` profile [optimized] target(s) in 44.78s
++ for a in aarch64 x86_64
++ cargo build --release --target x86_64-apple-darwin
+   Compiling stable_deref_trait v1.2.1
+   Compiling serde_core v1.0.230
+   Compiling zerofrom v0.1.8
+   Compiling objc2-exception-helper v0.1.1
+   Compiling yoke v0.8.4
+   Compiling zerovec v0.11.9
+   Compiling objc2 v0.6.5
+   Compiling objc2-encode v4.1.0
+   Compiling tinystr v0.8.5
+   Compiling libc v0.2.192
+   Compiling writeable v0.6.4
+   Compiling litemap v0.8.3
+   Compiling utf_types v1.0.0
+   Compiling utf8_iter v1.1.0
+   Compiling icu_locale_core v2.4.0
+   Compiling bitflags v2.13.3
+   Compiling potential_utf v0.1.6
+   Compiling zerotrie v0.2.5
+   Compiling icu_properties_data v2.4.0
+   Compiling icu_normalizer_data v2.4.0
+   Compiling icu_provider v2.4.0
+   Compiling icu_collections v2.4.0
+   Compiling block2 v0.6.2
+   Compiling objc2-core-foundation v0.3.2
+   Compiling simd-adler32 v0.3.10
+   Compiling smallvec v1.16.7
+   Compiling icu_properties v2.4.0
+   Compiling icu_normalizer v2.4.0
+   Compiling objc2-foundation v0.3.2
+   Compiling adler2 v2.0.1
+   Compiling crc32fast v1.5.6
+   Compiling crossbeam-utils v0.8.23
+   Compiling cfg-if v1.0.5
+   Compiling core-foundation-sys v0.8.7
+   Compiling idna_adapter v1.2.2
+   Compiling percent-encoding v2.3.2
+   Compiling form_urlencoded v1.2.3
+   Compiling serde v1.0.230
+   Compiling idna v1.1.0
+   Compiling core-foundation v0.10.1
+   Compiling thiserror v2.0.27
+   Compiling miniz_oxide v0.9.1
+   Compiling deranged v0.5.9
+   Compiling dpi v0.1.2
+   Compiling option-ext v0.2.0
+   Compiling time-core v0.1.9
+   Compiling num-conv v0.2.2
+   Compiling foreign-types-shared v0.3.1
+   Compiling powerfmt v0.2.1
+   Compiling foreign-types v0.5.0
+   Compiling time v0.3.55
+   Compiling dirs-sys v0.5.0
+   Compiling flate2 v1.2.0
+   Compiling objc2-app-kit v0.3.2
+   Compiling cookie v0.18.4
+   Compiling crossbeam-channel v0.5.17
+   Compiling core-graphics-types v0.2.0
+   Compiling url v2.5.9
+   Compiling miniz_oxide v0.8.9
+   Compiling fdeflate v0.3.7
+   Compiling unicode-segmentation v1.14.0
+   Compiling itoa v1.0.19
+   Compiling raw-window-handle v0.6.2
+   Compiling bitflags v1.3.2
+   Compiling bytes v1.12.2
+   Compiling png v0.17.16
+   Compiling http v1.6.0
+   Compiling objc2-web-kit v0.3.2
+   Compiling keyboard-types v0.7.0
+   Compiling wry v0.58.2
+   Compiling core-graphics v0.25.0
+   Compiling dirs v7.0.0
+   Compiling dispatch2 v0.3.1
+   Compiling once_cell v1.21.4
+   Compiling log v0.4.35
+   Compiling muda v0.17.2
+   Compiling tao v0.38.0
+   Compiling vietnamese-path v1.0.2 (/Users/runner/work/vietnamese-path-offline/vietnamese-path-offline/windows)
+    Finished `release` profile [optimized] target(s) in 25.42s
++ lipo -create -output ../vnp target/aarch64-apple-darwin/release/vietnamese-path target/x86_64-apple-darwin/release/vietnamese-path
++ lipo -info ../vnp
+Architectures in the fat file: ../vnp are: x86_64 arm64 
+++ rustc -vV
+++ sed -n 's/^host: //p'
++ H=aarch64-apple-darwin
++ cargo build --release --target aarch64-apple-darwin --features remote
+   Compiling vietnamese-path v1.0.2 (/Users/runner/work/vietnamese-path-offline/vietnamese-path-offline/windows)
+    Finished `release` profile [optimized] target(s) in 10.69s
++ cp target/aarch64-apple-darwin/release/vietnamese-path ../vnp-test
++ cd ..
++ bash mac/pack.sh vnp real /Users/runner/work/vietnamese-path-offline/vietnamese-path-offline/out/Vietnamese-Path-Mac.dmg
+real/Vietnamese Path.app/Contents/Info.plist: OK
+real/Vietnamese Path.app: replacing existing signature
+-rw-r--r--@ 1 runner  staff  38809166 Dec 31 20:33 /Users/runner/work/vietnamese-path-offline/vietnamese-path-offline/out/Vietnamese-Path-Mac.dmg
++ bash mac/pack.sh vnp-test probe
+probe/Vietnamese Path.app/Contents/Info.plist: OK
+probe/Vietnamese Path.app: replacing existing signature
++ '[' test = build ']'
++ hdiutil attach out/Vietnamese-Path-Mac.dmg -mountpoint /tmp/vnp-dmg
+Checksumming Protective Master Boot Record (MBR : 0)…
+Protective Master Boot Record (MBR :: verified   CRC32 $8442E97E
+Checksumming GPT Header (Primary GPT Header : 1)…
+ GPT Header (Primary GPT Header : 1): verified   CRC32 $CE271283
+Checksumming GPT Partition Data (Primary GPT Table : 2)…
+GPT Partition Data (Primary GPT Tabl: verified   CRC32 $37C17503
+Checksumming  (Apple_Free : 3)…
+                    (Apple_Free : 3): verified   CRC32 $00000000
+Checksumming disk image (Apple_APFS : 4)…
+         disk image (Apple_APFS : 4): verified   CRC32 $7EE6FC1D
+Checksumming  (Apple_Free : 5)…
+                    (Apple_Free : 5): verified   CRC32 $00000000
+Checksumming GPT Partition Data (Backup GPT Table : 6)…
+GPT Partition Data (Backup GPT Table: verified   CRC32 $37C17503
+Checksumming GPT Header (Backup GPT Header : 7)…
+  GPT Header (Backup GPT Header : 7): verified   CRC32 $327CE06D
+verified   CRC32 $BF80ED6C
+/dev/disk7          	GUID_partition_scheme          	
+/dev/disk7s1        	Apple_APFS                     	
+/dev/disk8          	EF57347C-0000-11AA-AA11-0030654	
+/dev/disk8s1        	41504653-0000-11AA-AA11-0030654	/private/tmp/vnp-dmg
++ mkdir -p /tmp/apps
++ cp -R '/tmp/vnp-dmg/Vietnamese Path.app' /tmp/apps/
++ hdiutil detach /tmp/vnp-dmg
+"disk7" ejected.
++ VNPATH_TRY='/tmp/apps/Vietnamese Path.app/Contents/MacOS/vietnamese-path'
++ python3 test/app_test.py mac shots 'probe/Vietnamese Path.app/Contents/MacOS/vietnamese-path'
+OK  the packed program shows the page window web view page  | alive True
+OK  the packed program shows the page (Intel part, through Rosetta) window web view page  | alive True
+OK  first start: page 
+Xin chào!
+
+0
+days in a row
+0/300
+lessons finished
+0
+words and sentences in trai
+OK  first start: voices of the first level are on the device 1064
+OK  first start: voices in lesson s01 {"played":5,"good":5,"from":"https://vietnamese.pureeye.art/off/audio/nf/....mp3"}
+OK  first start: voices in lesson t01 {"played":5,"good":5,"from":"https://vietnamese.pureeye.art/off/audio/t/....mp3"}
+OK  first start: voices in lesson d03 {"played":5,"good":5,"from":"https://vietnamese.pureeye.art/off/audio/nf/....mp3"}
+OK  first start: #/advanced 
+OK  first start: #/read/rd-02/2 
+OK  first start: #/exam 
+OK  first start: #/tones 
+OK  first start: #/offline 
+OK  newest page 7804281b
+OK  app mark 
+OK  voices are inside the program 
+OK  the website is shown 
+OK  film from YouTube in the app {"here":"#/videos/t01","frame":true,"answers":7,"at":null,"first":"{\"event\":\"onReady\",\"info\":null,\"channel\":\"widget\",\"id\":1}"}
+OK  save a film from GitHub 1 | ✓ Saved on this device. It plays without internet.
+Remove
+
+OK  without internet: page 
+OK  saved film without internet {"t":5.97490150033335,"w":1280,"from":"/off/video/f_s01_sd.mp4"}
+OK  without internet: voices {"played":5,"good":5,"from":"https://vietnamese.pureeye.art/off/audio/nf/....mp3"}
+OK  without internet: #/advanced 
+OK  without internet: #/exam/A1/l 
+OK  all steps done 
+24 of 24 good

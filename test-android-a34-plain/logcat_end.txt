@@ -1,0 +1,249 @@
+12-31 20:20:00.805 I/MediaCodec( 3138): MediaCodec will operate in async mode
+12-31 20:20:00.806 D/MediaCodec( 3138): flushMediametrics
+12-31 20:20:00.806 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe35af0, reason connectToSurface
+12-31 20:20:00.806 I/MediaCodec( 3138): [c2.android.avc.decoder] setting surface generation to 3213313
+12-31 20:20:00.806 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe35af0, reason connectToSurface(reconnect)
+12-31 20:20:00.806 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe35af0, reason connectToSurface(reconnect)
+12-31 20:20:00.806 D/CCodec  ( 3138): [c2.android.avc.decoder] buffers are bound to CCodec for this session
+12-31 20:20:00.806 D/CCodecConfig( 3138): no c2 equivalents for csd-1
+12-31 20:20:00.806 D/CCodecConfig( 3138): no c2 equivalents for native-window
+12-31 20:20:00.806 D/CCodecConfig( 3138): no c2 equivalents for flags
+12-31 20:20:00.807 D/CCodecConfig( 3138): config failed => CORRUPTED
+12-31 20:20:00.807 D/CCodecConfig( 3138): c2 config diff is   c2::u32 raw.max-size.height = 1080
+12-31 20:20:00.807 D/CCodecConfig( 3138):   c2::u32 raw.max-size.width = 1920
+12-31 20:20:00.807 D/CCodecConfig( 3138):   c2::u32 raw.size.height = 1080
+12-31 20:20:00.807 D/CCodecConfig( 3138):   c2::u32 raw.size.width = 1920
+12-31 20:20:00.807 W/Codec2Client( 3138): query -- param skipped: index = 1107298332.
+12-31 20:20:00.807 D/CCodec  ( 3138): client requested max input size 1566720, which is smaller than what component recommended (2097152); overriding with component recommendation.
+12-31 20:20:00.807 W/CCodec  ( 3138): This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-31 20:20:00.807 D/CCodec  ( 3138): encoding statistics level = 0
+12-31 20:20:00.807 D/CCodec  ( 3138): setup formats input: AMessage(what = 0x00000000) = {
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t height = 1080
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t level = 65536
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t max-input-size = 2097152
+12-31 20:20:00.807 D/CCodec  ( 3138):   string mime = "video/avc"
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t profile = 65536
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t width = 1920
+12-31 20:20:00.807 D/CCodec  ( 3138):   Rect crop(0, 0, 1919, 1079)
+12-31 20:20:00.807 D/CCodec  ( 3138): }
+12-31 20:20:00.807 D/CCodec  ( 3138): setup formats output: AMessage(what = 0x00000000) = {
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t android._color-format = 2135033992
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t android._video-scaling = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t rotation-degrees = 0
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-standard = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-range = 2
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-transfer = 3
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t sar-height = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t sar-width = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   Rect crop(0, 0, 1919, 1079)
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t width = 1920
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t height = 1080
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t max-height = 1080
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t max-width = 1920
+12-31 20:20:00.807 D/CCodec  ( 3138):   string mime = "video/raw"
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t android._dataspace = 260
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-format = 2130708361
+12-31 20:20:00.807 D/CCodec  ( 3138): }
+12-31 20:20:00.808 I/CCodecConfig( 3138): query failed after returning 12 values (BAD_INDEX)
+12-31 20:20:00.808 D/MediaCodec( 3138): keep callback message for reclaim
+12-31 20:20:00.813 W/Codec2Client( 3138): query -- param skipped: index = 1342179345.
+12-31 20:20:00.813 W/Codec2Client( 3138): query -- param skipped: index = 2415921170.
+12-31 20:20:00.813 W/Codec2Client( 3138): query -- param skipped: index = 1610614798.
+12-31 20:20:00.814 D/C2Store ( 3138): Using DMABUF Heaps
+12-31 20:20:00.814 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-31 20:20:00.814 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Query output surface allocator returned 0 params => BAD_INDEX (6)
+12-31 20:20:00.815 I/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Created output block pool with allocatorID 18 => poolID 28 - OK
+12-31 20:20:00.815 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Configured output block pool ids 28 => OK
+12-31 20:20:00.815 D/Codec2-OutputBufferQueue( 3138): C2SurfaceSyncMemory created 20(20)
+12-31 20:20:00.815 D/Codec2-OutputBufferQueue( 3138): remote graphic buffer migration 0/0
+12-31 20:20:00.815 D/Codec2Client( 3138): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-31 20:20:00.815 D/Codec2Client( 3138): setOutputSurface -- generation=3213313 consumer usage=0x900 sync
+12-31 20:20:00.815 D/C2BqBuffer(  467): local generation change 3213313 , bqId: 13477607374849 migrated buffers # 0
+12-31 20:20:00.815 D/Codec2Client( 3138): Surface configure completed
+12-31 20:20:00.816 I/DMABUFHEAPS( 3138): Using DMA-BUF heap named: system
+12-31 20:20:00.817 W/ResourceManagerService(  462): Ignoring request to add new resource entry with value <= 0
+12-31 20:20:00.818 D/BufferPoolAccessor2.0(  462): bufferpool2 0x7a7b18867c58 : 0(0 size) total buffers - 0(0 size) used buffers - 96/104 (recycle/alloc) - 8/198 (fetch/transfer)
+12-31 20:20:00.818 D/BufferPoolAccessor2.0(  462): Destruction - bufferpool2 0x7a7b18867c58 cached: 0/0M, 0/0% in use; allocs: 104, 92% recycled; transfers: 198, 96% unfetched
+12-31 20:20:00.818 D/BufferPoolAccessor2.0(  462): bufferpool2 0x7a7b18868348 : 0(0 size) total buffers - 0(0 size) used buffers - 94/102 (recycle/alloc) - 8/198 (fetch/transfer)
+12-31 20:20:00.818 D/BufferPoolAccessor2.0(  462): Destruction - bufferpool2 0x7a7b18868348 cached: 0/0M, 0/0% in use; allocs: 102, 92% recycled; transfers: 198, 96% unfetched
+12-31 20:20:00.818 D/SimpleC2Component(  467): Using output block pool with poolID 28 => got 28 - 0
+12-31 20:20:00.823 I/hwservicemanager(  153): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-31 20:20:01.021 I/servicemanager(    0): Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-31 20:20:00.824 I/Gralloc4(  467): mapper 4.x is not supported
+12-31 20:20:00.951 D/OomAdjuster(  534): Not killing cached processes
+12-31 20:20:00.951 D/ActivityManager(  534): sync unfroze 1106 com.android.settings for 10
+12-31 20:20:00.951 D/ActivityManager(  534): sync unfroze 2208 com.android.dynsystem:dynsystem for 10
+12-31 20:20:00.952 D/ActivityManager(  534): sync unfroze 2169 com.android.dynsystem for 10
+12-31 20:20:00.952 D/ActivityManager(  534): sync unfroze 2118 com.android.localtransport for 10
+12-31 20:20:00.952 D/ActivityManager(  534): sync unfroze 1608 com.android.keychain for 10
+12-31 20:20:01.014 D/CCodecConfig( 3138): c2 config diff is   c2::u32 output.delay.value = 5
+12-31 20:20:01.014 D/Codec2-OutputBufferQueue( 3138): set max dequeue count 15 from update
+12-31 20:20:01.168 D/CCodecConfig( 3138): c2 config diff is   c2::u32 raw.color.matrix = 1
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.color.primaries = 1
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.color.transfer = 3
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.height = 1080
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.left = 0
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.top = 0
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.width = 1920
+12-31 20:20:01.170 I/hwservicemanager(  153): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-31 20:20:01.171 D/NdkImageReader( 3138): acquireImageLocked: Overriding buffer format YUV_420_888 to 0x32315659.
+12-31 20:20:01.945 I/netd    (  347): tetherGetStats() -> {[]} <9.25ms>
+12-31 20:20:01.951 I/netd    (  347): bandwidthSetGlobalAlert(2097152) <0.22ms>
+12-31 20:20:01.954 D/NetworkStatsObservers(  534): Unregistering RequestInfo from pid/uid:534/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInByte
+12-31 20:20:01.954 I/netd    (  347): bandwidthRemoveInterfaceQuota(eth0) <0.85ms>
+12-31 20:20:01.955 I/netd    (  347): bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.45ms>
+12-31 20:20:02.512 D/ActivityManager(  534): freezing 1723 android.process.acore
+12-31 20:20:02.699 D/EGL_emulation( 3138): app_time_stats: avg=177.11ms min=27.19ms max=1617.20ms count=14
+12-31 20:20:02.703 I/Choreographer( 3138): Skipped 78 frames!  The application may be doing too much work on its main thread.
+12-31 20:20:02.780 D/ActivityManager(  534): freezing 3089 com.android.webview:webview_apk
+12-31 20:20:02.795 I/OpenGLRenderer( 3138): Davey! duration=1516ms; Flags=0, FrameTimelineVsyncId=9236, IntendedVsync=131003812897, Vsync=131003812897, InputEventId=0, HandleInputStart=131004141192, AnimationStart=131004144257, PerformTraversalsStart=131004742353, DrawStart=131004897293, FrameDeadli
+12-31 20:20:02.842 W/BpBinder( 3275): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other in
+12-31 20:20:02.842 W/ProcessState( 3275): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-31 20:20:03.174 I/servicemanager(    0): Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-31 20:20:02.980 I/hwservicemanager(  153): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-31 20:20:02.980 I/Gralloc4( 3275): mapper 4.x is not supported
+12-31 20:20:03.016 I/OpenGLRenderer( 3138): Davey! duration=1457ms; Flags=0, FrameTimelineVsyncId=9307, IntendedVsync=131203812889, Vsync=132503812837, InputEventId=0, HandleInputStart=132508846388, AnimationStart=132508849543, PerformTraversalsStart=132515065783, DrawStart=132515230397, FrameDeadli
+12-31 20:20:03.705 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:03.706 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:03.707 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:03.728 I/resolv  (  347): res_nsend: used send_dg 102 terrno: 0
+12-31 20:20:03.728 I/resolv  (  347): doQuery: rcode=0, ancount=4, return value=102
+12-31 20:20:03.775 I/resolv  (  347): res_nsend: used send_dg 150 terrno: 0
+12-31 20:20:03.775 I/resolv  (  347): doQuery: rcode=0, ancount=4, return value=150
+12-31 20:20:03.928 D/EGL_emulation( 3138): app_time_stats: avg=153.68ms min=71.44ms max=366.30ms count=8
+12-31 20:20:05.820 D/BufferPoolAccessor2.0(  462): evictor expired: 2, evicted: 0
+12-31 20:20:06.258 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:06.636 I/chromium( 3138): [INFO:CONSOLE(31)] "Allow attribute will take precedence over 'allowfullscreen'.", source: https://vietnamese.pureeye.art/film.js?v=7804281b (31)
+12-31 20:20:06.642 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:06.642 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:06.642 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:06.678 I/resolv  (  347): res_nsend: used send_dg 188 terrno: 0
+12-31 20:20:06.678 I/resolv  (  347): res_nsend: used send_dg 332 terrno: 0
+12-31 20:20:06.678 I/resolv  (  347): doQuery: rcode=0, ancount=17, return value=332
+12-31 20:20:06.678 I/resolv  (  347): doQuery: rcode=0, ancount=5, return value=188
+12-31 20:20:06.679 D/EGL_emulation( 3138): app_time_stats: avg=916.70ms min=300.20ms max=1996.28ms count=3
+12-31 20:20:06.941 I/chromium( 3138): [INFO:CONSOLE(26)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube-nocookie.com') does not match the recipient window's origin ('https://vietnamese.pureeye.art').", source: https://vietnamese.pureeye.art/film.js?
+12-31 20:20:07.239 I/chromium( 3138): [INFO:CONSOLE(26)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube-nocookie.com') does not match the recipient window's origin ('https://vietnamese.pureeye.art').", source: https://vietnamese.pureeye.art/film.js?
+12-31 20:20:07.328 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-31 20:20:07.333 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:07.335 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:07.335 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:07.337 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:07.337 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:07.338 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:07.340 I/resolv  (  347): res_nsend: used send_dg 63 terrno: 0
+12-31 20:20:07.340 I/resolv  (  347): doQuery: rcode=0, ancount=1, return value=63
+12-31 20:20:07.341 I/resolv  (  347): res_nsend: used send_dg 157 terrno: 0
+12-31 20:20:07.341 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=157
+12-31 20:20:07.342 I/resolv  (  347): res_nsend: used send_dg 51 terrno: 0
+12-31 20:20:07.342 I/resolv  (  347): doQuery: rcode=0, ancount=1, return value=51
+12-31 20:20:07.348 I/resolv  (  347): res_nsend: used send_dg 253 terrno: 0
+12-31 20:20:07.348 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=253
+12-31 20:20:07.672 D/CompatibilityChangeReporter(  534): Compat change id reported: 161145287; UID 10141; state: ENABLED
+12-31 20:20:07.675 I/chromium( 3138): [INFO:CONSOLE(1005)] "The deviceorientation events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features", source: https://www.youtube-nocookie.com/s/player/e03ac44d/player_embed_es6_tc
+12-31 20:20:07.742 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:07.744 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:07.745 I/resolv  (  347): resolv_cache_lookup: FOUND IN CACHE entry=0x711ee88382b0
+12-31 20:20:07.745 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=160
+12-31 20:20:07.745 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:07.751 I/resolv  (  347): res_nsend: used send_dg 256 terrno: 0
+12-31 20:20:07.752 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=256
+12-31 20:20:07.788 D/EGL_emulation( 3138): app_time_stats: avg=369.81ms min=202.94ms max=696.70ms count=3
+12-31 20:20:08.170 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:08.170 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:08.175 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:08.185 I/resolv  (  347): res_nsend: used send_dg 257 terrno: 0
+12-31 20:20:08.186 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=257
+12-31 20:20:08.192 I/resolv  (  347): res_nsend: used send_dg 161 terrno: 0
+12-31 20:20:08.192 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=161
+12-31 20:20:08.533 D/StatusBarIconController(  872): ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-31 20:20:08.660 W/cr_media( 3138): Requires MODIFY_AUDIO_SETTINGS and RECORD_AUDIO. No audio device will be available for recording
+12-31 20:20:08.661 I/CameraManagerGlobal( 3138): Connecting to camera service
+12-31 20:20:08.747 I/chromium( 3138): [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-31 20:20:08.769 I/resolv  (  347): GetAddrInfoHandler::run: {103 103 103 983143 10141 0}
+12-31 20:20:08.770 I/resolv  (  347): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:08.772 I/resolv  (  347): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:08.781 I/resolv  (  347): res_nsend: used send_dg 167 terrno: 0
+12-31 20:20:08.781 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=167
+12-31 20:20:08.790 I/resolv  (  347): res_nsend: used send_dg 263 terrno: 0
+12-31 20:20:08.791 I/resolv  (  347): doQuery: rcode=0, ancount=8, return value=263
+12-31 20:20:09.192 I/netd    (  347): setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.04ms>
+12-31 20:20:09.192 I/netd    (  347): setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.02ms>
+12-31 20:20:09.192 I/netd    (  347): setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.02ms>
+12-31 20:20:09.192 I/netd    (  347): setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-31 20:20:09.831 D/BufferPoolAccessor2.0( 3138): bufferpool2 0x7820afe39ac8 : 5(10485760 size) total buffers - 4(8388608 size) used buffers - 34/39 (recycle/alloc) - 6/35 (fetch/transfer)
+12-31 20:20:09.831 D/BufferPoolAccessor2.0( 3138): evictor expired: 1, evicted: 1
+12-31 20:20:10.956 D/OomAdjuster(  534): Not killing cached processes
+12-31 20:20:15.270 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:17.614 W/cr_MediaCodecBridge( 3138): Releasing: c2.android.avc.decoder
+12-31 20:20:17.614 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe37d00, reason connectToSurface
+12-31 20:20:17.614 I/MediaCodec( 3138): [c2.android.avc.decoder] setting surface generation to 3213314
+12-31 20:20:17.614 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe37d00, reason connectToSurface(reconnect)
+12-31 20:20:17.614 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe37d00, reason connectToSurface(reconnect)
+12-31 20:20:17.615 D/Codec2-OutputBufferQueue( 3138): C2SurfaceSyncMemory created 20(20)
+12-31 20:20:17.615 D/Codec2-OutputBufferQueue( 3138): remote graphic buffer migration 0/0
+12-31 20:20:17.615 D/Codec2Client( 3138): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-31 20:20:17.615 D/Codec2Client( 3138): setOutputSurface -- generation=3213314 consumer usage=0x900 sync
+12-31 20:20:17.616 D/C2BqBuffer(  467): local generation change 3213314 , bqId: 13477607374850 migrated buffers # 0
+12-31 20:20:17.616 D/Codec2Client( 3138): Surface configure completed
+12-31 20:20:17.616 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe35af0, reason disconnectFromSurface
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.618 W/cr_MediaCodecBridge( 3138): Codec released
+12-31 20:20:17.621 D/C2BqBuffer(  467): configuring null producer: igbp_information(0)
+12-31 20:20:17.621 I/hw-BpHwBinder( 3138): onLastStrongRef automatically unlinking death recipients
+12-31 20:20:17.621 I/hw-BpHwBinder(  467): onLastStrongRef automatically unlinking death recipients
+12-31 20:20:17.621 D/BufferPoolAccessor2.0( 3138): bufferpool2 0x7820afe39ac8 : 0(0 size) total buffers - 0(0 size) used buffers - 34/39 (recycle/alloc) - 6/35 (fetch/transfer)
+12-31 20:20:17.622 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe37d00, reason disconnectFromSurface
+12-31 20:20:17.622 D/MediaCodec( 3138): flushMediametrics
+12-31 20:20:17.622 D/MediaCodec( 3138): flushMediametrics
+12-31 20:20:17.622 W/MediaCodec( 3138): no metrics handle found
+12-31 20:20:18.532 D/StatusBarIconController(  872): ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-31 20:20:18.692 W/BpBinder( 3352): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other in
+12-31 20:20:18.692 W/ProcessState( 3352): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-31 20:20:18.709 I/hwservicemanager(  153): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-31 20:20:18.709 I/Gralloc4( 3352): mapper 4.x is not supported
+12-31 20:20:18.905 I/servicemanager(    0): Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-31 20:20:19.015 D/EGL_emulation( 3138): app_time_stats: avg=1246.40ms min=30.05ms max=10332.92ms count=9
+12-31 20:20:20.108 D/EGL_emulation( 3138): app_time_stats: avg=546.55ms min=36.19ms max=1056.90ms count=2
+12-31 20:20:20.352 D/WifiNl80211Manager(  534): Scan result ready event
+12-31 20:20:20.352 D/WifiNative(  534): Scan result ready event
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 1106 com.android.settings
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 2208 com.android.dynsystem:dynsystem
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 2169 com.android.dynsystem
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 2118 com.android.localtransport
+12-31 20:20:20.966 D/ActivityManager(  534): freezing 1608 com.android.keychain
+12-31 20:20:20.977 D/AutofillManagerService(  534): onBackKeyPressed()
+12-31 20:20:21.275 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:22.356 D/ConnectivityService(  534): handleLingerComplete for [103 WIFI]
+12-31 20:20:22.622 D/BufferPoolAccessor2.0( 3138): bufferpool2 0x7820afe39ac8 : 0(0 size) total buffers - 0(0 size) used buffers - 34/39 (recycle/alloc) - 6/35 (fetch/transfer)
+12-31 20:20:22.622 D/BufferPoolAccessor2.0( 3138): evictor expired: 1, evicted: 1
+12-31 20:20:23.086 D/EGL_emulation( 3138): app_time_stats: avg=1489.01ms min=950.03ms max=2028.00ms count=2
+12-31 20:20:24.131 D/EGL_emulation( 3138): app_time_stats: avg=522.38ms min=56.78ms max=987.97ms count=2
+12-31 20:20:26.216 D/ConnectivityService(  534): handleLingerComplete for [102 CELLULAR]
+12-31 20:20:26.216 I/ConnectivityService(  534): Update capabilities for net 102 : -FOREGROUND
+12-31 20:20:26.217 I/Netd    (  347): Destroyed 4 sockets for netId 102 permission=1 in 556us
+12-31 20:20:26.219 I/netd    (  347): networkSetPermissionForNetwork(102, 1) <2.33ms>
+12-31 20:20:26.245 D/EGL_emulation( 3138): app_time_stats: avg=1057.00ms min=217.47ms max=1896.52ms count=2
+12-31 20:20:27.283 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:28.534 D/StatusBarIconController(  872): ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-31 20:20:28.551 D/EGL_emulation(  872): app_time_stats: avg=28503.70ms min=28503.70ms max=28503.70ms count=1
+12-31 20:20:30.287 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:33.291 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:38.532 D/StatusBarIconController(  872): ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-31 20:20:44.103 D/EGL_emulation( 3138): app_time_stats: avg=17858.10ms min=17858.10ms max=17858.10ms count=1
+12-31 20:20:45.280 D/EGL_emulation( 3138): app_time_stats: avg=293.41ms min=25.41ms max=530.90ms count=4
+12-31 20:20:45.305 D/StatusBarIconController(  872): ignoring old pipeline callback because the new wifi icon is enabled
+12-31 20:20:46.351 D/EGL_emulation( 3138): app_time_stats: avg=356.79ms min=217.67ms max=553.19ms count=3
+12-31 20:20:47.132 I/netd    (  347): tetherGetStats() -> {[]} <3.86ms>
+12-31 20:20:47.139 I/netd    (  347): bandwidthSetGlobalAlert(2097152) <0.08ms>
+12-31 20:20:47.140 I/netd    (  347): bandwidthRemoveInterfaceQuota(eth0) <0.46ms>
+12-31 20:20:47.141 I/netd    (  347): bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <0.49ms>
+12-31 20:20:47.682 W/BpBinder( 3368): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other in
+12-31 20:20:47.682 W/ProcessState( 3368): Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-31 20:20:47.695 I/hwservicemanager(  153): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-31 20:20:47.695 I/Gralloc4( 3368): mapper 4.x is not supported
+12-31 20:20:47.892 I/servicemanager(    0): Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest.
+12-31 20:20:48.051 D/EGL_emulation( 3138): app_time_stats: avg=566.72ms min=287.26ms max=953.05ms count=3

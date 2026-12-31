@@ -1,0 +1,9 @@
+success
+test-android-a33: pass, 24 good; 
+test-android-a33-b: gone, 4 good; the test stopped: WebSocketConnectionClosedException('Connection to remote host was lost.') | l/lib/python3.14/site-packages/websocket/_socket.py", line 143, ; still running: 
+test-android-a33-c: pass, 25 good; 
+test-android-a34-google: gone, 22 good; the test stopped: WebSocketConnectionClosedException('Connection to remote host was lost.') | l/lib/python3.14/site-packages/websocket/_socket.py", line 143, ; the test phone itself: List of devices attached | uptime ; still running: 
+test-android-a34-plain: gone, 20 good; the test stopped: WebSocketConnectionClosedException('Connection to remote host was lost.') | l/lib/python3.14/site-packages/websocket/_socket.py", line 143, ; the test phone itself: List of devices attached | uptime ; still running: 
+test-android-a35: pass, 24 good; 
+test-android-a35-b: gone, 17 good; the test stopped: WebSocketConnectionClosedException('Connection to remote host was lost.') | l/lib/python3.14/site-packages/websocket/_socket.py", line 143, ; the test phone itself: List of devices attached | uptime ; still running: 
+test-android-a35-c: pass, 24 good; 

@@ -1,0 +1,127 @@
+[
+ [
+  "first start without internet: page",
+  true,
+  "Xin ch\u00e0o!\n0\ndays in a row\n0/300\nlessons finished\n0\nwords and sentences in traini"
+ ],
+ [
+  "first start without internet: voices of the first level are on the device",
+  true,
+  "1064"
+ ],
+ [
+  "first start without internet: voices in lesson s01",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "first start without internet: voices in lesson t01",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/t/....mp3\"}"
+ ],
+ [
+  "first start without internet: voices in lesson d03",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "first start without internet: #/advanced",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/read/rd-02/2",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/exam",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/tones",
+  true,
+  ""
+ ],
+ [
+  "first start without internet: #/offline",
+  true,
+  ""
+ ],
+ [
+  "connected but no internet: page",
+  true,
+  "Xin ch\u00e0o!\n0\ndays in a row\n0/300\nlessons finished\n0\nwords and sentences in traini"
+ ],
+ [
+  "connected but no internet: voices",
+  true,
+  ""
+ ],
+ [
+  "online: newest page",
+  true,
+  "7804281b"
+ ],
+ [
+  "online: same version as the website",
+  true,
+  "7804281b"
+ ],
+ [
+  "online: film",
+  true,
+  ""
+ ],
+ [
+  "Google's services on the test phone restarted; app opened again",
+  true,
+  "tyManager: Killing 5837:art.pureeye.vietnamesepath/u0a192 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)"
+ ],
+ [
+  "film from YouTube in the app",
+  true,
+  "{\"here\":\"#/videos/t01\",\"frame\":true,\"answers\":6,\"at\":null,\"first\":\"{\\\"event\\\":\\\"onReady\\\",\\\"info\\\":null,\\\"channel\\\":\\\"widget\\\",\\\"id\\\":1}\"}"
+ ],
+ [
+  "back button",
+  true,
+  "#/home"
+ ],
+ [
+  "one more level from GitHub",
+  true,
+  "Everything you chose is on this device. You can switch the internet off now."
+ ],
+ [
+  "the test stopped",
+  false,
+  "WebSocketConnectionClosedException('Connection to remote host was lost.') | l/lib/python3.14/site-packages/websocket/_socket.py\", line 143, in recv\n    raise WebSocketConnectionClosedException(\"Connection to remote host was lost.\")\nwebsocket._exceptions.WebSocketConnectionClosedException: Connection to remote host was lost.\n"
+ ],
+ [
+  "computer behind the phone",
+  true,
+  "nothing special"
+ ],
+ [
+  "Google's services on the test phone restarted and ended the app",
+  true,
+  ".930 I/ActivityManager(  519): Killing 5837:art.pureeye.vietnamesepath/u0a192 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)"
+ ],
+ [
+  "the test phone itself",
+  false,
+  "List of devices attached | uptime "
+ ],
+ [
+  "crash log",
+  true,
+  ""
+ ],
+ [
+  "still running",
+  false,
+  ""
+ ]
+]

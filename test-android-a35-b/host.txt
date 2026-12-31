@@ -1,0 +1,59 @@
+[Thu Dec 31 20:16:31 2026] /dev/sr0: Can't lookup blockdev
+[Thu Dec 31 20:16:31 2026] mana 7870:00:00.0 ens1: Configured vPort 0 PD 18 DB 16
+[Thu Dec 31 20:16:31 2026] mana 7870:00:00.0 ens1: Configured steering vPort 0 entries 64
+[Thu Dec 31 20:16:31 2026] hv_netvsc f8615163-0000-1000-2000-7ced8de10590 eth0: Data path switched to VF: ens1
+[Thu Dec 31 20:16:31 2026] mana 7870:00:00.0 mana_0: Port: 1 Link ACTIVE
+[Thu Dec 31 20:16:32 2026] 8021q: 802.1Q VLAN Support v1.8
+[Thu Dec 31 20:16:32 2026] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+[Thu Dec 31 20:16:32 2026] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+[Thu Dec 31 20:16:32 2026] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+[Thu Dec 31 20:16:32 2026] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2
+[Thu Dec 31 20:16:32 2026] cfg80211: failed to load regulatory.db
+[Thu Dec 31 20:16:32 2026] hv_netvsc f8615163-0000-1000-2000-7ced8de10590 eth0: Data path switched from VF: ens1
+[Thu Dec 31 20:16:32 2026] mana 7870:00:00.0 ens1: Configured steering vPort 0 entries 64
+[Thu Dec 31 20:16:32 2026] mana 7870:00:00.0 mana_0: Port: 1 Link DOWN
+[Thu Dec 31 20:16:32 2026] mana 7870:00:00.0 ens1: Configured vPort 0 PD 18 DB 16
+[Thu Dec 31 20:16:32 2026] mana 7870:00:00.0 ens1: Configured steering vPort 0 entries 64
+[Thu Dec 31 20:16:32 2026] hv_netvsc f8615163-0000-1000-2000-7ced8de10590 eth0: Data path switched to VF: ens1
+[Thu Dec 31 20:16:32 2026] mana 7870:00:00.0 mana_0: Port: 1 Link ACTIVE
+[Thu Dec 31 20:16:34 2026] EXT4-fs (nvme0n1p1): resizing filesystem from 19370235 to 39031035 blocks
+[Thu Dec 31 20:16:35 2026] EXT4-fs (nvme0n1p1): resized filesystem to 39031035
+[Thu Dec 31 20:16:35 2026] ephemeral0: Can't lookup blockdev
+[Thu Dec 31 20:16:35 2026] systemd-fstab-generator[851]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[Thu Dec 31 20:16:36 2026] ephemeral0: Can't lookup blockdev
+[Thu Dec 31 20:16:36 2026] kauditd_printk_skb: 175 callbacks suppressed
+[Thu Dec 31 20:16:36 2026] audit: type=1400 audit(1798748196.286:186): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/journal/socket" pid=1081 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[Thu Dec 31 20:16:36 2026] audit: type=1400 audit(1798748196.286:187): apparmor="DENIED" operation="capable" class="cap" profile="systemd-detect-virt" pid=1081 comm="systemd-detect-" capability=38  capname="perfmon"
+[Thu Dec 31 20:16:36 2026] audit: type=1400 audit(1798748196.286:188): apparmor="DENIED" operation="sendmsg" class="file" profile="systemd-detect-virt" name="/att/systemd-detect-virt/run/systemd/notify" pid=1081 comm="systemd-detect-" requested_mask="w" denied_mask="w" fsuid=0 ouid=0
+[Thu Dec 31 20:16:36 2026] block nvme0n1: No UUID available providing old NGUID
+[Thu Dec 31 20:16:36 2026] audit: type=1400 audit(1798748196.472:189): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="rsyslogd" pid=1033 comm="apparmor_parser"
+[Thu Dec 31 20:16:36 2026] NET: Registered PF_QIPCRTR protocol family
+[Thu Dec 31 20:16:36 2026] loop0: detected capacity change from 0 to 8
+[Thu Dec 31 20:16:36 2026] audit: type=1400 audit(1798748196.830:190): apparmor="STATUS" operation="profile_replace" info="same as current profile, skipping" profile="unconfined" name="/usr/lib/snapd/snap-confine" pid=1292 comm="apparmor_parser"
+[Thu Dec 31 20:16:37 2026] audit: type=1400 audit(1798748197.137:191): apparmor="STATUS" operation="profile_load" profile="unconfined" name="docker-default" pid=1439 comm="apparmor_parser"
+[Thu Dec 31 20:16:37 2026] Initializing XFRM netlink socket
+[Thu Dec 31 20:16:37 2026] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+[Thu Dec 31 20:16:37 2026] systemd-fstab-generator[1658]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[Thu Dec 31 20:16:40 2026] systemd-fstab-generator[1863]: 'ephemeral0' is not a device path, ignoring x-systemd.device-timeout= option.
+[Thu Dec 31 20:16:40 2026] Adding 3145724k swap on /swapfile.  Priority:-1 extents:23 across:153100288k SS
+[Thu Dec 31 20:17:17 2026] hv_balloon: Max. dynamic memory size: 16384 MB
+[Thu Dec 31 20:18:08 2026] kvm: kvm [2768]: vcpu0, guest rIP: 0xffffffffab609cbd Unhandled WRMSR(0xc0010007) = 0xffff
+               total        used        free      shared  buff/cache   available
+Mem:           15983        1057       12367          45        2931       14925
+Swap:           3071           0        3071
+/dev/root       145G   66G   79G  46% /
+    PID   RSS STAT     ELAPSED COMMAND
+   1972 118940 Sl        06:41 Runner.Worker
+   1902 116880 Sl        06:43 provjobd1251850
+   1951 87796 Sl         06:42 Runner.Listener
+   1291 82200 Ssl        06:47 dockerd
+   2332 63064 Sl         06:10 MainThread
+    907 56004 Ss         06:47 php-fpm8.5
+   1241 43808 Sl         06:47 ExtHandler
+total 16
+drwxr-xr-x 3 runner runner 4096 Dec 31 20:18 .
+drwxr-xr-x 3 runner runner 4096 Dec 31 20:18 ..
+drwxr-xr-x 4 runner runner 4096 Dec 31 20:18 test.avd
+-rw-r--r-- 1 runner runner   81 Dec 31 20:18 test.ini
+netsimd
+emu-crash-37.3.10.db

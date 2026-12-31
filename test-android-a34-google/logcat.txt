@@ -1,0 +1,918 @@
+/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.114 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.114 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.114 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.122 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.135 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.135 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [com.google.android.as, com.google.android.as.oss]
+12-31 20:21:08.135 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.135 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.135 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.145 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.146 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.150 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.150 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+12-31 20:21:08.150 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.150 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.150 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.154 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.156 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.157 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.158 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.158 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.159 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.168 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.168 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.169 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+12-31 20:21:08.169 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.169 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.169 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.170 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.170 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.170 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.174 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.175 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.175 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:21:08.175 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.175 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.175 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.175 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.175 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.176 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.176 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.178 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.178 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.182 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.183 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.184 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.190 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.198 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.203 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.210 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.221 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.228 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.228 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.230 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.230 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.230 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.230 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.231 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.231 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.232 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.233 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.235 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.246 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.258 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.265 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.270 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.278 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.283 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.285 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.285 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.287 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.android.phone]
+12-31 20:21:08.287 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.288 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.288 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.288 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.289 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.292 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.292 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.297 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.303 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.304 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui]
+12-31 20:21:08.304 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.304 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.304 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.305 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.307 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.307 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.307 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.308 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.309 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.312 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.312 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.312 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.312 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.312 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.313 W/libc    ( 3233): Access denied finding property "persist.adb.tls_server.enable"
+12-31 20:21:08.313 W/libc    ( 3233): Access denied finding property "service.adb.tls.port"
+12-31 20:21:08.318 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.320 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.320 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.320 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.320 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.344 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.353 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.364 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.368 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.368 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.368 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.368 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.368 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.369 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.371 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.371 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.371 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.371 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.371 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.379 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.392 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.398 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.406 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.406 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher]
+12-31 20:21:08.406 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.406 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.406 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.408 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.410 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.410 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.410 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.410 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.411 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.421 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.426 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.435 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.443 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.443 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.443 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.443 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.443 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.445 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.448 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.448 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.448 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.448 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.452 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.472 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.473 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.473 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.473 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.473 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.474 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.476 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.481 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.481 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.481 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.482 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.485 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.489 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.489 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.489 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.489 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.489 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.491 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.493 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.494 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.494 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.494 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.495 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.501 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.506 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.506 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+12-31 20:21:08.506 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.508 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.508 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.510 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.511 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.511 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.511 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.512 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.516 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.522 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.531 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.536 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.536 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.539 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.android.systemui]
+12-31 20:21:08.539 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.539 I/AiAiEcho( 1592): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-31 20:21:08.539 I/AiAiEcho( 1592): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-31 20:21:08.541 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.541 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.541 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.542 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.542 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.544 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.551 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.553 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.553 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.553 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.553 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.553 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.555 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.559 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.561 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.561 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.561 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.562 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.573 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.577 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.577 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.578 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.578 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.579 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.581 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.581 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.581 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.581 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.581 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.586 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.597 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.604 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.613 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.616 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.616 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.android.settings]
+12-31 20:21:08.616 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.616 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.617 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.619 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.619 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.619 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.620 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.621 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.630 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.638 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.638 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.639 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.639 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.639 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.640 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.641 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.641 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.642 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.643 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.644 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.644 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.644 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.645 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.646 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.655 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.668 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.674 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.676 I/RescueParty(  519): Starting to observe: [android], updated namespace: lmkd_native
+12-31 20:21:08.676 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.676 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.676 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.676 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.676 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.678 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.682 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.869 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-31 20:21:08.872 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-31 20:21:08.873 I/init    (    0): starting service 'exec 24 (/system/bin/lmkd --reinit)'...
+12-31 20:21:08.686 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.686 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:21:08.686 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.686 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.686 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.689 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.689 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.690 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.690 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.691 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.693 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.889 I/init    (    0): ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 7038
+12-31 20:21:08.700 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.706 I/lowmemorykiller(  134): lmkd data connection established
+12-31 20:21:08.707 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.713 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.720 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.727 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.731 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.737 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.738 I/lowmemorykiller(  134): Using psi monitors for memory pressure detection
+12-31 20:21:08.738 I/lowmemorykiller(  134): Properties reinitilized
+12-31 20:21:08.738 I/lowmemorykiller( 7038): lmkd updated properties successfully
+12-31 20:21:08.738 I/lowmemorykiller(  134): lmkd data connection dropped
+12-31 20:21:08.738 I/lowmemorykiller(  134): closing lmkd data connection
+12-31 20:21:08.929 I/init    (    0): Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 7038) exited with status 0 oneshot service took 0.053000 seconds in background
+12-31 20:21:08.741 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.931 I/init    (    0): Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 7038) process group...
+12-31 20:21:08.745 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.745 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.745 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.745 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.745 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.746 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.749 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.750 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.751 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.751 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.751 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.755 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.762 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.769 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.770 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.bluetooth]
+12-31 20:21:08.770 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.770 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.770 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.771 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.773 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.773 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.773 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.773 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.775 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.781 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.785 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.786 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.apps.nexuslauncher, com.android.systemui]
+12-31 20:21:08.786 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.786 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.786 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.788 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.788 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.789 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.789 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.789 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.789 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.792 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.798 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.798 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.798 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.798 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.798 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.800 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.800 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.802 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.802 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.802 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.802 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.802 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.807 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.807 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.807 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.807 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.807 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.809 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.810 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.813 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.813 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.813 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.813 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.818 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.824 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.824 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.824 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.824 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.825 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.829 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.829 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.829 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.830 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.835 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.840 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.840 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+12-31 20:21:08.840 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.840 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.841 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.841 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.842 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.843 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.843 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.845 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.846 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.846 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.851 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.851 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.android.settings]
+12-31 20:21:08.851 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.851 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:08.851 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.852 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.854 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.854 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.855 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.855 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.856 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.866 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.869 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:08.870 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:08.870 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:08.870 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:08.870 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.872 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.873 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:08.873 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:08.873 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:08.874 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:08.876 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.882 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.893 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.901 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.908 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.914 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.921 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.928 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.969 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.984 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:08.991 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.000 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.006 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.012 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.017 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.022 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.026 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.038 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.051 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.053 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.059 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.065 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.069 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.075 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.079 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.079 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.079 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.079 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.079 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.081 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.082 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.085 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.086 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.086 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.086 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.092 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.101 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.106 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.106 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.106 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.106 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.106 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.107 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.108 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.109 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.109 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.109 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.110 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.116 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.120 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.121 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.121 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.121 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.121 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.121 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.124 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.125 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.125 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.125 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.125 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.126 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.133 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.142 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.150 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.161 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.168 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.174 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.180 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.184 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.189 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.194 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.198 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.198 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.198 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.198 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.198 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.200 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.204 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.204 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.204 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.205 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.206 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.213 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.213 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.213 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.213 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.213 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.215 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.217 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.217 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.217 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.218 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.218 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.224 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.229 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.236 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.241 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.244 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.244 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.244 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.244 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.244 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.246 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.248 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.248 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.248 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.249 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.250 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.256 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.261 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.266 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.272 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.277 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.283 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.291 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.296 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.303 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.311 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.319 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.327 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.336 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.345 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.352 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.359 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.365 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.372 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.378 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.385 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.392 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.400 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.409 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.417 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.424 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.431 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.438 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.445 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.449 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.449 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.449 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.449 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.449 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.450 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.453 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.453 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.453 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.453 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.453 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.458 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.463 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.463 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.463 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.464 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.464 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.465 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.467 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.468 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.469 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.469 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.469 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.479 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.485 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.485 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.485 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.485 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.485 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.487 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.489 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.489 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.490 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.490 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.493 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.500 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.500 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.500 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.500 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.500 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.502 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.505 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.505 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.506 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.507 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.509 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.517 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.524 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.531 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.535 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.535 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.535 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.535 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.535 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.536 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.537 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.540 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.540 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.540 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.540 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.541 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.546 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.553 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.561 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.568 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.578 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.586 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.593 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.599 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.605 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.613 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.620 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.627 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.629 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:09.630 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:09.630 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:09.630 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:09.630 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:09.630 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.631 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.632 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:09.633 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:09.633 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:09.633 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:09.635 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.642 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.648 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.658 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.665 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.677 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:09.689 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:10.382 D/ActivityManager(  519): freezing 1790 com.google.android.youtube
+12-31 20:21:10.415 D/ActivityManager(  519): freezing 2954 com.google.android.dialer
+12-31 20:21:10.535 D/ActivityManager(  519): freezing 3963 com.google.android.gm
+12-31 20:21:11.153 I/ActivityManager(  519): Force stopping art.pureeye.vietnamesepath appid=10192 user=0: from pid 7043
+12-31 20:21:11.166 D/CarrierSvcBindHelper( 1042): onHandleForceStop: [art.pureeye.vietnamesepath]
+12-31 20:21:11.339 I/AppsFilter(  519): interaction: PackageSetting{434cce3 art.pureeye.vietnamesepath/10192} -> PackageSetting{b7a96e0 com.google.android.contacts/10153} BLOCKED
+12-31 20:21:11.800 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.819 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.849 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.878 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.890 I/NearbyConnections( 6314): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+12-31 20:21:11.892 I/NearbySharing( 6314): ReceiveSurfaceService started [CONTEXT service_id=194 ]
+12-31 20:21:11.895 I/NearbySharing( 6343): Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-31 20:21:11.904 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.944 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.957 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.983 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:11.991 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.011 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.034 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.057 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.071 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.083 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.096 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.115 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:12.116 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android]
+12-31 20:21:12.116 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:12.116 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:12.116 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:12.120 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:12.120 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:12.120 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:12.122 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:12.124 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:12.127 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.136 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.140 I/PackageWatchdog(  519): Syncing state, reason: observing new packages
+12-31 20:21:12.140 D/PackageWatchdog(  519): rescue-party-observer added the following packages to monitor [android, com.google.android.apps.nexuslauncher, com.android.systemui]
+12-31 20:21:12.140 I/PackageWatchdog(  519): Syncing state, reason: updated observers
+12-31 20:21:12.140 I/PackageWatchdog(  519): Not pruning observers, elapsed time: 0ms
+12-31 20:21:12.140 I/PackageWatchdog(  519): Saving observer state to file
+12-31 20:21:12.143 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:12.144 I/ExplicitHealthCheckController(  519): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:21:12.145 I/ExplicitHealthCheckController(  519): Service initialized, syncing requests
+12-31 20:21:12.145 I/PackageWatchdog(  519): Syncing health check requests for packages: {}
+12-31 20:21:12.145 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.145 D/PackageWatchdog(  519): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:21:12.154 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.162 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.205 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.215 V/WindowManagerShell(  829): Transition requested: android.os.BinderProxy@2115e3c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main} topActivity=ComponentInfo{art.pu
+12-31 20:21:12.219 I/ActivityTaskManager(  519): START u0 {flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-31 20:21:12.223 D/CoreBackPreview(  519): Window{7ce6b26 u0 Splash Screen art.pureeye.vietnamesepath}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e06e514, mPriority=0, mIsAnimationCallback=false}
+12-31 20:21:12.360 V/WindowManagerShell(  829): onTransitionReady android.os.BinderProxy@2115e3c: {id=13 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@d90c179} m=OPEN f=NONE leash=Surface(name=Task=11)/@0xf4fed72 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@e2b6ebe} m=TO_BACK f=SHOW_WA
+12-31 20:21:12.362 V/WindowManagerShell(  829): Transition doesn't have explicit remote, search filters for match for {id=13 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@d90c179} m=OPEN f=NONE leash=Surface(name=Task=11)/@0xf4fed72 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@e2b6ebe}
+12-31 20:21:12.362 V/WindowManagerShell(  829): start default transition animation, info = {id=13 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@d90c179} m=OPEN f=NONE leash=Surface(name=Task=11)/@0xf4fed72 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@e2b6ebe} m=TO_BACK f=SHOW_WALLPAPER
+12-31 20:21:12.364 V/WindowManager(  519): Sent Transition #13 createdAt=12-31 20:21:12.199 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main} topActivity=ComponentInfo{art
+12-31 20:21:12.393 V/WindowManager(  519):     info={id=13 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{bd1c2ac Task{4eb98b #11 type=standard A=10192:art.pureeye.vietnamesepath}}} m=OPEN f=NONE leash=Surface(name=Task=11)/@0xce2cf03 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{6094302 Task{8652815 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(n
+12-31 20:21:12.397 W/ActivityManager(  519): Slow operation: 154ms so far, now at startProcess: returned from zygote!
+12-31 20:21:12.399 W/ActivityManager(  519): Slow operation: 168ms so far, now at startProcess: done updating battery stats
+12-31 20:21:12.399 W/ActivityManager(  519): Slow operation: 168ms so far, now at startProcess: building log message
+12-31 20:21:12.399 I/ActivityManager(  519): Start proc 7056:art.pureeye.vietnamesepath/u0a192 for next-top-activity {art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:21:12.399 W/ActivityManager(  519): Slow operation: 168ms so far, now at startProcess: starting to update pids map
+12-31 20:21:12.400 W/ActivityManager(  519): Slow operation: 168ms so far, now at startProcess: done updating pids map
+12-31 20:21:12.611 I/.vietnamesepath( 7056): Late-enabling -Xcheck:jni
+12-31 20:21:12.625 I/.vietnamesepath( 7056): Using CollectorTypeCC GC.
+12-31 20:21:12.626 W/.vietnamesepath( 7056): Unexpected CPU variant for x86: x86_64.
+12-31 20:21:12.626 W/.vietnamesepath( 7056): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-31 20:21:12.627 D/ActivityManager(  519): freezing 6646 com.google.android.gms.ui
+12-31 20:21:12.648 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.755 I/NamespaceManager( 6314): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:21:12.790 W/ziparchive( 7056): Unable to open '/data/app/~~uFKlCjsCj26iye-OPxMuQg==/art.pureeye.vietnamesepath-pvCcAkjsn45Z-9b945JlsA==/base.dm': No such file or directory
+12-31 20:21:12.790 W/ziparchive( 7056): Unable to open '/data/app/~~uFKlCjsCj26iye-OPxMuQg==/art.pureeye.vietnamesepath-pvCcAkjsn45Z-9b945JlsA==/base.dm': No such file or directory
+12-31 20:21:12.791 D/nativeloader( 7056): Configuring clns-6 for other apk /data/app/~~uFKlCjsCj26iye-OPxMuQg==/art.pureeye.vietnamesepath-pvCcAkjsn45Z-9b945JlsA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~uFKlCjsCj26iye-OPxMuQg==/art.pureeye.vietnamesepath-pvCcAkjsn45Z-9b945JlsA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/art.pureeye.vietnamesepath
+12-31 20:21:12.803 V/GraphicsEnvironment( 7056): ANGLE GameManagerService for art.pureeye.vietnamesepath: false
+12-31 20:21:12.803 V/GraphicsEnvironment( 7056): art.pureeye.vietnamesepath is not listed in per-application setting
+12-31 20:21:12.805 I/ActivityManager(  519): Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 7056
+12-31 20:21:12.820 W/.vietnamesepath( 7056): Entry not found
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{bbb03e7 com.android.cts.priv.ctsshim/10177} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{906fb44 com.google.android.youtube/10139} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{57b3b94 com.android.internal.display.cutout.emulation.corner/10025} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a17a63d com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{de3ab53 com.google.android.googlequicksearchbox/10132} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e68e32 com.google.android.onetimeinitializer/10126} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e29f783 com.google.android.ext.shared/10100} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{5aa692c com.android.internal.systemui.navbar.gestural_wide_back/10007} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{9a25ff5 com.android.virtualmachine.res/10187} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{fddb18a com.google.android.federatedcompute/10179} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{838d3fb com.android.managedprovisioning.auto_generated_rro_product__/10024} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{feaec18 com.android.carrierconfig.auto_generated_rro_vendor__/10078} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{d860671 com.android.systemui.emulation.pixel_3_xl/10034} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{46d5c56 com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{536b4d7 com.android.systemui.emulation.pixel_fold/10009} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{8aeb1c4 com.android.simappdialog.auto_generated_rro_product__/10030} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e2398ad com.android.htmlviewer/10115} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{7ae7e2 com.google.android.health.connect.backuprestore/10175} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{1c7c773 com.android.systemui.auto_generated_rro_product__/10031} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{8ba082d com.google.android.apps.messaging/10129} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{6c72630 com.google.android.soundpicker/10136} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{98e12a9 com.google.android.marvin.talkbackoverlay/10077} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2e3a02e com.google.android.configupdater/10130} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{74d67cf com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ab0755c com.android.internal.emulation.pixel_6_pro/10018} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{20c3065 com.android.internal.emulation.pixel_7_pro/10004} BLOCKED
+12-31 20:21:12.828 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{90d913a com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{9e2b1eb com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e7d8b48 com.android.internal.emulation.pixel_4a/10011} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{d946de1 com.android.internal.emulation.pixel_6a/10023} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{eb38706 com.android.internal.emulation.pixel_7a/10033} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a3881c7 com.google.android.overlay.googlewebview/10049} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{88413f4 com.google.android.hotspot2.osulogin/10186} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{109071d com.android.simappdialog/10112} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e710d92 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{9317363 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{333f819 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a98a2bb com.android.camera2/10147} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{f0e70de com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{93de2bf com.google.android.deskclock/10152} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{929ed8c com.android.internal.systemui.navbar.twobutton/10020} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{3f754d0 com.google.android.as/10125} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2dd640a com.google.android.gm/10143} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{382fcd5 com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{98cbcea com.android.systemui.emulation.pixel_3/10015} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{977ebdb com.android.systemui.emulation.pixel_4/10037} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{84e5678 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{839151 com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{3f1bdb6 com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{67f6ab7 com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{74e6224 com.android.nfc.auto_generated_rro_product__/10027} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a1ef18d com.android.printspooler/10104} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{cd3ff42 com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{d15fb53 com.google.android.connectivity.resources.goldfish.overlay/10079} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a217c90 com.android.dreams.basic/10102} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{b961989 com.google.android.networkstack.tethering.emulator/10022} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{3a6cd8e com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a7af9af com.google.android.as.oss/10122} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ac9d1bc com.android.traceur.auto_generated_rro_product__/10005} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{eb15331 com.google.android.devicelockcontroller/10173} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{1bf8a16 com.google.android.dialer/10128} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{93dc545 com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{9c6349a com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{68781cb com.android.internal.emulation.pixel_5/10012} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{f404da8 com.android.internal.emulation.pixel_6/10038} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{dfa70c1 com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{8430066 com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{38a6fa7 com.google.android.captiveportallogin/10113} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2209c54 com.android.musicfx/10088} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{47c57fd com.google.android.apps.docs/10154} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{538393a com.google.android.apps.maps/10156} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{66ebcf2 com.google.android.modulemetadata/10146} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{fe45f43 com.google.android.markup/10135} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a1529c0 com.android.providers.settings.auto_generated_rro_vendor__/10080} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{67ad47b com.google.android.rkpdapp/10181} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{b7a96e0 com.google.android.contacts/10153} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{d27b63e com.android.server.telecom.auto_generated_rro_product__/10032} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{563ac9f com.google.android.overlay.googleconfig/10055} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{c0321ec com.android.chrome/10150} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2e4f84a com.android.bips.auto_generated_rro_product__/10035} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{26073bb com.google.android.apps.customization.pixel/10144} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{3f670d8 com.google.android.tag/10082} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{5600c31 com.google.android.overlay.permissioncontroller/10003} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{1e55d66 com.google.android.partnersetup/10124} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{c824f16 com.google.android.apps.wallpaper.nexus/10142} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{8989097 com.google.android.apps.nexuslauncher/10169} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{cdc284 com.google.android.nearby.halfsheet/10183} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ef83a6d com.android.theme.font.notoserifsource/10066} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ecc46a2 com.google.android.safetycenter.resources/10188} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{dcb9f33 com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ea682f0 com.android.internal.systemui.navbar.transparent/10029} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e6b1069 com.google.android.connectivity.resources/10182} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ccc2aee com.android.providers.contacts.auto_generated_rro_product__/10019} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a16fb8f com.google.android.feedback/10162} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{c08de1c com.google.android.printservice.recommendation/10109} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{91b4a25 com.google.android.apps.photos/10140} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2be4532 com.google.android.calendar/10145} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ed407fa com.google.android.documentsui/10099} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{11c1ab com.android.systemui.emulation.pixel_3a_xl/10021} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{5d3c008 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ddb63a1 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e4aa9c6 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{aa8cd87 com.google.mainline.telemetry/10151} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{5e8d4b4 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{c2998dd com.android.providers.partnerbookmarks/10101} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2379c52 com.android.wallpaper.livepicker/10090} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{cbabb23 com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{988820 com.android.phone.auto_generated_rro_vendor__/10081} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{32be5d9 com.google.mainline.adservices/10137} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{88f2b9e com.android.imsserviceentitlement/10117} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e73e67f com.google.android.healthconnect.controller/10174} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{cce064c com.android.internal.emulation.pixel_2_xl/10016} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{46c0695 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{83e63aa com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{46a6b9b com.android.internal.emulation.pixel_fold/10006} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{2fb3b38 com.android.bookmarkprovider/10114} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{6537711 com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{7f71076 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{c7a2677 com.android.systemui.emulation.pixel_3a/10013} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{ec4d2e4 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{267734d com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{5bbbe02 com.android.systemui.emulation.pixel_7a/10017} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{85af0f9 com.google.android.settings.intelligence/10118} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{b47639f com.google.android.projection.gearhead/10123} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{c60b313 com.google.android.uwb.resources/10171} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{8704492 com.android.cts.ctsshim/10178} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{f6e3950 com.google.android.wifi.resources/10184} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{b44f749 com.google.android.wifi.dialog/10185} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{b2bb84e com.google.android.apps.wallpaper/10161} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e196d6f com.google.android.odad/10121} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{3059a7c com.android.settings.auto_generated_rro_product__/10028} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{65cbf05 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{268f584 com.google.android.apps.youtube.music/10155} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a8f0b5a com.android.bluetoothmidiservice/10107} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{5f9718b com.android.storagemanager.auto_generated_rro_product__/10026} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{baac154 com.google.android.cellbroadcastreceiver/10176} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{84fe268 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{56f4681 android.auto_generated_rro_product__/10069} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{a28326 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{996f16d com.google.android.inputmethod.latin/10141} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{e8b9b67 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-31 20:21:12.829 I/AppsFilter(  519): interaction: PackageSetting{848bd0d art.pureeye.vietnamesepath/10192} -> PackageSetting{374bd14 com.google.android.apps.restore/10120} BLOCKED
+12-31 20:21:12.839 W/.vietnamesepath( 7056): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-31 20:21:12.839 W/.vietnamesepath( 7056): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-31 20:21:12.839 W/.vietnamesepath( 7056): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-31 20:21:12.839 W/.vietnamesepath( 7056): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:21:12.840 W/.vietnamesepath( 7056): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:21:12.842 I/cr_WVCFactoryProvider( 7056): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-31 20:21:12.847 I/cr_VariationsUtils( 7056): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed_new"
+12-31 20:21:12.852 I/cr_LibraryLoader( 7056): Successfully loaded native library
+12-31 20:21:12.852 I/cr_CachingUmaRecorder( 7056): Flushed 8 samples from 8 histograms.
+12-31 20:21:12.856 I/cr_VariationsUtils( 7056): Loaded seed with age 150s
+12-31 20:21:12.886 I/ActivityManager(  519): Start proc 7083:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i3 for  {art.pureeye.vietnamesepath/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 20:21:12.893 I/cr_WebViewApkApp( 7083): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 20:21:12.893 I/ActivityManager(  519): Flag disabled. Ignoring finishAttachApplication from uid: 99003. pid: 7083
+12-31 20:21:12.895 I/cr_ChildProcessService( 7083): Creating new ChildProcessService pid=7083
+12-31 20:21:12.920 E/chromium( 7056): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/art.pureeye.vietnamesepath/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-31 20:21:12.921 E/chromium( 7056): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-31 20:21:12.942 D/ActivityManager(  519): sync unfroze 2929 com.google.android.webview:webview_service for 6
+12-31 20:21:12.952 D/ConnectivityService(  519): requestNetwork for uid/pid:10192/7056 activeRequest: null callbackRequest: 171 [NetworkRequest [ REQUEST id=172, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:21:12.954 D/WifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=172, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.954 D/UntrustedWifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=172, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.954 D/OemPaidWifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=172, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.954 D/MultiInternetWifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=172, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.967 D/ConnectivityService(  519): requestNetwork for uid/pid:10192/7056 activeRequest: null callbackRequest: 174 [NetworkRequest [ REQUEST id=175, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:21:12.969 D/WifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=175, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.969 W/cr_media( 7056): BLUETOOTH_CONNECT permission is missing.
+12-31 20:21:12.969 W/cr_media( 7056): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-31 20:21:12.969 D/UntrustedWifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=175, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.970 D/OemPaidWifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=175, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.970 D/MultiInternetWifiNetworkFactory(  519): got request NetworkRequest [ REQUEST id=175, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:21:12.979 I/cr_LibraryLoader( 7083): Successfully loaded native library
+12-31 20:21:12.979 I/cr_CachingUmaRecorder( 7083): Flushed 2 samples from 2 histograms.
+12-31 20:21:12.981 W/libc    ( 7083): Access denied finding property "ro.incremental.enable"
+12-31 20:21:13.088 D/CoreBackPreview(  519): Window{946f3e8 u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@451a7ad, mPriority=0, mIsAnimationCallback=false}
+12-31 20:21:13.100 W/OpenGLRenderer( 7056): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-31 20:21:13.358 W/ziparchive(  519): Unable to open '/data/app/~~uFKlCjsCj26iye-OPxMuQg==/art.pureeye.vietnamesepath-pvCcAkjsn45Z-9b945JlsA==/base.dm': No such file or directory
+12-31 20:21:13.359 I/ActivityTaskManager(  519): Displayed art.pureeye.vietnamesepath/.Main for user 0: +1s163ms
+12-31 20:21:13.384 W/InputManager-JNI(  519): Input channel object '7ce6b26 Splash Screen art.pureeye.vietnamesepath (client)' was disposed without first being removed with the input manager!
+12-31 20:21:13.385 D/CoreBackPreview(  519): Window{7ce6b26 u0 Splash Screen art.pureeye.vietnamesepath EXITING}: Setting back callback null
+12-31 20:21:13.396 I/ImeTracker(  519): art.pureeye.vietnamesepath:2abc8372: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 20:21:13.397 I/ImeTracker(  519): art.pureeye.vietnamesepath:2abc8372: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 20:21:13.501 I/GoogleInputMethodService( 1498): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=art.pureeye.vietnamesepath fieldId=0 fieldName=null extras=null}, false)
+12-31 20:21:13.603 I/ContentCaptureHelper( 1084): Setting logging level to DEBUG
+12-31 20:21:13.944 I/chromium( 7056): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'browsing-topics'.", source:  (0)
+12-31 20:21:13.944 I/chromium( 7056): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'payment'.", source:  (0)
+12-31 20:21:13.944 I/chromium( 7056): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'usb'.", source:  (0)
+12-31 20:21:13.945 I/chromium( 7056): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'serial'.", source:  (0)
+12-31 20:21:13.945 I/chromium( 7056): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'hid'.", source:  (0)
+12-31 20:21:14.064 I/chromium( 7056): [INFO:CONSOLE(1)] "Deprecated API for given entry type.", source: https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (1)
+12-31 20:21:17.805 D/ActivityManager(  519): freezing 3873 com.google.android.rkpdapp
+12-31 20:21:18.125 I/keystore2(  159): system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-31 20:21:18.402 D/ActivityManager(  519): freezing 3233 com.google.android.gms.unstable
+12-31 20:21:18.768 D/ActivityManager(  519): freezing 3737 com.google.android.configupdater
+12-31 20:21:19.857 I/chromium( 7056): [INFO:CONSOLE(31)] "Allow attribute will take precedence over 'allowfullscreen'.", source: https://vietnamese.pureeye.art/film.js?v=7804281b (31)
+12-31 20:21:20.037 W/TapAndPay( 6314): 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 20:21:20.161 I/chromium( 7056): [INFO:CONSOLE(26)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube-nocookie.com') does not match the recipient window's origin ('https://vietnamese.pureeye.art').", source: https://vietnamese.pureeye.art/film.js?v=7804281b (26)
+12-31 20:21:20.401 D/ActivityManager(  519): sync unfroze 2954 com.google.android.dialer for 6
+12-31 20:21:20.460 I/chromium( 7056): [INFO:CONSOLE(26)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube-nocookie.com') does not match the recipient window's origin ('https://vietnamese.pureeye.art').", source: https://vietnamese.pureeye.art/film.js?v=7804281b (26)
+12-31 20:21:20.496 I/chromium( 7056): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-31 20:21:20.741 I/chromium( 7056): [INFO:CONSOLE(1005)] "The deviceorientation events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features", source: https://www.youtube-nocookie.com/s/player/e03ac44d/player_embed_es6_tcl.vflset/en_US/base.js (1005)
+12-31 20:21:21.162 D/ActivityManager(  519): freezing 2183 android.process.media
+12-31 20:21:21.639 W/cr_media( 7056): Requires MODIFY_AUDIO_SETTINGS and RECORD_AUDIO. No audio device will be available for recording
+12-31 20:21:21.709 I/chromium( 7056): [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-31 20:21:23.330 D/ActivityManager(  519): freezing 2929 com.google.android.webview:webview_service
+12-31 20:21:23.439 D/ActivityManager(  519): freezing 1810 com.google.process.gapps
+12-31 20:21:25.512 D/ActivityManager(  519): freezing 5676 com.google.android.settings.intelligence
+12-31 20:21:28.100 D/ActivityManager(  519): freezing 1525 com.google.android.apps.wellbeing
+12-31 20:21:30.459 D/ActivityManager(  519): freezing 2954 com.google.android.dialer
+12-31 20:21:31.364 D/ActivityManager(  519): freezing 844 com.google.android.permissioncontroller
+12-31 20:21:31.912 W/BpBinder( 7193): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 20:21:33.988 D/ActivityManager(  519): freezing 2104 com.google.android.contacts
+12-31 20:21:52.030 D/ActivityManager(  519): sync unfroze 3233 com.google.android.gms.unstable for 6
+12-31 20:21:52.080 W/libc    ( 3233): Access denied finding property "persist.adb.tls_server.enable"
+12-31 20:21:52.080 W/libc    ( 3233): Access denied finding property "service.adb.tls.port"
+12-31 20:21:55.772 D/ActivityManager(  519): sync unfroze 5676 com.google.android.settings.intelligence for 3
+12-31 20:21:58.378 D/ActivityManager(  519): freezing 2089 com.google.android.as.oss
+12-31 20:22:00.030 I/AiAiEcho( 1592): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-31 20:22:00.841 W/BpBinder( 7246): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.

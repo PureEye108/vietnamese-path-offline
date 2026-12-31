@@ -1,0 +1,249 @@
+12-31 20:20:23.575 I/resolv  (  366): doQuery: rcode=0, ancount=4, return value=150
+12-31 20:20:23.594 I/resolv  (  366): res_nsend: used send_dg 102 terrno: 0
+12-31 20:20:23.594 I/resolv  (  366): doQuery: rcode=0, ancount=4, return value=102
+12-31 20:20:23.621 I/HWUI    ( 4882): Davey! duration=1226ms; Flags=0, FrameTimelineVsyncId=20562, IntendedVsync=134876671229, Vsync=136026671183, InputEventId=0, HandleInputStart=136048824673, AnimationStart=136048829481, PerformTraversalsStart=136051738963, DrawStart=136051809358, FrameDeadline=13
+12-31 20:20:23.766 I/chromium( 4918): [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-31 20:20:23.856 D/BoundBrokerSvc( 1361): onUnbind: Intent { act=com.google.android.gms.checkin.START pkg=com.google.android.gms }
+12-31 20:20:23.886 D/BoundBrokerSvc( 1361): onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-31 20:20:24.343 D/BoundBrokerSvc( 1361): onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-31 20:20:24.344 D/OomAdjuster(  562): Not killing cached processes
+12-31 20:20:24.379 D/ShortcutService(  562): Getting shortcuts for launcher= com.google.android.asuser=0 pkg=com.google.android.as
+12-31 20:20:24.401 I/resolv  (  366): GetAddrInfoHandler::run: {102 786534 102 983142 10134 0}
+12-31 20:20:24.401 I/resolv  (  366): res_nmkquery: (QUERY, IN, AAAA)
+12-31 20:20:24.401 I/resolv  (  366): resolv_cache_lookup: FOUND IN CACHE entry=0x75885f4df090
+12-31 20:20:24.401 I/resolv  (  366): doQuery: rcode=0, ancount=8, return value=278
+12-31 20:20:24.401 I/resolv  (  366): res_nmkquery: (QUERY, IN, A)
+12-31 20:20:24.401 I/resolv  (  366): resolv_cache_lookup: FOUND IN CACHE entry=0x7588bf4d2770
+12-31 20:20:24.401 I/resolv  (  366): doQuery: rcode=0, ancount=8, return value=182
+12-31 20:20:24.402 D/TrafficStats( 3251): tagSocket(144) with statsTag=0x8001, statsUid=-1
+12-31 20:20:24.429 I/GmscoreIpa( 1361): Starting mediastore instant index [CONTEXT service_id=255 ]
+12-31 20:20:24.489 D/BoundBrokerSvc( 1216): onUnbind: Intent { act=com.google.android.contextmanager.service.ContextManagerService.START pkg=com.google.android.gms }
+12-31 20:20:24.500 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:24.500 D/BoundBrokerSvc( 1361): onUnbind: Intent { act=com.google.android.gms.audit.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-31 20:20:24.500 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:24.500 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={10136} in 1ms
+12-31 20:20:24.500 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:24.501 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:24.501 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={20136} in 0ms
+12-31 20:20:25.030 I/BugleRcsEngine( 3454): Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=59 ]
+12-31 20:20:25.030 I/ChimeraSrvcProxy( 1216): NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-31 20:20:25.030 W/.gms.persistent( 1216): Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-31 20:20:25.030 I/BugleRcsEngine( 3454): handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[1da25628-7041]>Handler" thread_id=69 ]
+12-31 20:20:25.033 I/BugleRcsEngine( 3454): No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=69 ]
+12-31 20:20:25.265 I/BugleNetwork( 3251): NewLightTickleFcmHandler: Handling firebase new token
+12-31 20:20:25.266 I/BugleNetwork( 3251): RegistrationProvider: Refresh Tachyon Registration Now
+12-31 20:20:25.267 I/BugleNetwork( 3251): RegistrationProvider: Tachyon registration token is null, ignore immediate refresh
+12-31 20:20:25.267 I/BugleNetwork( 3251): NewLightTickleFcmHandler: Successfully handled firebase new token.
+12-31 20:20:25.565 D/ActivityManager(  562): sync unfroze 2901 com.android.dynsystem:dynsystem for 10
+12-31 20:20:25.566 D/ActivityManager(  562): sync unfroze 2880 com.android.dynsystem for 10
+12-31 20:20:25.566 D/ActivityManager(  562): sync unfroze 1828 com.android.keychain for 10
+12-31 20:20:25.566 D/ActivityManager(  562): sync unfroze 2055 com.android.localtransport for 10
+12-31 20:20:25.582 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:25.583 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:25.583 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={10151} in 0ms
+12-31 20:20:25.583 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:25.583 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:25.583 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={20151} in 1ms
+12-31 20:20:26.100 D/ActivityManager(  562): freezing 2390 com.google.android.tts
+12-31 20:20:26.101 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:26.102 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:26.102 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={10166} in 1ms
+12-31 20:20:26.156 D/EGL_emulation( 4882): app_time_stats: avg=878.65ms min=35.39ms max=2549.55ms count=3
+12-31 20:20:26.161 I/Choreographer( 4882): Skipped 139 frames!  The application may be doing too much work on its main thread.
+12-31 20:20:26.189 I/HWUI    ( 4882): Davey! duration=2350ms; Flags=0, FrameTimelineVsyncId=21230, IntendedVsync=136326671171, Vsync=136326671171, InputEventId=0, HandleInputStart=136326918821, AnimationStart=136326919842, PerformTraversalsStart=136327167021, DrawStart=136327212499, FrameDeadline=13
+12-31 20:20:26.233 D/ActivityManager(  562): freezing 3280 com.google.android.apps.safetyhub
+12-31 20:20:26.236 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:26.237 D/InetDiagMessage(  562): Destroyed 1 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:26.237 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={10129} in 0ms
+12-31 20:20:26.357 I/HWUI    ( 4882): Davey! duration=2371ms; Flags=0, FrameTimelineVsyncId=21258, IntendedVsync=136360004503, Vsync=138676671077, InputEventId=0, HandleInputStart=138679370647, AnimationStart=138679371919, PerformTraversalsStart=138682966613, DrawStart=138683026532, FrameDeadline=13
+12-31 20:20:26.434 I/cr_MediaCodecBridge( 4882): create MediaCodec video decoder, mime video/avc, decoder name c2.android.avc.decoder
+12-31 20:20:26.448 D/CCodec  ( 4882): allocate(c2.android.avc.decoder)
+12-31 20:20:26.449 I/Codec2Client( 4882): Available Codec2 services: "default" "software"
+12-31 20:20:26.451 I/CCodec  ( 4882): setting up 'default' as default (vendor) store
+12-31 20:20:26.454 V/ContactsProvider( 1859): Scheduled notifyChange started.
+12-31 20:20:26.460 I/CCodec  ( 4882): Created component [c2.android.avc.decoder]
+12-31 20:20:26.460 D/CCodecConfig( 4882): read media type: video/avc
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: algo.buffers.max-count.values
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: output.subscribed-indices.values
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: input.buffers.allocator-ids.values
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: output.buffers.allocator-ids.values
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: algo.buffers.allocator-ids.values
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: output.buffers.pool-ids.values
+12-31 20:20:26.463 D/ReflectedParamUpdater( 4882): extent() != 1 for single value type: algo.buffers.pool-ids.values
+12-31 20:20:26.464 D/ReflectedParamUpdater( 4882): ignored struct field coded.color-format.locations
+12-31 20:20:26.464 D/CCodecConfig( 4882): ignoring local param raw.size (0xd2001800) as it is already supported
+12-31 20:20:26.464 D/CCodecConfig( 4882): ignoring local param default.color (0x5200180b) as it is already supported
+12-31 20:20:26.464 D/ReflectedParamUpdater( 4882): ignored struct field raw.hdr-static-info.mastering
+12-31 20:20:26.465 I/CCodecConfig( 4882): query failed after returning 12 values (BAD_INDEX)
+12-31 20:20:26.465 D/CCodecConfig( 4882): c2 config diff is Dict {
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 coded.pl.level = 20496
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 coded.pl.profile = 20481
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 coded.vui.color.matrix = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 coded.vui.color.primaries = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 coded.vui.color.range = 2
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 coded.vui.color.transfer = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 default.color.matrix = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 default.color.primaries = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 default.color.range = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 default.color.transfer = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 input.buffers.max-size.value = 2097152
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 input.delay.value = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   string input.media-type.value = "video/avc"
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 output.delay.value = 8
+12-31 20:20:26.465 D/CCodecConfig( 4882):   string output.media-type.value = "video/raw"
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.color.matrix = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.color.primaries = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.color.range = 2
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.color.transfer = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.max-size.height = 240
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.max-size.width = 320
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.pixel-format.value = 35
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::i32 raw.rotation.flip = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::i32 raw.rotation.value = 0
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.sar.height = 1
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.sar.width = 1
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.size.height = 240
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2::u32 raw.size.width = 320
+12-31 20:20:26.465 D/CCodecConfig( 4882):   c2:
+12-31 20:20:26.465 W/ColorUtils( 4882): expected specified color aspects (2:0:0:0)
+12-31 20:20:26.470 I/MediaCodec( 4882): MediaCodec will operate in async mode
+12-31 20:20:26.472 D/SurfaceUtils( 4882): connecting to surface 0x715aabd9bb70, reason connectToSurface
+12-31 20:20:26.472 I/MediaCodec( 4882): [c2.android.avc.decoder] setting surface generation to 4999169
+12-31 20:20:26.472 D/SurfaceUtils( 4882): disconnecting from surface 0x715aabd9bb70, reason connectToSurface(reconnect)
+12-31 20:20:26.472 D/SurfaceUtils( 4882): connecting to surface 0x715aabd9bb60, reason connectToSurface(reconnect-with-listener)
+12-31 20:20:26.473 D/CCodec  ( 4882): [c2.android.avc.decoder] buffers are bound to CCodec for this session
+12-31 20:20:26.473 D/CCodecConfig( 4882): no c2 equivalents for csd-1
+12-31 20:20:26.473 D/CCodecConfig( 4882): no c2 equivalents for native-window
+12-31 20:20:26.473 D/CCodecConfig( 4882): no c2 equivalents for native-window-generation
+12-31 20:20:26.473 D/CCodecConfig( 4882): no c2 equivalents for flags
+12-31 20:20:26.474 D/CCodecConfig( 4882): config failed => CORRUPTED
+12-31 20:20:26.474 D/CCodecConfig( 4882): c2 config diff is   c2::u32 raw.max-size.height = 1080
+12-31 20:20:26.474 D/CCodecConfig( 4882):   c2::u32 raw.max-size.width = 1920
+12-31 20:20:26.474 D/CCodecConfig( 4882):   c2::u32 raw.size.height = 1080
+12-31 20:20:26.474 D/CCodecConfig( 4882):   c2::u32 raw.size.width = 1920
+12-31 20:20:26.475 W/Codec2Client( 4882): query -- param skipped: index = 1107298332.
+12-31 20:20:26.475 D/CCodec  ( 4882): client requested max input size 1566720, which is smaller than what component recommended (2097152); overriding with component recommendation.
+12-31 20:20:26.475 W/CCodec  ( 4882): This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-31 20:20:26.475 D/CCodec  ( 4882): encoding statistics level = 0
+12-31 20:20:26.475 D/CCodec  ( 4882): setup formats input: AMessage(what = 0x00000000) = {
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t height = 1080
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t level = 65536
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t max-input-size = 2097152
+12-31 20:20:26.475 D/CCodec  ( 4882):   string mime = "video/avc"
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t profile = 65536
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t width = 1920
+12-31 20:20:26.475 D/CCodec  ( 4882):   Rect crop(0, 0, 1919, 1079)
+12-31 20:20:26.475 D/CCodec  ( 4882): }
+12-31 20:20:26.475 D/CCodec  ( 4882): setup formats output: AMessage(what = 0x00000000) = {
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t android._color-format = 2135033992
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t android._video-scaling = 1
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t rotation-degrees = 0
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t color-standard = 1
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t color-range = 2
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t color-transfer = 3
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t sar-height = 1
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t sar-width = 1
+12-31 20:20:26.475 D/CCodec  ( 4882):   Rect crop(0, 0, 1919, 1079)
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t width = 1920
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t height = 1080
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t max-height = 1080
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t max-width = 1920
+12-31 20:20:26.475 D/CCodec  ( 4882):   string mime = "video/raw"
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t android._dataspace = 260
+12-31 20:20:26.475 D/CCodec  ( 4882):   int32_t color-format = 2130708361
+12-31 20:20:26.475 D/CCodec  ( 4882): }
+12-31 20:20:26.475 I/CCodecConfig( 4882): query failed after returning 12 values (BAD_INDEX)
+12-31 20:20:26.475 D/MediaCodec( 4882): keep callback message for reclaim
+12-31 20:20:26.482 W/Codec2Client( 4882): query -- param skipped: index = 1342179345.
+12-31 20:20:26.482 W/Codec2Client( 4882): query -- param skipped: index = 2415921170.
+12-31 20:20:26.482 W/Codec2Client( 4882): query -- param skipped: index = 1610614798.
+12-31 20:20:26.482 D/C2Store ( 4882): Using DMABUF Heaps
+12-31 20:20:26.482 D/CCodecBufferChannel( 4882): [c2.android.avc.decoder#731] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-31 20:20:26.482 D/CCodecBufferChannel( 4882): [c2.android.avc.decoder#731] Query output surface allocator returned 0 params => BAD_INDEX (6)
+12-31 20:20:26.482 I/CCodecBufferChannel( 4882): [c2.android.avc.decoder#731] Created output block pool with allocatorID 18 => poolID 39 - OK
+12-31 20:20:26.482 D/CCodecBufferChannel( 4882): [c2.android.avc.decoder#731] Configured output block pool ids 39 => OK
+12-31 20:20:26.482 D/Codec2-OutputBufferQueue( 4882): C2SurfaceSyncMemory created 20(20)
+12-31 20:20:26.482 D/Codec2-OutputBufferQueue( 4882): remote graphic buffer migration 0/0
+12-31 20:20:26.483 D/Codec2Client( 4882): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-31 20:20:26.483 D/Codec2Client( 4882): setOutputSurface -- generation=4999169 consumer usage=0x900 sync
+12-31 20:20:26.484 D/C2BqBuffer(  505): local generation change 4999169 , bqId: 20968030339073 migrated buffers # 0
+12-31 20:20:26.484 D/Codec2Client( 4882): Surface configure completed
+12-31 20:20:26.484 I/DMABUFHEAPS( 4882): Using DMA-BUF heap named: system
+12-31 20:20:26.485 I/netd    (  366): tetherGetStats() -> {[]} <0.35ms>
+12-31 20:20:26.485 W/ResourceManagerServiceUtils(  498): Ignoring request to add new resource entry with value <= 0
+12-31 20:20:26.486 D/BufferPoolAccessor2.0(  498): bufferpool2 0x7f58aee4b788 : 0(0 size) total buffers - 0(0 size) used buffers - 96/104 (recycle/alloc) - 8/198 (fetch/transfer)
+12-31 20:20:26.486 D/BufferPoolAccessor2.0(  498): Destruction - bufferpool2 0x7f58aee4b788 cached: 0/0M, 0/0% in use; allocs: 104, 92% recycled; transfers: 198, 96% unfetched
+12-31 20:20:26.486 D/BufferPoolAccessor2.0(  498): bufferpool2 0x7f58aee4e818 : 0(0 size) total buffers - 0(0 size) used buffers - 93/101 (recycle/alloc) - 8/198 (fetch/transfer)
+12-31 20:20:26.486 D/BufferPoolAccessor2.0(  498): Destruction - bufferpool2 0x7f58aee4e818 cached: 0/0M, 0/0% in use; allocs: 101, 92% recycled; transfers: 198, 96% unfetched
+12-31 20:20:26.487 D/SimpleC2Component(  505): Using output block pool with poolID 39 => got 39 - 0
+12-31 20:20:26.491 I/hwservicemanager(  155): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-31 20:20:26.492 I/Gralloc4(  505): mapper 4.x is not supported
+12-31 20:20:26.616 I/servicemanager(    0): Caller(pid=505,uid=1046,sid=u:r:mediaswcodec:s0) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+12-31 20:20:26.509 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService started execution. cause:9 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.510 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.512 I/GCM     ( 1361): Checking if the GCM ID is available and maybe schedule a task to register GMS if not.
+12-31 20:20:26.512 W/TapAndPay( 1216): No gcm id available, rescheduling [CONTEXT service_id=79 ]
+12-31 20:20:26.512 I/GCM-GMS ( 1361): Scheduling task to register GMS
+12-31 20:20:26.517 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.icing.proxy.IcingInternalCorporaUpdateService finished executing. cause:9 result: 1 elapsed_millis: 30 uptime_millis: 30 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.522 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:9 result: 3 elapsed_millis: 13 uptime_millis: 13 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.528 W/IPCThreadState(  562): Sending oneway calls to frozen process.
+12-31 20:20:26.530 I/GCM-GMS ( 1361): Registering GMS 745476177629
+12-31 20:20:26.535 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.539 D/BoundBrokerSvc( 1361): onRebind: Intent { act=com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-31 20:20:26.540 I/Checkin ( 1361): [ScheduledCheckinGmsTaskService] onRunTask
+12-31 20:20:26.541 I/WakefulBroadcastRcvr( 1361): Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+12-31 20:20:26.542 I/Checkin ( 1361): [CheckinIntentOperation] onHandleIntent, Intent { act=com.google.android.gms.checkin.CHECKIN_START_ACTION cat=[targeted_intent_op_prefix:.checkin.CheckinIntentOperation] cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-31 20:20:26.543 I/Checkin ( 1361): [CheckinOperation] Checkin Operation finished with result: RESCHEDULED finish time: 139059.
+12-31 20:20:26.543 I/Checkin ( 1361): [ScheduledCheckinGmsTaskService] scheduleCheckinTask
+12-31 20:20:26.545 I/Checkin ( 1361): [ExecutionManager] Checkin scheduled at 142059 with schedule delay: 3000
+12-31 20:20:26.547 D/BoundBrokerSvc( 1361): onUnbind: Intent { act=com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-31 20:20:26.552 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.553 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.checkin.internal.scheduler.ScheduledCheckinGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 7 uptime_millis: 7 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:26.661 D/CCodecConfig( 4882): c2 config diff is   c2::u32 output.delay.value = 5
+12-31 20:20:26.661 D/Codec2-OutputBufferQueue( 4882): set max dequeue count 15 from update
+12-31 20:20:26.840 D/CCodecConfig( 4882): c2 config diff is   c2::u32 raw.color.matrix = 1
+12-31 20:20:26.840 D/CCodecConfig( 4882):   c2::u32 raw.color.primaries = 1
+12-31 20:20:26.840 D/CCodecConfig( 4882):   c2::u32 raw.color.transfer = 3
+12-31 20:20:26.840 D/CCodecConfig( 4882):   c2::u32 raw.crop.height = 1080
+12-31 20:20:26.840 D/CCodecConfig( 4882):   c2::u32 raw.crop.left = 0
+12-31 20:20:26.840 D/CCodecConfig( 4882):   c2::u32 raw.crop.top = 0
+12-31 20:20:26.840 D/CCodecConfig( 4882):   c2::u32 raw.crop.width = 1920
+12-31 20:20:26.870 I/GCM-GMS ( 1361): Got GMS registration
+12-31 20:20:26.909 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 382 uptime_millis: 382 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.001 I/GCoreUlr( 1216): GCM registration ID changed: Intent { act=com.google.android.gms.gcm.REGISTERED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/com.google.android.location.reporting.service.GcmRegistrationReceiver (has extras) }
+12-31 20:20:27.044 I/Authzen ( 1361): [AuthZenEventHandler] Handling event: com.google.android.gms.gcm.REGISTERED
+12-31 20:20:27.049 E/MDM     ( 1361): [238] btrf.a: No Google accounts; deferring server state update.
+12-31 20:20:27.156 W/.gms.persistent( 1216): Long monitor contention with owner lowpool[20] (4203) at void dbyt.n(dbus, dbus, int)(:com.google.android.gms@242335041@24.23.35 (190800-646585959):49) waiters=0 in int dbyt.l(dbyf, bcsk) for 140ms
+12-31 20:20:27.202 I/.gms.persistent( 1216): Background concurrent mark compact GC freed 12MB AllocSpace bytes, 24(11MB) LOS objects, 49% free, 15MB/30MB, paused 1.389ms,5.473ms total 277.526ms
+12-31 20:20:27.208 W/System  ( 1216): A resource failed to call close. 
+12-31 20:20:27.210 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:27.210 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:27.210 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={10141} in 3ms
+12-31 20:20:27.231 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-31 20:20:27.231 D/InetDiagMessage(  562): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-31 20:20:27.231 D/InetDiagMessage(  562): Destroyed live tcp sockets for uids={20141} in 21ms
+12-31 20:20:27.236 I/GCoreUlr( 1216): Unbound from all signal providers.
+12-31 20:20:27.236 I/GCoreUlr( 1216): Stopping handler for UlrDispSvcFast
+12-31 20:20:27.300 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.300 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.316 I/GCM-GMS ( 1361): Registering GMS 745476177629
+12-31 20:20:27.316 I/GCM-GMS ( 1361): Got GMS registration
+12-31 20:20:27.319 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 73 uptime_millis: 73 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.336 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.gcm.gmsproc.GcmInGmsTaskService finished executing. cause:5 result: 1 elapsed_millis: 45 uptime_millis: 45 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.342 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService started execution. cause:5 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.352 I/NetworkScheduler.Stats( 1216): Task com.google.android.gms/com.google.android.gms.udc.service.UdcContextInitService finished executing. cause:5 result: 1 elapsed_millis: 27 uptime_millis: 27 exec_start_elapsed_seconds: 139 [CONTEXT service_id=218 ]
+12-31 20:20:27.671 D/EGL_emulation( 4882): app_time_stats: avg=251.08ms min=23.87ms max=763.81ms count=6
+12-31 20:20:27.673 I/Choreographer( 4882): Skipped 34 frames!  The application may be doing too much work on its main thread.
+12-31 20:20:27.694 I/HWUI    ( 4882): Davey! duration=732ms; Flags=0, FrameTimelineVsyncId=22665, IntendedVsync=139460004379, Vsync=139460004379, InputEventId=0, HandleInputStart=139460259809, AnimationStart=139460260530, PerformTraversalsStart=139461370336, DrawStart=139461426800, FrameDeadline=139
+12-31 20:20:27.738 I/netd    (  366): tetherGetStats() -> {[]} <0.46ms>
+12-31 20:20:27.759 I/netd    (  366): bandwidthSetGlobalAlert(2097152) <0.12ms>
+12-31 20:20:27.796 W/IPCThreadState(  562): Sending oneway calls to frozen process.
+12-31 20:20:27.796 W/IPCThreadState(  562): Sending oneway calls to frozen process.
+12-31 20:20:27.796 W/IPCThreadState(  562): Sending oneway calls to frozen process.
+12-31 20:20:28.053 I/BugleRcsEngine( 3454): handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[1da25628-7041]>Handler" thread_id=69 ]
+12-31 20:20:28.054 I/BugleRcsEngine( 3454): Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=59 ]
+12-31 20:20:28.073 I/BugleRcsEngine( 3454): No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=69 ]
+12-31 20:20:28.114 I/ChimeraSrvcProxy( 1216): NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-31 20:20:28.120 W/.gms.persistent( 1216): Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-31 20:20:28.311 D/ActivityManager(  562): freezing 2064 com.google.android.gms.unstable
+12-31 20:20:28.722 D/EGL_emulation( 4882): app_time_stats: avg=131.29ms min=51.01ms max=392.24ms count=8

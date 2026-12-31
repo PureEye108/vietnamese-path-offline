@@ -1,0 +1,932 @@
+on;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 20:19:08.718 I/ActivityManager(  511): Finished processing BOOT_COMPLETED for u0
+12-31 20:19:08.762 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.782 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.787 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.791 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.791 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.792 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.806 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:08.846 W/BaseSearchIndex( 1388): Error initial controller
+12-31 20:19:09.391 W/Enable2gPreferenceController( 1388): Telephony manager not yet initialized
+12-31 20:19:09.392 D/VoNrSettings( 1388): init: 
+12-31 20:19:09.393 D/VoNrSettings( 1388): init: 
+12-31 20:19:09.411 D/RTTSettingsCtr( 1388): init controller
+12-31 20:19:09.442 W/FileUtils(  511): 	at libcore.io.Linux.chmod(Native Method)
+12-31 20:19:09.442 W/FileUtils(  511): 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-31 20:19:09.442 W/FileUtils(  511): 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:83)
+12-31 20:19:09.512 I/ActivityManager(  511): Start proc 5090:com.android.emergency/u0a156 for content provider {com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}
+12-31 20:19:09.536 I/ActivityManager(  511): Start proc 5115:com.google.android.gms.ui/u0a119 for content provider {com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}
+12-31 20:19:09.548 I/ActivityManager(  511): Start proc 5129:com.google.android.marvin.talkback/u0a144 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+12-31 20:19:09.614 E/IndexablesProvider( 5129): java.lang.IllegalStateException: We should initialize FormFactorUtils before getting instance.
+12-31 20:19:09.639 I/cuir    ( 5115): Primes not initialized, returning default (no-op) Primes instance which will ignore all calls. Please call Primes.initialize(...) before using any Primes API.
+12-31 20:19:10.254 I/Auth    ( 1297): [WorkAccountServiceImpl] init work authenticator
+12-31 20:19:10.302 I/RecoverableKeyStoreGms( 1564): [EnrollmentManager] Recovery service is initialized. [CONTEXT service_id=172 ]
+12-31 20:19:10.302 E/RecoverySnapshotStorage(  511): 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 20:19:10.302 E/RecoverySnapshotStorage(  511): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 20:19:10.302 E/RecoverySnapshotStorage(  511): 	at libcore.io.Linux.open(Native Method)
+12-31 20:19:10.302 E/RecoverySnapshotStorage(  511): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:10.302 E/RecoverySnapshotStorage(  511): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 20:19:10.302 E/RecoverySnapshotStorage(  511): 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 20:19:10.305 E/keystore2(  175):     2: In handle_super_encryption_on_key_init: User ECDH key missing.
+12-31 20:19:10.389 I/SuperDelight( 1762): SuperDelightManager.initializeDelightSuperpacks():340 initializeDelightSuperpacks()
+12-31 20:19:10.389 I/SuperDelight( 1762): SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():92 initializeDelightAppsSuperpacks()
+12-31 20:19:10.398 I/SuperDelight( 1762): SuperDelightManager.initializeDelightSuperpacks():340 initializeDelightSuperpacks()
+12-31 20:19:10.398 I/SuperDelight( 1762): SuperDelightAppsSuperpacksManager.initializeDelightAppsSuperpacks():92 initializeDelightAppsSuperpacks()
+12-31 20:19:10.403 I/StyledKeyboardTheme( 1762): StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+12-31 20:19:10.403 I/GoogleInputMethodService( 1762): GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+12-31 20:19:10.543 I/constellation( 1564): [intent_handler] on init with intent Intent { act=android.intent.action.BOOT_COMPLETED flg=0x89000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }
+12-31 20:19:10.550 I/Dtdi    ( 1564): [DtdiModuleInitIntentOperation] Cannot initialize Device Discovery. Flag is disabled. [CONTEXT service_id=312 ]
+12-31 20:19:10.551 I/Dtdi    ( 1564): [DtdiModuleInitIntentOperation] Cannot initialize Spatial Orchestration. Flag is disabled. [CONTEXT service_id=312 ]
+12-31 20:19:10.551 I/Dtdi    ( 1564): [DtdiModuleInitIntentOperation] Cannot initialize Media Transfer. Flag is disabled. [CONTEXT service_id=312 ]
+12-31 20:19:10.670 I/LSR     ( 1297): Handling LSR module init in persistent process [CONTEXT service_id=277 ]
+12-31 20:19:10.721 I/MdiSyncModule( 1564): initializing module...
+12-31 20:19:10.741 I/MdiSyncModule( 1564): module initialization completed
+12-31 20:19:10.780 E/enyj    ( 1564): 	at enyi.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-31 20:19:10.780 E/enyj    ( 1564): 	at enyj.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 20:19:10.781 E/enyj    ( 1564): 	at enyi.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-31 20:19:10.781 E/enyj    ( 1564): 	at enyj.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-31 20:19:10.863 I/NearbySharing( 1297): ReceiveSurfaceService started [CONTEXT service_id=194 ]
+12-31 20:19:10.864 I/NearbySharing( 1564): Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-31 20:19:10.864 W/libc    ( 1564): Access denied finding property "ro.hardware.chipname"
+12-31 20:19:10.893 W/Pay     ( 1564): [eMoney card recovery task] exiting without init: active tapandpay account not found! [CONTEXT service_id=198 ]
+12-31 20:19:11.067 W/Pay     ( 1564): [eMoney txn sync] exiting without init: active tapandpay account not found! [CONTEXT service_id=198 ]
+12-31 20:19:11.087 W/PeoplePU( 1564): 	at com.google.android.gms.people.api.init.PeopleModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+12-31 20:19:11.107 W/libc    ( 2577): Access denied finding property "persist.adb.tls_server.enable"
+12-31 20:19:11.108 W/libc    ( 2577): Access denied finding property "service.adb.tls.port"
+12-31 20:19:11.145 W/ActivityManager(  511): Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE pkg=com.android.vending } U=0: not found
+12-31 20:19:11.163 I/PeopleInitIntentOp( 1564): Not initializing debuggability [CONTEXT service_id=5 ]
+12-31 20:19:11.274 D/SmartDevice( 1564): [ModuleInitializer] Module init - scheduling buffered logs cleanup task
+12-31 20:19:11.294 I/TelephonySpamInit( 1564): On boot completed TelephonySpam module initialized [CONTEXT service_id=150 ]
+12-31 20:19:11.294 I/TelephonySpamInit( 1564): onModuleUpdated TelephonySpam module initialized [CONTEXT service_id=150 ]
+12-31 20:19:11.300 I/ActivityManager(  511): Start proc 5273:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:11.312 I/TrustedTime( 1564): Skip initializing when trusted time feature disabled. [CONTEXT service_id=326 ]
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at libcore.io.Linux.open(Native Method)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:11.365 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at libcore.io.Linux.open(Native Method)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:11.384 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 20:19:11.433 I/GCoreUlr( 1297): WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-31 20:19:11.436 I/ActivityManager(  511): Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10135; uidState: IMPB; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:BOOT_COMPLETED; tempAllowListReason:<broadcast:1000:android.intent.acti
+12-31 20:19:11.439 W/ActivityManager(  511): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-31 20:19:11.465 I/GCoreUlr( 1297): WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-31 20:19:11.487 I/AndroidRuntime( 5273): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:11.498 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5273) has died: fg  RCVR
+12-31 20:19:11.509 I/ActivityManager(  511): Start proc 5306:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:11.670 I/AndroidRuntime( 5306): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:11.681 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5306) has died: fg  RCVR
+12-31 20:19:11.717 I/ActivityManager(  511): Start proc 5340:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:11.790 W/libc    ( 2577): Access denied finding property "persist.adb.tls_server.enable"
+12-31 20:19:11.790 W/libc    ( 2577): Access denied finding property "service.adb.tls.port"
+12-31 20:19:11.834 I/AndroidRuntime( 5340): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:11.885 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5340) has died: fg  RCVR
+12-31 20:19:11.926 I/ActivityManager(  511): Start proc 5359:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:12.039 I/AndroidRuntime( 5359): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:12.069 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5359) has died: fg  RCVR
+12-31 20:19:12.422 I/ActivityManager(  511): Start proc 5382:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:12.482 I/AndroidRuntime( 5382): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:12.487 I/Bugle   ( 3408): BugleStartup: Done initializing with enabled individual init failures.
+12-31 20:19:12.504 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5382) has died: fg  RCVR
+12-31 20:19:12.599 W/CarrierServices( 3300): [67] fhf.a: SimId does not exist in map, could be uninitialized.
+12-31 20:19:12.600 I/BugleRcsProvisioning( 3408): RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-31 20:19:12.785 I/ActivityManager(  511): Start proc 5434:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:12.838 I/AndroidRuntime( 5434): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:12.844 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5434) has died: fg  RCVR
+12-31 20:19:12.893 E/libgoldfish-rild(  448): IRadio HAL 1.0 not supported
+12-31 20:19:12.894 E/libgoldfish-rild(  448): IRadio HAL 1.0 not supported
+12-31 20:19:12.903 I/Dtdi    ( 1564): [DtdiModuleInitIntentOperation] Cannot initialize Device Discovery. Flag is disabled. [CONTEXT service_id=312 ]
+12-31 20:19:12.903 I/Dtdi    ( 1564): [DtdiModuleInitIntentOperation] Cannot initialize Spatial Orchestration. Flag is disabled. [CONTEXT service_id=312 ]
+12-31 20:19:12.903 I/Dtdi    ( 1564): [DtdiModuleInitIntentOperation] Cannot initialize Media Transfer. Flag is disabled. [CONTEXT service_id=312 ]
+12-31 20:19:12.937 E/libgoldfish-rild(  448): IRadio HAL 1.0 not supported
+12-31 20:19:12.972 I/wpa_supplicant(  967): nl80211: deinit ifname=p2p-dev-wlan0 disabled_11b_rates=0
+12-31 20:19:13.279 I/init    (    0): Service 'wpa_supplicant' (pid 967) exited with status 0 oneshot service took 26.686001 seconds in background
+12-31 20:19:13.283 I/init    (    0): Sending signal 9 to service 'wpa_supplicant' (pid 967) process group...
+12-31 20:19:13.047 I/wpa_supplicant(  967): nl80211: deinit ifname=wlan0 disabled_11b_rates=0
+12-31 20:19:13.107 I/WifiNative(  511): Successfully initiated teardown for iface=wlan0
+12-31 20:19:13.189 I/LSR     ( 1297): Handling LSR module init in persistent process [CONTEXT service_id=277 ]
+12-31 20:19:13.203 I/MdiSyncModule( 1564): initializing module...
+12-31 20:19:13.206 I/MdiSyncModule( 1564): module initialization completed
+12-31 20:19:13.258 W/libc    ( 1564): Access denied finding property "ro.hardware.chipname"
+12-31 20:19:13.292 W/Pay     ( 1564): [eMoney card recovery task] exiting without init: active tapandpay account not found! [CONTEXT service_id=198 ]
+12-31 20:19:13.296 W/Pay     ( 1564): [eMoney txn sync] exiting without init: active tapandpay account not found! [CONTEXT service_id=198 ]
+12-31 20:19:13.326 W/PeoplePU( 1564): 	at com.google.android.gms.people.api.init.PeopleModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 20:19:13.326 W/PeoplePU( 1564): 	at com.google.android.gms.people.api.init.PeopleModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 20:19:13.343 W/PeoplePU( 1564): 	at com.google.android.gms.people.api.init.PeopleModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):9)
+12-31 20:19:13.343 W/PeoplePU( 1564): 	at com.google.android.gms.people.api.init.PeopleModuleInitIntentOperation.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):10)
+12-31 20:19:13.360 I/PeopleInitIntentOp( 1564): Not initializing debuggability [CONTEXT service_id=5 ]
+12-31 20:19:13.393 D/SmartDevice( 1564): [ModuleInitializer] Module init - scheduling buffered logs cleanup task
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at bzxd.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at libcore.io.Linux.open(Native Method)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:13.407 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 20:19:13.411 W/libgoldfish-rild(  448): Multi-element reporting criteria are not supported with HIDL HAL
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at java.io.FileInputStream.<init>(FileInputStream.java:160)
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at libcore.io.Linux.open(Native Method)
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-31 20:19:13.416 I/SemanticLocation( 1297): 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-31 20:19:13.416 I/ActivityManager(  511): Start proc 5492:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.450 I/BugleRcsProvisioning( 3408): RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-31 20:19:13.462 I/TelephonySpamInit( 1564): onModuleUpdated TelephonySpam module initialized [CONTEXT service_id=150 ]
+12-31 20:19:13.473 I/TrustedTime( 1564): Skip initializing when trusted time feature disabled. [CONTEXT service_id=326 ]
+12-31 20:19:13.520 I/AndroidRuntime( 5492): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:13.522 W/libgoldfish-rild(  448): Multi-element reporting criteria are not supported with HIDL HAL
+12-31 20:19:13.526 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5492) has died: fg  RCVR
+12-31 20:19:13.567 I/NewModuleHelper( 1564): Completed all new module init intents for all processes.
+12-31 20:19:13.575 I/GCoreUlr( 1297): WorldUpdater received intent Intent { act=com.google.android.location.reporting.ACTION_UPDATE_WORLD cmp=com.google.android.gms/com.google.android.location.reporting.service.DispatchingService (has extras) } with receiverAction init
+12-31 20:19:13.576 I/GCoreUlr( 1297): WorldUpdater:init: Ensuring that reporting is stopped because of reasons: (no Google accounts)
+12-31 20:19:13.578 I/ActivityManager(  511): Start proc 5519:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.626 I/AndroidRuntime( 5519): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:13.638 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5519) has died: fg  RCVR
+12-31 20:19:13.649 I/ActivityManager(  511): Start proc 5538:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.699 I/AndroidRuntime( 5538): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:13.711 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5538) has died: fg  RCVR
+12-31 20:19:13.724 I/ActivityManager(  511): Start proc 5557:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.769 I/AndroidRuntime( 5557): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:13.774 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5557) has died: fg  RCVR
+12-31 20:19:13.790 I/ActivityManager(  511): Start proc 5582:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.834 I/AndroidRuntime( 5582): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:13.838 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5582) has died: fg  RCVR
+12-31 20:19:13.852 I/ActivityManager(  511): Start proc 5603:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.894 I/AndroidRuntime( 5603): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:13.898 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5603) has died: fg  RCVR
+12-31 20:19:13.904 W/libgoldfish-rild(  448): Multi-element reporting criteria are not supported with HIDL HAL
+12-31 20:19:13.922 I/ActivityManager(  511): Start proc 5622:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:13.969 W/ActivityManager(  511): Unable to start service Intent { cmp=com.google.android.gms/.fido.fido2.pollux.CableAuthenticatorService } U=0: not found
+12-31 20:19:13.996 I/AndroidRuntime( 5622): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:14.000 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5622) has died: fg  RCVR
+12-31 20:19:14.013 I/ActivityManager(  511): Start proc 5642:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:14.047 I/AndroidRuntime( 5642): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:14.050 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5642) has died: fg  RCVR
+12-31 20:19:14.057 I/ActivityManager(  511): Start proc 5661:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:14.128 I/AndroidRuntime( 5661): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:14.132 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5661) has died: fg  RCVR
+12-31 20:19:14.139 I/ActivityManager(  511): Start proc 5680:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:14.187 I/AndroidRuntime( 5680): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:14.191 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5680) has died: fg  RCVR
+12-31 20:19:14.197 I/BluetoothCounterMetrics( 1183): packages/modules/Bluetooth/system/gd/metrics/counter_metrics.cc:40 Start: Counter metrics initialized
+12-31 20:19:14.197 I/bluetooth( 1183): packages/modules/Bluetooth/system/gd/stack_manager.cc:57 StartUp: init complete
+12-31 20:19:14.213 I/AndroidRuntime( 1183): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:14.220 I/ActivityManager(  511): Process com.google.android.bluetooth (pid 1183) has died: fg  SVC 
+12-31 20:19:15.013 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.022 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.028 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.028 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.028 I/PackageWatchdog(  511): Cancelling state sync, nothing to sync
+12-31 20:19:15.028 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.providers.media.module, android]
+12-31 20:19:15.028 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.028 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.028 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.032 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.providers.media.module, android}
+12-31 20:19:15.035 I/ExplicitHealthCheckController(  511): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:19:15.035 I/ExplicitHealthCheckController(  511): Service initialized, syncing requests
+12-31 20:19:15.036 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.providers.media.module, android}
+12-31 20:19:15.036 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.037 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.037 I/PackageWatchdog(  511): Updated health check state for package com.google.android.providers.media.module: INACTIVE -> PASSED
+12-31 20:19:15.037 I/PackageWatchdog(  511): Updated health check state for package android: INACTIVE -> PASSED
+12-31 20:19:15.037 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.037 I/PackageWatchdog(  511): Discarding observer rollback-observer. All packages expired
+12-31 20:19:15.037 I/PackageWatchdog(  511): Syncing health check requests for packages: {}
+12-31 20:19:15.037 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.039 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.044 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.051 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.058 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.062 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.068 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.072 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.079 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.086 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.093 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.098 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.102 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.107 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.114 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.120 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.126 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.133 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.142 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.147 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.148 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.148 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.settings]
+12-31 20:19:15.148 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.148 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.148 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.150 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.android.settings}
+12-31 20:19:15.153 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.153 I/ExplicitHealthCheckController(  511): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:19:15.153 I/ExplicitHealthCheckController(  511): Service initialized, syncing requests
+12-31 20:19:15.153 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.android.settings}
+12-31 20:19:15.153 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.153 I/PackageWatchdog(  511): Updated health check state for package com.android.settings: INACTIVE -> PASSED
+12-31 20:19:15.154 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.154 I/PackageWatchdog(  511): Syncing health check requests for packages: {}
+12-31 20:19:15.159 I/ExplicitHealthCheckController(  511): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:19:15.159 I/ExplicitHealthCheckController(  511): Service initialized, syncing requests
+12-31 20:19:15.159 I/PackageWatchdog(  511): Syncing health check requests for packages: {}
+12-31 20:19:15.161 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.170 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.170 I/PackageWatchdog(  511): Syncing health check requests for packages: {}
+12-31 20:19:15.171 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.171 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.171 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.as, com.google.android.as.oss]
+12-31 20:19:15.171 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.171 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.171 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.as, com.google.android.as.oss}
+12-31 20:19:15.178 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.178 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+12-31 20:19:15.178 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.178 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.178 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.187 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.187 I/PackageWatchdog(  511): Updated health check state for package com.google.android.as: INACTIVE -> PASSED
+12-31 20:19:15.187 I/PackageWatchdog(  511): Updated health check state for package com.google.android.as.oss: INACTIVE -> PASSED
+12-31 20:19:15.187 I/PackageWatchdog(  511): Updated health check state for package com.google.android.networkstack: INACTIVE -> ACTIVE
+12-31 20:19:15.187 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.187 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack}
+12-31 20:19:15.187 I/ExplicitHealthCheckController(  511): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-31 20:19:15.187 I/ExplicitHealthCheckController(  511): Service initialized, syncing requests
+12-31 20:19:15.187 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack}
+12-31 20:19:15.188 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.188 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.193 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.199 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.199 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.permissioncontroller]
+12-31 20:19:15.199 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.199 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.199 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.204 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.permissioncontroller, com.google.android.networkstack}
+12-31 20:19:15.208 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.208 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.210 I/PackageWatchdog(  511): Updated health check state for package com.google.android.permissioncontroller: INACTIVE -> PASSED
+12-31 20:19:15.210 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.210 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.226 I/AiAiEcho( 1863): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 20:19:15.226 I/AiAiEcho( 1863): #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 20:19:15.226 I/AiAiEcho( 1863): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-31 20:19:15.226 I/AiAiEcho( 1863): #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-31 20:19:15.229 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.242 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.252 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.263 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.292 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.302 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.306 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.306 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.306 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.306 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.307 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.311 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.341 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.353 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.362 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.370 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.376 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.377 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.377 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.377 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.377 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.377 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.381 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.388 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.390 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.390 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.phone]
+12-31 20:19:15.390 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.390 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.390 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.393 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack, com.android.phone}
+12-31 20:19:15.394 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.394 I/PackageWatchdog(  511): Updated health check state for package com.android.phone: INACTIVE -> PASSED
+12-31 20:19:15.394 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.394 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack}
+12-31 20:19:15.395 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.395 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.395 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.401 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.403 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.403 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher, com.android.systemui]
+12-31 20:19:15.403 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.403 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.403 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack, com.google.android.apps.nexuslauncher, com.android.systemui}
+12-31 20:19:15.404 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.406 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.406 I/PackageWatchdog(  511): Updated health check state for package com.google.android.apps.nexuslauncher: INACTIVE -> PASSED
+12-31 20:19:15.406 I/PackageWatchdog(  511): Updated health check state for package com.android.systemui: INACTIVE -> PASSED
+12-31 20:19:15.406 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.406 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack}
+12-31 20:19:15.406 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.407 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.408 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.415 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.419 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.425 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.429 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.429 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.429 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.429 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.429 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.437 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.441 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.456 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.458 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.458 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher]
+12-31 20:19:15.460 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.460 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.461 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.465 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.469 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.479 I/ActivityManager(  511): Start proc 5730:com.google.android.webview/u0a124 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-31 20:19:15.480 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.484 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.491 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.491 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.491 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.491 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.491 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.496 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.500 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.504 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.507 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.507 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.google.android.permissioncontroller, com.google.android.bluetooth, com.android.settings, com.android.systemui, com.android.providers.contacts]
+12-31 20:19:15.507 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.507 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.507 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.513 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.bluetooth, com.google.android.networkstack, com.android.providers.contacts}
+12-31 20:19:15.513 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.513 I/PackageWatchdog(  511): Updated health check state for package com.google.android.bluetooth: INACTIVE -> PASSED
+12-31 20:19:15.513 I/PackageWatchdog(  511): Updated health check state for package com.android.providers.contacts: INACTIVE -> PASSED
+12-31 20:19:15.513 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.513 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack}
+12-31 20:19:15.514 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:15.514 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.517 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.520 I/cr_WebViewApkApp( 5730): Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview
+12-31 20:19:15.525 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.529 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.530 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.530 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.android.settings, com.android.systemui]
+12-31 20:19:15.530 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.530 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.530 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.534 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.537 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.537 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.537 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.537 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.537 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.540 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.555 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.557 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.557 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.557 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.557 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.557 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.567 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.573 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.576 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.579 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.581 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.581 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings]
+12-31 20:19:15.581 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.581 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.582 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.585 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.589 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.594 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.597 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.609 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.625 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.634 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.845 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-31 20:19:15.849 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-31 20:19:15.636 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.636 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:19:15.636 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.636 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.636 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.646 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.649 I/lowmemorykiller(  142): lmkd data connection established
+12-31 20:19:15.852 I/init    (    0): starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-31 20:19:15.655 I/ActivityManager(  511): Start proc 5793:com.google.android.googlequicksearchbox/u0a120 for broadcast {com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-31 20:19:15.669 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.901 I/init    (    0): Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5792) exited with status 0 oneshot service took 0.044000 seconds in background
+12-31 20:19:15.906 I/init    (    0): Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5792) process group...
+12-31 20:19:15.677 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{6919591 com.google.android.settings.intelligence/10107} BLOCKED
+12-31 20:19:15.677 I/ActivityManager(  511): Killing 5018:com.google.android.settings.intelligence/u0a107 (adj 0): change com.google.android.settings.intelligence
+12-31 20:19:15.679 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 1000ms for connection
+12-31 20:19:15.679 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 11000ms for connection
+12-31 20:19:15.679 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 21000ms for connection
+12-31 20:19:15.682 I/lowmemorykiller(  142): Using psi monitors for memory pressure detection
+12-31 20:19:15.682 I/lowmemorykiller(  142): Properties reinitilized
+12-31 20:19:15.684 I/lowmemorykiller( 5792): lmkd updated properties successfully
+12-31 20:19:15.684 I/lowmemorykiller(  142): lmkd data connection dropped
+12-31 20:19:15.684 I/lowmemorykiller(  142): closing lmkd data connection
+12-31 20:19:15.703 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.714 W/YouTubeMusic( 1940): 	at org.chromium.net.impl.CronetUrlRequest.onError(PG:4)
+12-31 20:19:15.716 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.722 V/ActivityManager(  511): Got obituary of 5018:com.google.android.settings.intelligence
+12-31 20:19:15.734 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.791 W/ActivityManager(  511): Receiver with filter android.content.IntentFilter@578a2ee already registered for pid 5793, callerPackage is com.google.android.googlequicksearchbox
+12-31 20:19:15.806 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.806 I/ActivityManager(  511): Start proc 5828:com.google.android.settings.intelligence/u0a107 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.appsearchindexing.impl.AppSearchIndexUpdateJobService}
+12-31 20:19:15.818 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.825 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.830 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.835 W/equicksearchbox( 5793): Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 20:19:15.835 W/equicksearchbox( 5793): Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 20:19:15.841 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.842 W/gs.intelligence( 5828): Accessing hidden method Ljava/util/Collections$SynchronizedSet;-><init>(Ljava/util/Set;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 20:19:15.842 W/gs.intelligence( 5828): Accessing hidden method Ljava/util/Collections$SynchronizedCollection;-><init>(Ljava/util/Collection;Ljava/lang/Object;)V (max-target-o, reflection, denied)
+12-31 20:19:15.847 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.854 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.860 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.863 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.863 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.google.android.bluetooth]
+12-31 20:19:15.863 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.863 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.863 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.866 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.874 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.876 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.876 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:19:15.876 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.876 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.876 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.883 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.885 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.885 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.885 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.885 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.885 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.889 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.894 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.894 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:15.894 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.894 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.894 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.897 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.897 I/A       ( 5793): Completed library init.
+12-31 20:19:15.902 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.907 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.911 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:15.911 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.google.android.networkstack]
+12-31 20:19:15.911 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:15.911 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:15.911 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:15.915 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.919 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.924 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.929 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.936 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.943 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.950 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.958 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.988 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.992 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.994 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:15.997 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.000 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.003 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.004 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.011 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.014 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.015 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.018 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.024 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.025 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.027 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.029 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.031 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.033 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.034 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.035 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:16.048 D/RTTSettingsCtr( 1388): init controller
+12-31 20:19:16.055 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.064 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:16.080 W/libc    ( 1388): Access denied finding property "ro.vendor.aware_available"
+12-31 20:19:16.081 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.084 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.086 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.088 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.091 E/SystemServiceRegistry( 1388): 	at com.android.settings.network.EthernetTetherPreferenceController.<init>(EthernetTetherPreferenceController.java:46)
+12-31 20:19:16.103 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.104 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.105 W/libc    ( 1388): Access denied finding property "ro.incremental.enable"
+12-31 20:19:16.110 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.111 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:16.133 W/SliceDataConverter( 1388): Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-31 20:19:16.135 W/SliceDataConverter( 1388): 	at android.os.Handler.<init>(Handler.java:227)
+12-31 20:19:16.135 W/SliceDataConverter( 1388): 	at android.os.Handler.<init>(Handler.java:194)
+12-31 20:19:16.135 W/SliceDataConverter( 1388): 	at com.android.settings.accessibility.VibrationMainSwitchPreferenceController.<init>(VibrationMainSwitchPreferenceController.java:52)
+12-31 20:19:16.640 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{697f1c com.google.android.youtube/10138} BLOCKED
+12-31 20:19:16.640 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{d4dd725 com.google.android.googlequicksearchbox/10120} BLOCKED
+12-31 20:19:16.641 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{d5010fa com.google.android.apps.messaging/10115} BLOCKED
+12-31 20:19:16.641 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{b9f96ab com.google.android.as/10117} BLOCKED
+12-31 20:19:16.641 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{61d7108 com.google.android.gm/10145} BLOCKED
+12-31 20:19:16.641 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{729c0a1 com.google.android.setupwizard/10116} BLOCKED
+12-31 20:19:16.641 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{728ed3 com.google.android.apps.maps/10139} BLOCKED
+12-31 20:19:16.641 I/AppsFilter(  511): interaction: PackageSetting{10f5a50 art.pureeye.vietnamesepath/10174} -> PackageSetting{5d49706 com.google.android.projection.gearhead/10108} BLOCKED
+12-31 20:19:16.672 D/StrictMode( 2122): 	at android.database.AbstractCursor.<init>(AbstractCursor.java:227)
+12-31 20:19:16.672 D/StrictMode( 2122): 	at android.database.AbstractWindowedCursor.<init>(AbstractWindowedCursor.java:39)
+12-31 20:19:16.672 D/StrictMode( 2122): 	at android.database.sqlite.SQLiteCursor.<init>(SQLiteCursor.java:98)
+12-31 20:19:16.730 D/PhenotypeContext( 4982): Application doesn't implement PhenotypeApplication interface, falling back to globally set context. See go/phenotype-flag#process-stable-init for more info.
+12-31 20:19:16.816 D/PhenotypeContext( 2596): Application doesn't implement PhenotypeApplication interface, falling back to globally set context. See go/phenotype-flag#process-stable-init for more info.
+12-31 20:19:17.086 E/BugleNetwork( 3408): 	at amba.<init>(PG:2)
+12-31 20:19:17.739 I/ActivityManager(  511): Start proc 5937:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:17.793 I/AndroidRuntime( 5937): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:17.798 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5937) has died: fg  RCVR
+12-31 20:19:17.806 I/ActivityManager(  511): Start proc 5956:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:17.854 I/AndroidRuntime( 5956): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:17.857 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5956) has died: fg  RCVR
+12-31 20:19:17.869 I/ActivityManager(  511): Start proc 5975:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:17.915 I/AndroidRuntime( 5975): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:17.918 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5975) has died: fg  RCVR
+12-31 20:19:17.925 I/ActivityManager(  511): Start proc 5994:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:17.977 I/AndroidRuntime( 5994): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:17.980 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 5994) has died: fg  RCVR
+12-31 20:19:18.058 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.062 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.062 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.as, com.google.android.as.oss]
+12-31 20:19:18.062 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.062 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:18.062 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.070 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.074 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.074 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:18.074 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.074 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:18.074 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.078 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.079 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.080 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.providers.media.module, android, com.google.android.as, com.google.android.permissioncontroller, com.google.android.bluetooth, com.google.android.networkstack, com.android.keychain, com.google.android.gms, com.google.android.gsf, com.google.android.apps.nexuslauncher, com.
+12-31 20:19:18.080 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.080 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.081 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack, com.android.keychain, com.google.android.gms, com.google.android.gsf}
+12-31 20:19:18.083 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:18.083 I/PackageWatchdog(  511): Updated health check state for package com.android.keychain: INACTIVE -> PASSED
+12-31 20:19:18.083 I/PackageWatchdog(  511): Updated health check state for package com.google.android.gms: INACTIVE -> PASSED
+12-31 20:19:18.083 I/PackageWatchdog(  511): Updated health check state for package com.google.android.gsf: INACTIVE -> PASSED
+12-31 20:19:18.083 I/PackageWatchdog(  511): Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:18.083 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.084 I/PackageWatchdog(  511): Syncing health check requests for packages: {com.google.android.networkstack}
+12-31 20:19:18.085 D/PackageWatchdog(  511): Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-31 20:19:18.086 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.094 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.098 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.098 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:19:18.098 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.098 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:18.098 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.109 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.111 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.115 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.131 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.133 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.138 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.154 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.527 I/init    (    0): Sending signal 9 to service 'idmap2d' (pid 436) process group...
+12-31 20:19:18.541 I/init    (    0): Control message: Processed ctl.stop for 'idmap2d' from pid: 511 (system_server)
+12-31 20:19:18.544 I/init    (    0): Service 'idmap2d' (pid 436) received signal 9
+12-31 20:19:18.557 I/ActivityManager(  511): Start proc 6022:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:18.597 I/AndroidRuntime( 6022): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:18.600 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6022) has died: fg  RCVR
+12-31 20:19:18.607 I/ActivityManager(  511): Start proc 6043:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:18.693 I/AndroidRuntime( 6043): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:18.696 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6043) has died: fg  RCVR
+12-31 20:19:18.708 I/ActivityManager(  511): Start proc 6062:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:18.759 I/AndroidRuntime( 6062): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:18.762 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6062) has died: fg  RCVR
+12-31 20:19:18.773 I/ActivityManager(  511): Start proc 6081:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:18.809 I/AndroidRuntime( 6081): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:18.812 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6081) has died: fg  RCVR
+12-31 20:19:18.818 I/ActivityManager(  511): Start proc 6100:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:18.859 I/AndroidRuntime( 6100): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:18.862 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6100) has died: fg  RCVR
+12-31 20:19:18.887 I/ActivityManager(  511): Force stopping art.pureeye.vietnamesepath appid=10174 user=0: from pid 6121
+12-31 20:19:18.890 D/CarrierSvcBindHelper( 1215): onHandleForceStop: [art.pureeye.vietnamesepath]
+12-31 20:19:18.938 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.940 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.941 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:18.941 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.941 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:18.941 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.946 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.949 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.949 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.providers.media.module, android, com.google.android.as, com.google.android.permissioncontroller, com.google.android.bluetooth, com.google.android.networkstack, com.android.keychain, com.google.android.gms, com.google.android.gsf, com.google.android.apps.nexuslauncher, com.
+12-31 20:19:18.949 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.950 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.960 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.968 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.970 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:18.970 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:19:18.970 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:18.970 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:18.970 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:18.974 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.976 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:18.978 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.012 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.019 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.021 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.386 I/ActivityManager(  511): Start proc 6132:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:19.442 I/AndroidRuntime( 6132): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:19.445 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6132) has died: fg  RCVR
+12-31 20:19:19.451 I/ActivityManager(  511): Start proc 6152:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:19.493 I/AndroidRuntime( 6152): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:19.496 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6152) has died: fg  RCVR
+12-31 20:19:19.508 I/ActivityManager(  511): Start proc 6171:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:19.561 I/AndroidRuntime( 6171): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:19.565 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6171) has died: fg  RCVR
+12-31 20:19:19.571 I/ActivityManager(  511): Start proc 6190:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:19.626 I/AndroidRuntime( 6190): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:19.629 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6190) has died: fg  RCVR
+12-31 20:19:19.636 I/ActivityManager(  511): Start proc 6209:com.google.android.apps.maps:server_recovery_process/u0a139 for broadcast {com.google.android.apps.maps/com.google.android.apps.gmm.plugins.serverrecovery.PhenotypeServerRecoveryHandlerImpl}
+12-31 20:19:19.681 I/AndroidRuntime( 6209): VM exiting with result code 0, cleanup skipped.
+12-31 20:19:19.684 I/ActivityManager(  511): Process com.google.android.apps.maps:server_recovery_process (pid 6209) has died: fg  RCVR
+12-31 20:19:19.743 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.745 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:19.745 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android]
+12-31 20:19:19.745 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:19.745 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:19.745 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:19.748 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.752 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:19.752 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [com.google.android.providers.media.module, android, com.google.android.as, com.google.android.permissioncontroller, com.google.android.bluetooth, com.google.android.networkstack, com.android.keychain, com.google.android.gms, com.google.android.gsf, com.google.android.apps.nexuslauncher, com.
+12-31 20:19:19.752 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:19.752 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:19.752 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:19.757 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.765 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.766 I/PackageWatchdog(  511): Syncing state, reason: observing new packages
+12-31 20:19:19.766 D/PackageWatchdog(  511): rescue-party-observer added the following packages to monitor [android, com.android.systemui]
+12-31 20:19:19.766 I/PackageWatchdog(  511): Syncing state, reason: updated observers
+12-31 20:19:19.766 I/PackageWatchdog(  511): Not pruning observers, elapsed time: 0ms
+12-31 20:19:19.766 I/PackageWatchdog(  511): Saving observer state to file
+12-31 20:19:19.770 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.773 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.775 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.789 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.792 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.807 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.814 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.821 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.826 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.850 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.858 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.871 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.883 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.889 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.896 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.908 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.915 I/ActivityTaskManager(  511): START u0 {flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main} from uid 2000
+12-31 20:19:19.935 W/libc    (  975): Access denied finding property "ro.incremental.enable"
+12-31 20:19:19.970 D/CoreBackPreview(  511): Window{a9f7bca u0 Splash Screen art.pureeye.vietnamesepath}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a5105b1, mPriority=0}
+12-31 20:19:19.976 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:19.983 I/.vietnamesepath( 6234): Late-enabling -Xcheck:jni
+12-31 20:19:19.984 I/ActivityManager(  511): Start proc 6234:art.pureeye.vietnamesepath/u0a174 for next-top-activity {art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:19:20.025 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.146 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.187 I/.vietnamesepath( 6234): Using CollectorTypeCC GC.
+12-31 20:19:20.188 W/.vietnamesepath( 6234): Unexpected CPU variant for x86: x86_64.
+12-31 20:19:20.188 W/.vietnamesepath( 6234): Known variants: atom, sandybridge, silvermont, kabylake, default
+12-31 20:19:20.262 W/ziparchive( 6234): Unable to open '/data/app/~~FFnQ36oA_wqXw0BmjNBOmw==/art.pureeye.vietnamesepath-aqFU9H53TNbBGWmSU2vr5A==/base.dm': No such file or directory
+12-31 20:19:20.262 W/ziparchive( 6234): Unable to open '/data/app/~~FFnQ36oA_wqXw0BmjNBOmw==/art.pureeye.vietnamesepath-aqFU9H53TNbBGWmSU2vr5A==/base.dm': No such file or directory
+12-31 20:19:20.263 D/nativeloader( 6234): Configuring classloader-namespace for other apk /data/app/~~FFnQ36oA_wqXw0BmjNBOmw==/art.pureeye.vietnamesepath-aqFU9H53TNbBGWmSU2vr5A==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~FFnQ36oA_wqXw0BmjNBOmw==/art.pureeye.vietnamesepath-aqFU9H53TNbBGWmSU2vr5A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/art.pureeye
+12-31 20:19:20.271 V/GraphicsEnvironment( 6234): ANGLE Developer option for 'art.pureeye.vietnamesepath' set to: 'default'
+12-31 20:19:20.275 V/GraphicsEnvironment( 6234): ANGLE GameManagerService for art.pureeye.vietnamesepath: false
+12-31 20:19:20.314 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.364 W/.vietnamesepath( 6234): Entry not found
+12-31 20:19:20.419 W/.vietnamesepath( 6234): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-31 20:19:20.420 W/.vietnamesepath( 6234): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-31 20:19:20.420 W/.vietnamesepath( 6234): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-31 20:19:20.420 W/.vietnamesepath( 6234): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:19:20.420 W/.vietnamesepath( 6234): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:19:20.424 I/cr_WVCFactoryProvider( 6234): Loaded version=109.0.5414.123 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-31 20:19:20.448 I/cr_VariationsUtils( 6234): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed_new"
+12-31 20:19:20.448 I/cr_VariationsUtils( 6234): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed"
+12-31 20:19:20.448 I/cr_VariationsUtils( 6234): Requesting new seed from IVariationsSeedServer
+12-31 20:19:20.465 I/cr_LibraryLoader( 6234): Successfully loaded native library
+12-31 20:19:20.466 I/cr_CachingUmaRecorder( 6234): Flushed 9 samples from 9 histograms.
+12-31 20:19:20.512 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.536 I/ActivityManager(  511): Start proc 6267:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {art.pureeye.vietnamesepath/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 20:19:20.589 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.613 I/cr_WebViewApkApp( 6267): Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 20:19:20.615 I/cr_ChildProcessService( 6267): Creating new ChildProcessService pid=6267
+12-31 20:19:20.637 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.711 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.730 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.753 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.807 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.814 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.831 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.840 W/chromium( 6234): [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-31 20:19:20.862 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.907 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:20.912 D/ConnectivityService(  511): requestNetwork for uid/pid:10174/6234 activeRequest: null callbackRequest: 127 [NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:19:20.913 D/WifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.913 D/UntrustedWifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.913 D/OemPaidWifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.913 D/MultiInternetWifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.933 D/ConnectivityService(  511): requestNetwork for uid/pid:10174/6234 activeRequest: null callbackRequest: 130 [NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:19:20.934 D/WifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.934 D/UntrustedWifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.934 D/OemPaidWifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.934 D/MultiInternetWifiNetworkFactory(  511): got request NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:20.936 W/.vietnamesepath( 6234): Accessing hidden method Landroid/media/AudioManager;->getOutputLatency(I)I (unsupported, reflection, allowed)
+12-31 20:19:20.938 W/cr_media( 6234): BLUETOOTH_CONNECT permission is missing.
+12-31 20:19:20.940 W/cr_media( 6234): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-31 20:19:20.943 I/cr_LibraryLoader( 6267): Successfully loaded native library
+12-31 20:19:20.943 I/cr_CachingUmaRecorder( 6267): Flushed 3 samples from 3 histograms.
+12-31 20:19:20.945 W/libc    ( 6267): Access denied finding property "ro.incremental.enable"
+12-31 20:19:20.958 D/CoreBackPreview(  511): Window{c6323cf u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@37b7d3a, mPriority=0}
+12-31 20:19:20.990 I/cr_VariationsUtils( 2894): Throttling seed download job
+12-31 20:19:20.990 I/cr_VariationsUtils( 2894): Writing new seed to app's data directory
+12-31 20:19:20.996 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.020 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.033 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.035 W/OpenGLRenderer( 6234): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-31 20:19:21.068 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.151 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.212 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.243 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.248 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.289 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.337 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.361 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.408 W/ziparchive(  511): Unable to open '/data/app/~~FFnQ36oA_wqXw0BmjNBOmw==/art.pureeye.vietnamesepath-aqFU9H53TNbBGWmSU2vr5A==/base.dm': No such file or directory
+12-31 20:19:21.408 I/ActivityTaskManager(  511): Displayed art.pureeye.vietnamesepath/.Main: +1s492ms
+12-31 20:19:21.456 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.473 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.492 I/GoogleInputMethodService( 1762): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=art.pureeye.vietnamesepath fieldId=-1 fieldName=null extras=null}, false)
+12-31 20:19:21.500 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.502 I/StyledKeyboardTheme( 1762): StyledKeyboardTheme.<init>():87 Pref: [], themeName: [silk:], darkMode: [false], cacheKey: [overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c]
+12-31 20:19:21.503 I/GoogleInputMethodService( 1762): GoogleInputMethodService.initializeKeyboardTheme():1343 Apply keyboard theme: theme_border_bottom4dp_stylesheet_noshadow_gsans_pillkey_silkpopup_refinedkp_materiallight_phone_400_overlay_builtin_dynamic_color_light_base.binarypb:dynamic-light-fff0f0f3-ff76d1ff-ce191c6173d879ea127e4e40bfd70d3c_port
+12-31 20:19:21.516 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.528 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.537 D/CoreBackPreview(  511): Window{a9f7bca u0 Splash Screen art.pureeye.vietnamesepath}: Setting back callback null
+12-31 20:19:21.554 W/InputManager-JNI(  511): Input channel object 'a9f7bca Splash Screen art.pureeye.vietnamesepath (client)' was disposed without first being removed with the input manager!
+12-31 20:19:21.670 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.710 I/ContentCaptureHelper( 1258): Setting logging level to DEBUG
+12-31 20:19:21.842 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.870 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.924 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.967 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:21.986 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.160 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.167 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.183 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.199 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.221 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.266 I/keystore2(  175): keystore2::watchdog: Watchdog thread idle -> terminating. Have a great day.
+12-31 20:19:22.268 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.291 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.325 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.352 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.380 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.411 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.425 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.441 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.444 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.446 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.459 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.474 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.479 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.498 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.503 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.569 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.673 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.710 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.729 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.737 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.768 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.810 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.820 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.823 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.867 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.875 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.885 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.901 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.909 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.932 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.959 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:22.987 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.004 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.006 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.024 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.039 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.049 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.052 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.065 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.067 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.079 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.095 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.104 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.112 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.122 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.137 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.153 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.155 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.185 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.204 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.232 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.251 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.259 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.293 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.314 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.318 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.323 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.334 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.351 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.379 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.410 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.437 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.456 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.523 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.551 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.565 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.588 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.592 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.604 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.613 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.625 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.651 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.653 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.689 I/NamespaceManager( 1297): Package com.android.media.swcodec name not found! Using module version.
+12-31 20:19:23.726 I/NearbyConnections( 1297): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+12-31 20:19:23.783 I/NearbySharing( 1564): Runtime state initialization complete. Sharing is enabled. [CONTEXT service_id=194 ]
+12-31 20:19:23.786 I/NearbySharing( 1297): ReceiveSurfaceService started [CONTEXT service_id=194 ]
+12-31 20:19:23.982 I/ActivityManager(  511): Process com.google.android.gms.ui (pid 5115) has died: cch+55 CEM 
+12-31 20:19:24.031 I/ActivityManager(  511): Process com.google.android.gms.persistent (pid 1297) early provider death
+12-31 20:19:24.031 I/ActivityManager(  511): Process com.google.android.gms.persistent (pid 1297) has died: fg  BTOP
+12-31 20:19:24.038 I/ActivityManager(  511): Killing 6234:art.pureeye.vietnamesepath/u0a174 (adj 0): depends on provider com.google.android.gms/.fonts.provider.FontsProvider in dying proc com.google.android.gms.persistent (adj -10000)
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 10000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 30000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 50000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 70000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 90000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 110000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 130000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 150000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 170000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 190000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 210000ms for start-requested
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.lockbox.service.LockboxBrokerService in 230000ms for connection
+12-31 20:19:24.043 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.presencemanager.service.PresenceManagerPresenceReportService in 250000ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.fido.fido2.pollux.CableAuthenticatorService in 269998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 289998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 309998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 329998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 349998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.reporting.service.ReportingAndroidService in 369998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 389998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 409998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 429998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 449998ms for start-requested
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 469998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 489998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps in 509998ms for connection
+12-31 20:19:24.045 W/ActivityManager(  511): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 529998ms for connection
+12-31 20:19:24.046 W/ActivityManager(  511): ProcessRecord{a5bd0b8 0:com.google.android.gms.persistent/u0a119} is attached to a previous process 1297
+12-31 20:19:24.046 W/ActivityManager(  511): ProcessRecord{a5bd0b8 0:com.google.android.gms.persistent/u0a119} is attached to a previous process 1297
+12-31 20:19:24.072 V/ActivityManager(  511): Got obituary of 1297:com.google.android.gms.persistent
+12-31 20:19:24.079 E/WifiBackgroundScanStateMachine(  511): Failed to update schedule because WifiScanningService is not initialized
+12-31 20:19:24.082 I/ActivityManager(  511): Start proc 6405:com.google.android.gms.persistent/u0a119 for broadcast {com.google.android.gms/com.google.android.gms.chimera.GmsIntentOperationService$PersistentInternalReceiver}
+12-31 20:19:24.085 I/ActivityManager(  511): Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 6267) has died: fg  BTOP
+12-31 20:19:24.085 W/ActivityManager(  511): Scheduling restart of crashed service art.pureeye.vietnamesepath/org.chromium.content.app.SandboxedProcessService0:0 in 549958ms for connection
+12-31 20:19:24.085 I/WindowManager(  511): WIN DEATH: Window{c6323cf u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:19:24.085 W/InputManager-JNI(  511): Input channel object 'c6323cf art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main (client)' was disposed without first being removed with the input manager!
+12-31 20:19:24.086 D/ConnectivityService(  511): releasing NetworkRequest [ REQUEST id=128, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:24.086 D/ConnectivityService(  511): releasing NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:24.089 W/ActivityManager(  511): Exception when unbinding service com.google.android.gms/.chimera.GmsBoundBrokerService
+12-31 20:19:24.089 W/ActivityManager(  511): android.os.DeadObjectException
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.BinderProxy.transactNative(Native Method)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1346)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:4923)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActiveServices.killServicesLocked(ActiveServices.java:5441)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService.cleanUpApplicationRecordLocked(ActivityManagerService.java:12441)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService.handleAppDiedLocked(ActivityManagerService.java:3246)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService.appDiedLocked(ActivityManagerService.java:3353)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(ActivityManagerService.java:1478)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.IBinder$DeathRecipient.binderDied(IBinder.java:317)
+12-31 20:19:24.089 W/ActivityManager(  511): 	at android.os.BinderProxy.sendDeathNotice(BinderProxy.java:704)
+12-31 20:19:24.091 W/ActivityTaskManager(  511): Force removing ActivityRecord{85901be u0 art.pureeye.vietnamesepath/.Main} t9}: app died, no saved state
+12-31 20:19:24.102 W/ActivityManager(  511): setHasOverlayUi called on unknown pid: 6234
+12-31 20:19:24.110 I/ActivityManager(  511): Process com.google.android.gms (pid 1564) has died: fg  IMPF

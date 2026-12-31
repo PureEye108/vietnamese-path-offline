@@ -1,0 +1,811 @@
+-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX-HD codec priority to 4001
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated LDAC codec priority to 5001
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LC3 not implemented
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:633 init: init: OPUS codec disabled, updated priority to -1
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated Opus codec priority to -1
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC SINK
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC SINK
+12-31 20:19:20.608 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC SINK
+12-31 20:19:20.609 E/a2dp_vendor_ldac( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_vendor_ldac.cc:1422 init: init: cannot load the decoder
+12-31 20:19:20.609 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec LDAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX-HD
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec AAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec SBC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec Opus SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec AAC SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec SBC SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:601 init: init
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated SBC codec priority to 1001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated AAC codec priority to 2001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX codec priority to 3001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX-HD
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX-HD codec priority to 4001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated LDAC codec priority to 5001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LC3 not implemented
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:633 init: init: OPUS codec disabled, updated priority to -1
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated Opus codec priority to -1
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC SINK
+12-31 20:19:20.610 E/a2dp_vendor_ldac( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_vendor_ldac.cc:1422 init: init: cannot load the decoder
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec LDAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX-HD
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec AAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec SBC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec Opus SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec AAC SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec SBC SINK
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:601 init: init
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated SBC codec priority to 1001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated AAC codec priority to 2001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX codec priority to 3001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX-HD
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX-HD codec priority to 4001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated LDAC codec priority to 5001
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LC3 not implemented
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:633 init: init: OPUS codec disabled, updated priority to -1
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus
+12-31 20:19:20.610 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated Opus codec priority to -1
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC SINK
+12-31 20:19:20.611 E/a2dp_vendor_ldac( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_vendor_ldac.cc:1422 init: init: cannot load the decoder
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec LDAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX-HD
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec AAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec SBC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec Opus SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec AAC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec SBC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:601 init: init
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated SBC codec priority to 1001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated AAC codec priority to 2001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX codec priority to 3001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX-HD
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX-HD codec priority to 4001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated LDAC codec priority to 5001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LC3 not implemented
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:633 init: init: OPUS codec disabled, updated priority to -1
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated Opus codec priority to -1
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC SINK
+12-31 20:19:20.611 E/a2dp_vendor_ldac( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_vendor_ldac.cc:1422 init: init: cannot load the decoder
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec LDAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX-HD
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec AAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec SBC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec Opus SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec AAC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec SBC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:601 init: init
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated SBC codec priority to 1001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated AAC codec priority to 2001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX codec priority to 3001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX-HD
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX-HD codec priority to 4001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated LDAC codec priority to 5001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LC3 not implemented
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:633 init: init: OPUS codec disabled, updated priority to -1
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated Opus codec priority to -1
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC SINK
+12-31 20:19:20.611 E/a2dp_vendor_ldac( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_vendor_ldac.cc:1422 init: init: cannot load the decoder
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec LDAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX-HD
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec AAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec SBC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec Opus SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec AAC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec SBC SINK
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:601 init: init
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated SBC codec priority to 1001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated AAC codec priority to 2001
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX
+12-31 20:19:20.611 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX codec priority to 3001
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: aptX-HD
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated aptX-HD codec priority to 4001
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated LDAC codec priority to 5001
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LC3 not implemented
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:633 init: init: OPUS codec disabled, updated priority to -1
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:642 init: init: updated Opus codec priority to -1
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: SBC SINK
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: AAC SINK
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: LDAC SINK
+12-31 20:19:20.612 E/a2dp_vendor_ldac( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_vendor_ldac.cc:1422 init: init: cannot load the decoder
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:116 createCodec: Opus SINK
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec LDAC
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX-HD
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec aptX
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec AAC
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:667 init: init: initialized Source codec SBC
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec Opus SINK
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec AAC SINK
+12-31 20:19:20.612 I/a2dp_codec( 2782): packages/modules/Bluetooth/system/stack/a2dp/a2dp_codec_config.cc:674 init: init: initialized Sink codec SBC SINK
+12-31 20:19:20.612 I/bt_btif_a2dp_source( 2782): packages/modules/Bluetooth/system/btif/src/btif_a2dp_source.cc:331 btif_a2dp_source_init: btif_a2dp_source_init
+12-31 20:19:20.612 I/bt_btif_a2dp_source( 2782): packages/modules/Bluetooth/system/btif/src/btif_a2dp_source.cc:341 btif_a2dp_source_init_delayed: btif_a2dp_source_init_delayed
+12-31 20:19:20.615 I/AvrcpTargetService( 2782): User unlocked, initializing the service
+12-31 20:19:20.618 I/AvrcpTargetJni( 2782): classInitNative: AvrcpTargetJni initialized!
+12-31 20:19:20.618 D/AvrcpTargetJni( 2782): initNative
+12-31 20:19:20.631 I/bt_stack( 2782): [INFO:hearing_aid_software_encoding_aidl.cc(182)] init
+12-31 20:19:20.636 I/BTAudioProviderFactoryAIDL(  353): getProviderCapabilities - SessionType=HEARING_AID_SOFTWARE_ENCODING_DATAPATH supports 1 codecs
+12-31 20:19:20.651 D/BluetoothPanServiceJni( 2782): initializeNative(L113): pan
+12-31 20:19:20.664 D/ActivityManager(  534): sync unfroze 1723 android.process.acore for 7
+12-31 20:19:20.696 D/ActivityManager(  534): sync unfroze 1602 com.android.music for 6
+12-31 20:19:20.698 D/MediaControlGattService( 2782): initGattService uuid: 00001849-0000-1000-8000-00805f9b34fb
+12-31 20:19:20.705 W/libgoldfish-rild(  466): Multi-element reporting criteria are not supported with HIDL HAL
+12-31 20:19:20.706 I/BluetoothAdapterService( 2782): initProfileServices: Initializing all bluetooth profile services
+12-31 20:19:20.736 W/ActivityManager(  534): Receiver with filter android.content.IntentFilter@3cb135f already registered for pid 872, callerPackage is com.android.systemui
+12-31 20:19:20.740 D/ActivityManager(  534): sync unfroze 2245 com.android.carrierdefaultapp for 3
+12-31 20:19:20.784 D/ActivityManager(  534): sync unfroze 1926 com.android.messaging for 3
+12-31 20:19:20.787 D/CellBroadcastReceiver( 1314): initializeSharedPreference
+12-31 20:19:20.788 D/ActivityManager(  534): sync unfroze 1836 com.android.imsserviceentitlement for 3
+12-31 20:19:20.817 W/libgoldfish-rild(  466): Multi-element reporting criteria are not supported with HIDL HAL
+12-31 20:19:20.830 I/ActivityTaskManager(  534): Destroy timeout of remove-task, attempt to kill Task{850abd1 #8 type=standard A=10141:art.pureeye.vietnamesepath}
+12-31 20:19:21.009 W/libgoldfish-rild(  466): Multi-element reporting criteria are not supported with HIDL HAL
+12-31 20:19:21.513 D/MediaPlayerService(  462): OMX service is not available
+12-31 20:19:21.573 D/CentralSurfaces(  872): Received new disable state: enaihbcrso.qingr (unchanged)
+12-31 20:19:22.030 D/CCodec  (  462): allocate(c2.android.vorbis.decoder)
+12-31 20:19:22.031 I/CCodec  (  462): setting up 'default' as default (vendor) store
+12-31 20:19:22.033 I/CCodec  (  462): Created component [c2.android.vorbis.decoder]
+12-31 20:19:22.034 D/CCodecConfig(  462): read media type: audio/vorbis
+12-31 20:19:22.035 I/CCodecConfig(  462): query failed after returning 7 values (BAD_INDEX)
+12-31 20:19:22.035 D/CCodecConfig(  462): c2 config diff is Dict {
+12-31 20:19:22.035 D/CCodecConfig(  462):   c2::u32 coded.bitrate.value = 64000
+12-31 20:19:22.035 D/CCodecConfig(  462):   c2::u32 input.buffers.max-size.value = 32768
+12-31 20:19:22.035 D/CCodecConfig(  462):   c2::u32 input.delay.value = 0
+12-31 20:19:22.035 D/CCodecConfig(  462):   string input.media-type.value = "audio/vorbis"
+12-31 20:19:22.035 D/CCodecConfig(  462):   string output.media-type.value = "audio/raw"
+12-31 20:19:22.035 D/CCodecConfig(  462):   c2::u32 raw.channel-count.value = 1
+12-31 20:19:22.035 D/CCodecConfig(  462):   c2::u32 raw.sample-rate.value = 48000
+12-31 20:19:22.035 D/CCodecConfig(  462): }
+12-31 20:19:22.036 D/MediaCodec(  462): flushMediametrics
+12-31 20:19:22.036 D/CCodec  (  462): [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-31 20:19:22.036 D/CCodecConfig(  462): no c2 equivalents for durationUs
+12-31 20:19:22.036 D/CCodecConfig(  462): no c2 equivalents for csd-1
+12-31 20:19:22.036 D/CCodecConfig(  462): no c2 equivalents for flags
+12-31 20:19:22.036 D/CCodecConfig(  462): c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-31 20:19:22.036 W/Codec2Client(  462): query -- param skipped: index = 1107298332.
+12-31 20:19:22.036 D/CCodec  (  462): encoding statistics level = 0
+12-31 20:19:22.036 D/CCodec  (  462): setup formats input: AMessage(what = 0x00000000) = {
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t bitrate = 70000
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t channel-count = 1
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t max-input-size = 32768
+12-31 20:19:22.036 D/CCodec  (  462):   string mime = "audio/vorbis"
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t sample-rate = 48000
+12-31 20:19:22.036 D/CCodec  (  462): }
+12-31 20:19:22.036 D/CCodec  (  462): setup formats output: AMessage(what = 0x00000000) = {
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t channel-count = 1
+12-31 20:19:22.036 D/CCodec  (  462):   string mime = "audio/raw"
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t sample-rate = 48000
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t channel-mask = 1
+12-31 20:19:22.036 D/CCodec  (  462):   int32_t android._config-pcm-encoding = 2
+12-31 20:19:22.036 D/CCodec  (  462): }
+12-31 20:19:22.036 I/CCodecConfig(  462): query failed after returning 7 values (BAD_INDEX)
+12-31 20:19:22.036 I/MediaCodec(  462): MediaCodec will operate in async mode
+12-31 20:19:22.036 D/MediaCodec(  462): keep callback message for reclaim
+12-31 20:19:22.045 W/Codec2Client(  462): query -- param skipped: index = 1342179345.
+12-31 20:19:22.045 W/Codec2Client(  462): query -- param skipped: index = 2415921170.
+12-31 20:19:22.047 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#454] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-31 20:19:22.048 I/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#454] Created output block pool with allocatorID 16 => poolID 26 - OK
+12-31 20:19:22.048 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#454] Configured output block pool ids 26 => OK
+12-31 20:19:23.408 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#454] buffers after EOS ignored (0 us)
+12-31 20:19:23.408 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#454] buffers after EOS ignored (0 us)
+12-31 20:19:23.408 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#454] buffers after EOS ignored (0 us)
+12-31 20:19:23.827 D/MediaCodec(  462): flushMediametrics
+12-31 20:19:24.134 D/WifiClientModeImpl[90084:wlan0](  534): Start Connecting Watchdog 1
+12-31 20:19:25.227 D/MediaPlayerService(  462): OMX service is not available
+12-31 20:19:25.779 D/CCodec  (  462): allocate(c2.android.vorbis.decoder)
+12-31 20:19:25.786 I/CCodec  (  462): setting up 'default' as default (vendor) store
+12-31 20:19:25.787 I/CCodec  (  462): Created component [c2.android.vorbis.decoder]
+12-31 20:19:25.788 D/CCodecConfig(  462): read media type: audio/vorbis
+12-31 20:19:25.790 I/CCodecConfig(  462): query failed after returning 7 values (BAD_INDEX)
+12-31 20:19:25.790 D/CCodecConfig(  462): c2 config diff is Dict {
+12-31 20:19:25.790 D/CCodecConfig(  462):   c2::u32 coded.bitrate.value = 64000
+12-31 20:19:25.790 D/CCodecConfig(  462):   c2::u32 input.buffers.max-size.value = 32768
+12-31 20:19:25.790 D/CCodecConfig(  462):   c2::u32 input.delay.value = 0
+12-31 20:19:25.790 D/CCodecConfig(  462):   string input.media-type.value = "audio/vorbis"
+12-31 20:19:25.790 D/CCodecConfig(  462):   string output.media-type.value = "audio/raw"
+12-31 20:19:25.790 D/CCodecConfig(  462):   c2::u32 raw.channel-count.value = 1
+12-31 20:19:25.790 D/CCodecConfig(  462):   c2::u32 raw.sample-rate.value = 48000
+12-31 20:19:25.790 D/CCodecConfig(  462): }
+12-31 20:19:25.802 D/MediaCodec(  462): flushMediametrics
+12-31 20:19:25.802 D/CCodec  (  462): [c2.android.vorbis.decoder] buffers are bound to CCodec for this session
+12-31 20:19:25.802 D/CCodecConfig(  462): no c2 equivalents for durationUs
+12-31 20:19:25.802 D/CCodecConfig(  462): no c2 equivalents for csd-1
+12-31 20:19:25.802 D/CCodecConfig(  462): no c2 equivalents for flags
+12-31 20:19:25.802 D/CCodecConfig(  462): c2 config diff is   c2::u32 coded.bitrate.value = 70000
+12-31 20:19:25.803 W/Codec2Client(  462): query -- param skipped: index = 1107298332.
+12-31 20:19:25.803 D/CCodec  (  462): encoding statistics level = 0
+12-31 20:19:25.803 D/CCodec  (  462): setup formats input: AMessage(what = 0x00000000) = {
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t bitrate = 70000
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t channel-count = 1
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t max-input-size = 32768
+12-31 20:19:25.803 D/CCodec  (  462):   string mime = "audio/vorbis"
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t sample-rate = 48000
+12-31 20:19:25.803 D/CCodec  (  462): }
+12-31 20:19:25.803 D/CCodec  (  462): setup formats output: AMessage(what = 0x00000000) = {
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t channel-count = 1
+12-31 20:19:25.803 D/CCodec  (  462):   string mime = "audio/raw"
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t sample-rate = 48000
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t channel-mask = 1
+12-31 20:19:25.803 D/CCodec  (  462):   int32_t android._config-pcm-encoding = 2
+12-31 20:19:25.803 D/CCodec  (  462): }
+12-31 20:19:25.803 I/CCodecConfig(  462): query failed after returning 7 values (BAD_INDEX)
+12-31 20:19:25.803 I/MediaCodec(  462): MediaCodec will operate in async mode
+12-31 20:19:25.803 D/MediaCodec(  462): keep callback message for reclaim
+12-31 20:19:25.808 W/Codec2Client(  462): query -- param skipped: index = 1342179345.
+12-31 20:19:25.808 W/Codec2Client(  462): query -- param skipped: index = 2415921170.
+12-31 20:19:25.812 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#337] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+12-31 20:19:25.817 I/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#337] Created output block pool with allocatorID 16 => poolID 27 - OK
+12-31 20:19:25.817 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#337] Configured output block pool ids 27 => OK
+12-31 20:19:26.206 I/ActivityManager(  534): Force stopping art.pureeye.vietnamesepath appid=10141 user=0: from pid 2951
+12-31 20:19:26.213 D/CarrierSvcBindHelper( 1099): onHandleForceStop: [art.pureeye.vietnamesepath]
+12-31 20:19:27.044 D/CCodecBufferChannel(  462): [c2.android.vorbis.decoder#337] buffers after EOS ignored (0 us)
+12-31 20:19:27.297 I/ActivityTaskManager(  534): START u0 {flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-31 20:19:27.300 V/WindowManagerShell(  872): Transition requested: android.os.BinderProxy@5b0350c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main} topActivity=ComponentInfo{art.pur
+12-31 20:19:27.336 I/ActivityManager(  534): Start proc 2961:art.pureeye.vietnamesepath/u0a141 for next-top-activity {art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:19:27.373 I/.vietnamesepath( 2961): Late-enabling -Xcheck:jni
+12-31 20:19:27.393 I/.vietnamesepath( 2961): Using CollectorTypeCC GC.
+12-31 20:19:27.394 W/.vietnamesepath( 2961): Unexpected CPU variant for x86: x86_64.
+12-31 20:19:27.394 W/.vietnamesepath( 2961): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-31 20:19:27.449 W/ziparchive( 2961): Unable to open '/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.dm': No such file or directory
+12-31 20:19:27.449 W/ziparchive( 2961): Unable to open '/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.dm': No such file or directory
+12-31 20:19:27.452 D/nativeloader( 2961): Configuring clns-6 for other apk /data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/art.pureeye.vietnamesepath
+12-31 20:19:27.463 V/GraphicsEnvironment( 2961): ANGLE GameManagerService for art.pureeye.vietnamesepath: false
+12-31 20:19:27.463 V/GraphicsEnvironment( 2961): art.pureeye.vietnamesepath is not listed in per-application setting
+12-31 20:19:27.466 I/ActivityManager(  534): Flag disabled. Ignoring finishAttachApplication from uid: 10141. pid: 2961
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{ef125b3 com.android.cts.priv.ctsshim/10129} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{19bc770 com.android.uwb.resources/10127} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{6b83ae9 com.android.internal.display.cutout.emulation.corner/10032} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{79a436e com.android.internal.display.cutout.emulation.double/10008} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{24e6a0f com.android.healthconnect.controller/10134} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{64dea9c com.android.health.connect.backuprestore/10135} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{d509ca5 com.android.internal.systemui.navbar.gestural_wide_back/10047} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{7ab287a com.android.virtualmachine.res/10128} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{291982b com.android.carrierconfig.auto_generated_rro_vendor__/10051} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{9d1488 com.android.systemui.emulation.pixel_3_xl/10037} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{8535e21 com.android.systemui.emulation.pixel_4_xl/10036} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{b35246 com.android.systemui.emulation.pixel_fold/10014} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{78f8c07 com.android.htmlviewer/10090} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{932f134 com.android.quicksearchbox/10106} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{266bb5d com.android.federatedcompute.services/10122} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{9c24cd2 com.android.networkstack.tethering.emulator/10028} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{78ee1a3 com.android.internal.emulation.pixel_3a_xl/10003} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{7a7eca0 com.android.internal.emulation.pixel_6_pro/10012} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{58b059 com.android.internal.emulation.pixel_7_pro/10040} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{954641e com.android.internal.emulation.pixel_8_pro/10026} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{ca3f4ff com.android.internal.emulation.pixel_3a/10046} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{2af32cc com.android.internal.emulation.pixel_4a/10000} BLOCKED
+12-31 20:19:27.508 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{bdaf915 com.android.internal.emulation.pixel_6a/10044} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{f5ea42a com.android.internal.emulation.pixel_7a/10022} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{3cce21b com.android.safetycenter.resources/10139} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{702afb8 com.android.simappdialog/10078} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{dff1191 com.android.connectivity.resources/10125} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{41ad8f6 com.android.internal.display.cutout.emulation.hole/10018} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{1cd84f7 com.android.internal.display.cutout.emulation.tall/10035} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{10f0f64 com.android.modulemetadata/10097} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{57235cd com.android.internal.systemui.navbar.threebutton/10039} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{7938e82 com.android.wifi.dialog/10120} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{9cb7993 com.android.contacts/10095} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{a3d3523 com.android.camera2/10105} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{55fbdd0 com.android.launcher3/10112} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{47961c9 com.android.systemui.auto_generated_rro_vendor__/10056} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{df010ce com.android.internal.systemui.navbar.twobutton/10027} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{1aa1bef com.android.settings.intelligence/10093} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{e527a20 com.android.calendar/10101} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{3cae6fc com.android.internal.systemui.navbar.gestural_extra_wide_back/10010} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{2ad5185 com.android.systemui.emulation.pixel_3/10048} BLOCKED
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{4806bda com.android.systemui.emulation.pixel_4/10049} BLOCKED
+12-31 20:19:27.509 D/nativeloader( 2961): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksuppo
+12-31 20:19:27.509 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{26880b com.android.systemui.emulation.pixel_5/10045} BLOCKED
+12-31 20:19:27.512 D/nativeloader( 2961): InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:and
+12-31 20:19:27.512 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{15d76e8 com.android.systemui.emulation.pixel_6/10006} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{e768101 com.android.systemui.emulation.pixel_7/10038} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{b896ba6 com.android.systemui.emulation.pixel_8/10043} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{b399e7 com.android.printspooler/10077} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{5071994 com.android.dreams.basic/10086} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{f13efd9 com.android.rkpdapp/10133} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{a492c3d com.android.internal.emulation.pixel_3/10009} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{d09c32 com.android.internal.emulation.pixel_4/10019} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{915ed83 com.android.internal.emulation.pixel_5/10007} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{3063b00 com.android.internal.emulation.pixel_6/10015} BLOCKED
+12-31 20:19:27.514 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{1a14f39 com.android.internal.emulation.pixel_7/10017} BLOCKED
+12-31 20:19:27.515 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{6e8497e com.android.internal.emulation.pixel_8/10001} BLOCKED
+12-31 20:19:27.515 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{cbfdedf com.android.musicfx/10075} BLOCKED
+12-31 20:19:27.515 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{314072c com.android.providers.settings.auto_generated_rro_vendor__/10053} BLOCKED
+12-31 20:19:27.515 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{1bea5f5 com.android.printservice.recommendation/10081} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{53b7f8a com.android.dialer/10096} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{9ed89fb com.android.gallery3d/10107} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{d506a18 com.android.wifi.resources/10119} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{220ac71 com.android.theme.font.notoserifsource/10031} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{cda0a56 com.android.internal.display.cutout.emulation.waterfall/10042} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{c80cad7 com.android.nearby.halfsheet/10126} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{9676d9e com.android.inputmethod.latin/10109} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{9ee0fc4 com.android.internal.systemui.navbar.transparent/10030} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{8c29ead org.chromium.webview_shell/10100} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{e0475e2 com.android.systemui.emulation.pixel_3a_xl/10025} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{29d3d73 com.android.systemui.emulation.pixel_6_pro/10050} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{f9e6430 com.android.systemui.emulation.pixel_7_pro/10034} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{61778a9 com.android.systemui.emulation.pixel_8_pro/10020} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{a780e2e com.android.dreams.phototable/10098} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{f043dcf com.android.providers.partnerbookmarks/10085} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{cbd935c com.android.wallpaper.livepicker/10068} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{aa4007f com.android.cellbroadcastreceiver.module/10137} BLOCKED
+12-31 20:19:27.520 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{4c5f665 com.android.phone.auto_generated_rro_vendor__/10054} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{7adf3a com.android.apps.tag/10072} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{530e7eb com.android.imsserviceentitlement/10094} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{73e8948 com.android.internal.emulation.pixel_2_xl/10041} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{92493e1 com.android.internal.emulation.pixel_3_xl/10004} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{aa7b506 com.android.internal.emulation.pixel_4_xl/10016} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{b3417c7 com.android.internal.emulation.pixel_fold/10029} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{f56f1f4 com.android.bookmarkprovider/10091} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{c758d1d com.android.systemui.emulation.pixel_3a/10021} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{7a1b92 com.android.systemui.emulation.pixel_4a/10033} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{d506963 com.android.systemui.emulation.pixel_6a/10024} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{eb3960 com.android.systemui.emulation.pixel_7a/10013} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{c05e502 com.android.cts.ctsshim/10130} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{fe2de19 com.android.connectivity.resources.goldfish.overlay/10055} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{39a5ede com.android.music/10102} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{f5638bf com.android.hotspot2.osulogin/10121} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{fba8b8c com.android.internal.systemui.navbar.gestural/10011} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{33a42d5 com.android.deskclock/10103} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{5e98aea com.android.bluetoothmidiservice/10087} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{7bfa1db com.android.wallpaperpicker/10099} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{a4ad478 com.android.captiveportallogin/10080} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{b693751 com.android.internal.systemui.navbar.gestural_narrow_back/10002} BLOCKED
+12-31 20:19:27.528 I/AppsFilter(  534): interaction: PackageSetting{664dee0 art.pureeye.vietnamesepath/10141} -> PackageSetting{44d6bb6 android.auto_generated_rro_vendor__/10052} BLOCKED
+12-31 20:19:27.543 W/.vietnamesepath( 2961): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-31 20:19:27.543 W/.vietnamesepath( 2961): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-31 20:19:27.543 W/.vietnamesepath( 2961): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-31 20:19:27.543 W/.vietnamesepath( 2961): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:19:27.543 W/.vietnamesepath( 2961): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:19:27.548 I/cr_WVCFactoryProvider( 2961): Loaded version=113.0.5672.136 minSdkVersion=1 isBundle=false multiprocess=true packageId=2
+12-31 20:19:27.588 I/cr_VariationsUtils( 2961): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed_new"
+12-31 20:19:27.590 I/cr_VariationsUtils( 2961): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed"
+12-31 20:19:27.591 I/cr_VariationsUtils( 2961): Requesting new seed from IVariationsSeedServer
+12-31 20:19:27.595 I/cr_LibraryLoader( 2961): Successfully loaded native library
+12-31 20:19:27.597 I/cr_CachingUmaRecorder( 2961): Flushed 8 samples from 8 histograms.
+12-31 20:19:27.663 I/ActivityManager(  534): Start proc 2994:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {art.pureeye.vietnamesepath/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 20:19:27.697 D/MediaCodec(  462): flushMediametrics
+12-31 20:19:27.721 I/cr_WebViewApkApp( 2994): Launched version=113.0.5672.136 minSdkVersion=1 isBundle=false processName=com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 20:19:27.721 I/ActivityManager(  534): Flag disabled. Ignoring finishAttachApplication from uid: 99001. pid: 2994
+12-31 20:19:27.725 I/cr_ChildProcessService( 2994): Creating new ChildProcessService pid=2994
+12-31 20:19:27.755 E/chromium( 2961): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/art.pureeye.vietnamesepath/cache/WebView/Default/HTTP Cache/Code Cache/webui_js: No such file or directory (2)
+12-31 20:19:27.755 E/chromium( 2961): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-31 20:19:27.755 E/chromium( 2961): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/art.pureeye.vietnamesepath/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-31 20:19:27.755 E/chromium( 2961): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-31 20:19:27.755 E/chromium( 2961): [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/art.pureeye.vietnamesepath/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-31 20:19:27.755 E/chromium( 2961): [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-31 20:19:27.815 D/CoreBackPreview(  534): Window{805d927 u0 Splash Screen art.pureeye.vietnamesepath}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2e8532b, mPriority=0, mIsAnimationCallback=false}
+12-31 20:19:27.824 D/ConnectivityService(  534): requestNetwork for uid/pid:10141/2961 activeRequest: null callbackRequest: 58 [NetworkRequest [ REQUEST id=59, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:19:27.826 D/WifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=59, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:27.826 D/UntrustedWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=59, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:27.826 D/OemPaidWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=59, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:27.826 D/MultiInternetWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=59, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:27.915 D/ConnectivityService(  534): requestNetwork for uid/pid:10141/2961 activeRequest: null callbackRequest: 61 [NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:19:27.937 W/cr_media( 2961): BLUETOOTH_CONNECT permission is missing.
+12-31 20:19:27.938 W/cr_media( 2961): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-31 20:19:28.005 D/WifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:28.005 D/UntrustedWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:28.005 D/OemPaidWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:28.005 D/MultiInternetWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:28.025 I/cr_LibraryLoader( 2994): Successfully loaded native library
+12-31 20:19:28.025 I/cr_CachingUmaRecorder( 2994): Flushed 2 samples from 2 histograms.
+12-31 20:19:28.025 D/CoreBackPreview(  534): Window{85df582 u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c76c30b, mPriority=0, mIsAnimationCallback=false}
+12-31 20:19:28.029 I/cr_VariationsUtils( 2628): Seed download job already scheduled
+12-31 20:19:28.042 W/libc    ( 2994): Access denied finding property "ro.incremental.enable"
+12-31 20:19:28.165 W/OpenGLRenderer( 2961): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-31 20:19:28.415 V/WindowManagerShell(  872): onTransitionReady android.os.BinderProxy@5b0350c: {id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@f173a04} m=OPEN f=NONE leash=Surface(name=Task=9)/@0xc3dd5b1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@3a91bed} m=TO_BACK f=SHOW_WAL
+12-31 20:19:28.416 V/WindowManagerShell(  872): Transition doesn't have explicit remote, search filters for match for {id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@f173a04} m=OPEN f=NONE leash=Surface(name=Task=9)/@0xc3dd5b1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@3a91bed} 
+12-31 20:19:28.416 V/WindowManagerShell(  872): start default transition animation, info = {id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@f173a04} m=OPEN f=NONE leash=Surface(name=Task=9)/@0xc3dd5b1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@3a91bed} m=TO_BACK f=SHOW_WALLPAPER 
+12-31 20:19:28.416 V/WindowManager(  534): Sent Transition #10 createdAt=12-31 20:19:27.267 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main} topActivity=ComponentInfo{art.
+12-31 20:19:28.416 V/WindowManager(  534):     info={id=10 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{14c84e7 Task{48b85e5 #9 type=standard A=10141:art.pureeye.vietnamesepath}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x4dcb401 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{36fba90 Task{3c0a0d1 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(na
+12-31 20:19:28.854 W/chromium( 2961): [WARNING:display_webview.cc(32)] WebView overlays are enabled!
+12-31 20:19:29.040 E/SurfaceSyncGroup( 2961): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[Main]#0) as ready
+12-31 20:19:29.048 E/SurfaceSyncGroup( 2961): Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[Main]#1) as ready
+12-31 20:19:29.052 W/ziparchive(  534): Unable to open '/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.dm': No such file or directory
+12-31 20:19:29.056 I/ActivityTaskManager(  534): Displayed art.pureeye.vietnamesepath/.Main for user 0: +1s786ms
+12-31 20:19:29.240 I/ImeTracker(  534): art.pureeye.vietnamesepath:bd128de9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 20:19:29.240 I/ImeTracker(  534): art.pureeye.vietnamesepath:bd128de9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 20:19:29.346 W/InputManager-JNI(  534): Input channel object '805d927 Splash Screen art.pureeye.vietnamesepath (client)' was disposed without first being removed with the input manager!
+12-31 20:19:30.029 D/ActivityManager(  534): freezing 1659 com.android.documentsui
+12-31 20:19:30.358 I/keystore2(  175): system/security/keystore2/src/watchdog.rs:319 - Watchdog thread idle -> terminating. Have a great day.
+12-31 20:19:30.580 D/android.hardware.audio@7.1-impl.ranchu(  353): threadLoop: entering standby, frames: 1580864
+12-31 20:19:30.624 I/MediaPlayerList( 2782): init: Browsable Player list size is 0
+12-31 20:19:30.698 I/MediaPlayerList( 2782): init: Browsable Player list size is 0
+12-31 20:19:30.749 D/ActivityManager(  534): freezing 1602 com.android.music
+12-31 20:19:30.785 D/ActivityManager(  534): freezing 1926 com.android.messaging
+12-31 20:19:30.789 D/ActivityManager(  534): freezing 2245 com.android.carrierdefaultapp
+12-31 20:19:30.798 D/ActivityManager(  534): freezing 1836 com.android.imsserviceentitlement
+12-31 20:19:31.182 D/ActivityManager(  534): freezing 1314 com.android.cellbroadcastreceiver.module
+12-31 20:19:31.531 D/CentralSurfaces(  872): Received new disable state: enaihbcrso.qingr (unchanged)
+12-31 20:19:41.179 W/BpBinder( 3074): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 20:19:46.090 I/init    (    0): Service 'artd' (pid 2745) exited with status 0 oneshot service took 25.976000 seconds in background
+12-31 20:19:46.092 I/init    (    0): Sending signal 9 to service 'artd' (pid 2745) process group...
+12-31 20:19:46.815 D/ActivityManager(  534): freezing 875 com.android.permissioncontroller
+12-31 20:19:50.540 D/ActivityManager(  534): freezing 1106 com.android.settings
+12-31 20:19:50.540 D/ActivityManager(  534): freezing 2208 com.android.dynsystem:dynsystem
+12-31 20:19:50.540 D/ActivityManager(  534): freezing 2169 com.android.dynsystem
+12-31 20:19:50.540 D/ActivityManager(  534): freezing 2118 com.android.localtransport
+12-31 20:19:50.540 D/ActivityManager(  534): freezing 1608 com.android.keychain
+12-31 20:19:52.396 W/JobServiceContext(  534): Sending onNetworkChanged for a job that isn't started. JobStatus{950afd6 #u0a104/110 com.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService u=0 s=10104 NET READY}
+12-31 20:19:52.396 W/JobServiceContext(  534): Sending onNetworkChanged for a job that isn't started. JobStatus{58fb837 #u0a104/83 com.android.webview/org.chromium.android_webview.services.AwVariationsSeedFetcher u=0 s=10104 NET CHARGING READY}
+12-31 20:19:52.401 I/ActivityManager(  534): Start proc 3089:com.android.webview:webview_apk/u0a104 for service {com.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-31 20:19:52.402 I/cr_VariationsUtils( 2628): Downloading new seed
+12-31 20:19:52.457 D/nativeloader( 3089): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksuppo
+12-31 20:19:52.457 D/nativeloader( 3089): InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:and
+12-31 20:19:52.471 I/cr_WebViewApkApp( 3089): Launched version=113.0.5672.136 minSdkVersion=1 isBundle=false processName=com.android.webview:webview_apk
+12-31 20:19:52.474 I/ActivityManager(  534): Flag disabled. Ignoring finishAttachApplication from uid: 10104. pid: 3089
+12-31 20:19:52.477 I/ActivityManager(  534): Force stopping art.pureeye.vietnamesepath appid=10141 user=0: from pid 3113
+12-31 20:19:52.484 I/cr_LibraryLoader( 3089): Successfully loaded native library
+12-31 20:19:52.500 I/ActivityManager(  534): Killing 2961:art.pureeye.vietnamesepath/u0a141 (adj 0): stop art.pureeye.vietnamesepath due to from pid 3113
+12-31 20:19:52.501 I/ActivityManager(  534): Killing 2994:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a141i1 (adj 0): isolated not needed
+12-31 20:19:52.501 W/ActivityTaskManager(  534): Force removing ActivityRecord{3e9b0dc u0 art.pureeye.vietnamesepath/.Main t9 f}}: app died, no saved state
+12-31 20:19:52.502 V/WindowManagerShell(  872): Transition requested: android.os.BinderProxy@c674377 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye
+12-31 20:19:52.502 I/cr_VariationsSeedFetch( 2628): Fetched first run seed in 100 ms
+12-31 20:19:52.543 D/CarrierSvcBindHelper( 1099): onHandleForceStop: [art.pureeye.vietnamesepath]
+12-31 20:19:52.578 I/ImeTracker(  534): art.pureeye.vietnamesepath:68f1a0e5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+12-31 20:19:52.578 I/ImeTracker(  534): art.pureeye.vietnamesepath:68f1a0e5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 20:19:52.578 I/WindowManager(  534): WIN DEATH: Window{85df582 u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:19:52.580 V/ActivityManager(  534): Got obituary of 2961:art.pureeye.vietnamesepath
+12-31 20:19:52.581 W/InputManager-JNI(  534): Input channel object '85df582 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main (client)' was disposed without first being removed with the input manager!
+12-31 20:19:52.581 D/ConnectivityService(  534): releasing NetworkRequest [ REQUEST id=59, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:52.588 D/ConnectivityService(  534): releasing NetworkRequest [ REQUEST id=62, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ] (release request)
+12-31 20:19:52.623 V/WindowManager(  534): Sent Transition #11 createdAt=12-31 20:19:52.501 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=false baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pure
+12-31 20:19:52.623 V/WindowManager(  534):     info={id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{14c84e7 Task{48b85e5 #9 type=standard A=10141:art.pureeye.vietnamesepath}}} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x4dcb401 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{36fba90 Task{3c0a0d1 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER leash=Surface
+12-31 20:19:52.626 V/WindowManagerShell(  872): onTransitionReady android.os.BinderProxy@c674377: {id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@9c12c49} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x81a584d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@c34494e} m=TO_FRONT f=SHOW_
+12-31 20:19:52.626 V/WindowManagerShell(  872): Transition doesn't have explicit remote, search filters for match for {id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@9c12c49} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x81a584d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@c34494e
+12-31 20:19:52.626 V/WindowManagerShell(  872): start default transition animation, info = {id=11 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@9c12c49} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x81a584d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@c34494e} m=TO_FRONT f=SHOW_WALLPAP
+12-31 20:19:52.640 W/WindowManager(  534): Exception thrown during dispatchAppVisibility Window{85df582 u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main EXITING}
+12-31 20:19:52.648 W/ActivityManager(  534): setHasOverlayUi called on unknown pid: 2961
+12-31 20:19:53.573 I/ActivityTaskManager(  534): START u0 {flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-31 20:19:53.576 V/WindowManagerShell(  872): Transition requested: android.os.BinderProxy@6b053ac TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main} topActivity=ComponentInfo{art.pu
+12-31 20:19:53.581 I/ActivityManager(  534): Start proc 3138:art.pureeye.vietnamesepath/u0a141 for next-top-activity {art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}
+12-31 20:19:53.590 D/CoreBackPreview(  534): Window{77653ba u0 Splash Screen art.pureeye.vietnamesepath}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4fbf261, mPriority=0, mIsAnimationCallback=false}
+12-31 20:19:53.621 I/.vietnamesepath( 3138): Late-enabling -Xcheck:jni
+12-31 20:19:53.646 I/.vietnamesepath( 3138): Using CollectorTypeCC GC.
+12-31 20:19:53.647 W/.vietnamesepath( 3138): Unexpected CPU variant for x86: x86_64.
+12-31 20:19:53.647 W/.vietnamesepath( 3138): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-31 20:19:53.695 V/WindowManager(  534): Sent Transition #12 createdAt=12-31 20:19:53.570 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=art.pureeye.vietnamesepath/.Main } baseActivity=ComponentInfo{art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main} topActivity=ComponentInfo{art
+12-31 20:19:53.695 V/WindowManager(  534):     info={id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{4a4539d Task{c0d3aae #10 type=standard A=10141:art.pureeye.vietnamesepath}}} m=OPEN f=NONE leash=Surface(name=Task=10)/@0x262da47 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{36fba90 Task{3c0a0d1 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(
+12-31 20:19:53.696 V/WindowManagerShell(  872): onTransitionReady android.os.BinderProxy@6b053ac: {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@e168329} m=OPEN f=NONE leash=Surface(name=Task=10)/@0xec06662 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@64286ae} m=TO_BACK f=SHOW_WA
+12-31 20:19:53.697 V/WindowManagerShell(  872): Transition doesn't have explicit remote, search filters for match for {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@e168329} m=OPEN f=NONE leash=Surface(name=Task=10)/@0xec06662 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@64286ae}
+12-31 20:19:53.698 V/WindowManagerShell(  872): start default transition animation, info = {id=12 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@e168329} m=OPEN f=NONE leash=Surface(name=Task=10)/@0xec06662 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{android.window.IWindowContainerToken$Stub$Proxy@64286ae} m=TO_BACK f=SHOW_WALLPAPER
+12-31 20:19:53.749 W/ziparchive( 3138): Unable to open '/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.dm': No such file or directory
+12-31 20:19:53.750 W/ziparchive( 3138): Unable to open '/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.dm': No such file or directory
+12-31 20:19:53.751 D/nativeloader( 3138): Configuring clns-6 for other apk /data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/art.pureeye.vietnamesepath
+12-31 20:19:53.774 V/GraphicsEnvironment( 3138): ANGLE GameManagerService for art.pureeye.vietnamesepath: false
+12-31 20:19:53.774 V/GraphicsEnvironment( 3138): art.pureeye.vietnamesepath is not listed in per-application setting
+12-31 20:19:53.778 I/ActivityManager(  534): Flag disabled. Ignoring finishAttachApplication from uid: 10141. pid: 3138
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{ef125b3 com.android.cts.priv.ctsshim/10129} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{19bc770 com.android.uwb.resources/10127} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{6b83ae9 com.android.internal.display.cutout.emulation.corner/10032} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{79a436e com.android.internal.display.cutout.emulation.double/10008} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{24e6a0f com.android.healthconnect.controller/10134} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{64dea9c com.android.health.connect.backuprestore/10135} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{d509ca5 com.android.internal.systemui.navbar.gestural_wide_back/10047} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{7ab287a com.android.virtualmachine.res/10128} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{291982b com.android.carrierconfig.auto_generated_rro_vendor__/10051} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{9d1488 com.android.systemui.emulation.pixel_3_xl/10037} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{8535e21 com.android.systemui.emulation.pixel_4_xl/10036} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{b35246 com.android.systemui.emulation.pixel_fold/10014} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{78f8c07 com.android.htmlviewer/10090} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{932f134 com.android.quicksearchbox/10106} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{266bb5d com.android.federatedcompute.services/10122} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{9c24cd2 com.android.networkstack.tethering.emulator/10028} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{78ee1a3 com.android.internal.emulation.pixel_3a_xl/10003} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{7a7eca0 com.android.internal.emulation.pixel_6_pro/10012} BLOCKED
+12-31 20:19:53.891 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{58b059 com.android.internal.emulation.pixel_7_pro/10040} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{954641e com.android.internal.emulation.pixel_8_pro/10026} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{ca3f4ff com.android.internal.emulation.pixel_3a/10046} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{2af32cc com.android.internal.emulation.pixel_4a/10000} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{bdaf915 com.android.internal.emulation.pixel_6a/10044} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{f5ea42a com.android.internal.emulation.pixel_7a/10022} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{3cce21b com.android.safetycenter.resources/10139} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{702afb8 com.android.simappdialog/10078} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{dff1191 com.android.connectivity.resources/10125} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{41ad8f6 com.android.internal.display.cutout.emulation.hole/10018} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{1cd84f7 com.android.internal.display.cutout.emulation.tall/10035} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{10f0f64 com.android.modulemetadata/10097} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{57235cd com.android.internal.systemui.navbar.threebutton/10039} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{7938e82 com.android.wifi.dialog/10120} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{9cb7993 com.android.contacts/10095} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{a3d3523 com.android.camera2/10105} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{55fbdd0 com.android.launcher3/10112} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{47961c9 com.android.systemui.auto_generated_rro_vendor__/10056} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{df010ce com.android.internal.systemui.navbar.twobutton/10027} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{1aa1bef com.android.settings.intelligence/10093} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{e527a20 com.android.calendar/10101} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{3cae6fc com.android.internal.systemui.navbar.gestural_extra_wide_back/10010} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{2ad5185 com.android.systemui.emulation.pixel_3/10048} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{4806bda com.android.systemui.emulation.pixel_4/10049} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{26880b com.android.systemui.emulation.pixel_5/10045} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{15d76e8 com.android.systemui.emulation.pixel_6/10006} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{e768101 com.android.systemui.emulation.pixel_7/10038} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{b896ba6 com.android.systemui.emulation.pixel_8/10043} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{b399e7 com.android.printspooler/10077} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{5071994 com.android.dreams.basic/10086} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{f13efd9 com.android.rkpdapp/10133} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{a492c3d com.android.internal.emulation.pixel_3/10009} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{d09c32 com.android.internal.emulation.pixel_4/10019} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{915ed83 com.android.internal.emulation.pixel_5/10007} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{3063b00 com.android.internal.emulation.pixel_6/10015} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{1a14f39 com.android.internal.emulation.pixel_7/10017} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{6e8497e com.android.internal.emulation.pixel_8/10001} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{cbfdedf com.android.musicfx/10075} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{314072c com.android.providers.settings.auto_generated_rro_vendor__/10053} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{1bea5f5 com.android.printservice.recommendation/10081} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{53b7f8a com.android.dialer/10096} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{9ed89fb com.android.gallery3d/10107} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{d506a18 com.android.wifi.resources/10119} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{220ac71 com.android.theme.font.notoserifsource/10031} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{cda0a56 com.android.internal.display.cutout.emulation.waterfall/10042} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{c80cad7 com.android.nearby.halfsheet/10126} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{9676d9e com.android.inputmethod.latin/10109} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{9ee0fc4 com.android.internal.systemui.navbar.transparent/10030} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{8c29ead org.chromium.webview_shell/10100} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{e0475e2 com.android.systemui.emulation.pixel_3a_xl/10025} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{29d3d73 com.android.systemui.emulation.pixel_6_pro/10050} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{f9e6430 com.android.systemui.emulation.pixel_7_pro/10034} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{61778a9 com.android.systemui.emulation.pixel_8_pro/10020} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{a780e2e com.android.dreams.phototable/10098} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{f043dcf com.android.providers.partnerbookmarks/10085} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{cbd935c com.android.wallpaper.livepicker/10068} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{aa4007f com.android.cellbroadcastreceiver.module/10137} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{4c5f665 com.android.phone.auto_generated_rro_vendor__/10054} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{7adf3a com.android.apps.tag/10072} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{530e7eb com.android.imsserviceentitlement/10094} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{73e8948 com.android.internal.emulation.pixel_2_xl/10041} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{92493e1 com.android.internal.emulation.pixel_3_xl/10004} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{aa7b506 com.android.internal.emulation.pixel_4_xl/10016} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{b3417c7 com.android.internal.emulation.pixel_fold/10029} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{f56f1f4 com.android.bookmarkprovider/10091} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{c758d1d com.android.systemui.emulation.pixel_3a/10021} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{7a1b92 com.android.systemui.emulation.pixel_4a/10033} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{d506963 com.android.systemui.emulation.pixel_6a/10024} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{eb3960 com.android.systemui.emulation.pixel_7a/10013} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{c05e502 com.android.cts.ctsshim/10130} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{fe2de19 com.android.connectivity.resources.goldfish.overlay/10055} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{39a5ede com.android.music/10102} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{f5638bf com.android.hotspot2.osulogin/10121} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{fba8b8c com.android.internal.systemui.navbar.gestural/10011} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{33a42d5 com.android.deskclock/10103} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{5e98aea com.android.bluetoothmidiservice/10087} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{7bfa1db com.android.wallpaperpicker/10099} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{a4ad478 com.android.captiveportallogin/10080} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{b693751 com.android.internal.systemui.navbar.gestural_narrow_back/10002} BLOCKED
+12-31 20:19:53.892 I/AppsFilter(  534): interaction: PackageSetting{d1535d1 art.pureeye.vietnamesepath/10141} -> PackageSetting{44d6bb6 android.auto_generated_rro_vendor__/10052} BLOCKED
+12-31 20:19:53.896 D/nativeloader( 3138): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksuppo
+12-31 20:19:53.898 D/nativeloader( 3138): InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:and
+12-31 20:19:53.917 W/.vietnamesepath( 3138): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-31 20:19:53.918 W/.vietnamesepath( 3138): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-31 20:19:53.918 W/.vietnamesepath( 3138): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-31 20:19:53.918 W/.vietnamesepath( 3138): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:19:53.918 W/.vietnamesepath( 3138): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 20:19:53.920 I/cr_WVCFactoryProvider( 3138): Loaded version=113.0.5672.136 minSdkVersion=1 isBundle=false multiprocess=true packageId=2
+12-31 20:19:53.938 I/cr_VariationsUtils( 3138): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed_new"
+12-31 20:19:53.939 I/cr_VariationsUtils( 3138): Failed reading seed file "/data/user/0/art.pureeye.vietnamesepath/app_webview/variations_seed"
+12-31 20:19:53.951 I/cr_LibraryLoader( 3138): Successfully loaded native library
+12-31 20:19:53.953 I/cr_CachingUmaRecorder( 3138): Flushed 8 samples from 8 histograms.
+12-31 20:19:53.989 I/ActivityManager(  534): Start proc 3168:com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i2 for  {art.pureeye.vietnamesepath/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 20:19:53.999 I/cr_WebViewApkApp( 3168): Launched version=113.0.5672.136 minSdkVersion=1 isBundle=false processName=com.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 20:19:54.000 I/ActivityManager(  534): Flag disabled. Ignoring finishAttachApplication from uid: 99002. pid: 3168
+12-31 20:19:54.000 I/cr_ChildProcessService( 3168): Creating new ChildProcessService pid=3168
+12-31 20:19:54.066 D/ConnectivityService(  534): requestNetwork for uid/pid:10141/3138 activeRequest: null callbackRequest: 63 [NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:19:54.067 D/WifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.067 D/UntrustedWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.067 D/OemPaidWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.067 D/MultiInternetWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.080 D/ConnectivityService(  534): requestNetwork for uid/pid:10141/3138 activeRequest: null callbackRequest: 66 [NetworkRequest [ REQUEST id=67, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-31 20:19:54.081 D/WifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=67, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.081 D/UntrustedWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=67, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.081 D/OemPaidWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=67, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.081 D/MultiInternetWifiNetworkFactory(  534): got request NetworkRequest [ REQUEST id=67, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10141 RequestorUid: 10141 RequestorPkg: art.pureeye.vietnamesepath UnderlyingNetworks: Null] ]
+12-31 20:19:54.083 W/cr_media( 3138): BLUETOOTH_CONNECT permission is missing.
+12-31 20:19:54.084 W/cr_media( 3138): registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-31 20:19:54.107 I/cr_LibraryLoader( 3168): Successfully loaded native library
+12-31 20:19:54.107 I/cr_CachingUmaRecorder( 3168): Flushed 2 samples from 2 histograms.
+12-31 20:19:54.109 W/libc    ( 3168): Access denied finding property "ro.incremental.enable"
+12-31 20:19:54.157 D/CoreBackPreview(  534): Window{f2f5fcd u0 art.pureeye.vietnamesepath/art.pureeye.vietnamesepath.Main}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2d868e8, mPriority=0, mIsAnimationCallback=false}
+12-31 20:19:54.187 W/OpenGLRenderer( 3138): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-31 20:19:54.257 W/chromium( 3138): [WARNING:display_webview.cc(32)] WebView overlays are enabled!
+12-31 20:19:54.360 W/ziparchive(  534): Unable to open '/data/app/~~jsNM6ZV9n6wy_vRLNkOZdQ==/art.pureeye.vietnamesepath-9W57tVGTuW53XnqqXUlk4Q==/base.dm': No such file or directory
+12-31 20:19:54.361 I/ActivityTaskManager(  534): Displayed art.pureeye.vietnamesepath/.Main for user 0: +791ms
+12-31 20:19:54.369 D/CoreBackPreview(  534): Window{77653ba u0 Splash Screen art.pureeye.vietnamesepath EXITING}: Setting back callback null
+12-31 20:19:54.370 W/InputManager-JNI(  534): Input channel object '77653ba Splash Screen art.pureeye.vietnamesepath (client)' was disposed without first being removed with the input manager!
+12-31 20:19:54.408 I/ImeTracker(  534): art.pureeye.vietnamesepath:274faae: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 20:19:54.408 I/ImeTracker(  534): art.pureeye.vietnamesepath:274faae: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 20:19:54.693 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'browsing-topics'.", source:  (0)
+12-31 20:19:54.693 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'payment'.", source:  (0)
+12-31 20:19:54.693 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'usb'.", source:  (0)
+12-31 20:19:54.693 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'serial'.", source:  (0)
+12-31 20:19:54.693 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'hid'.", source:  (0)
+12-31 20:19:55.067 I/chromium( 3138): [INFO:CONSOLE(1)] "Deprecated API for given entry type.", source: https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092 (1)
+12-31 20:20:00.778 I/cr_MediaCodecBridge( 3138): create MediaCodec video decoder, mime video/avc
+12-31 20:20:00.779 D/MediaCodecList( 3138): codecHandlesFormat: no format, so no extra checks
+12-31 20:20:00.780 D/CCodec  ( 3138): allocate(c2.android.avc.decoder)
+12-31 20:20:00.781 I/Codec2Client( 3138): Available Codec2 services: "default" "software"
+12-31 20:20:00.782 I/CCodec  ( 3138): setting up 'default' as default (vendor) store
+12-31 20:20:00.794 I/CCodec  ( 3138): Created component [c2.android.avc.decoder]
+12-31 20:20:00.794 D/CCodecConfig( 3138): read media type: video/avc
+12-31 20:20:00.799 D/CCodecConfig( 3138): ignoring local param raw.size (0xd2001800) as it is already supported
+12-31 20:20:00.799 D/CCodecConfig( 3138): ignoring local param default.color (0x5200180b) as it is already supported
+12-31 20:20:00.801 I/CCodecConfig( 3138): query failed after returning 12 values (BAD_INDEX)
+12-31 20:20:00.801 D/CCodecConfig( 3138): c2 config diff is Dict {
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 coded.pl.level = 20496
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 coded.pl.profile = 20481
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 coded.vui.color.matrix = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 coded.vui.color.primaries = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 coded.vui.color.range = 2
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 coded.vui.color.transfer = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 default.color.matrix = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 default.color.primaries = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 default.color.range = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 default.color.transfer = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 input.buffers.max-size.value = 2097152
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 input.delay.value = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   string input.media-type.value = "video/avc"
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 output.delay.value = 8
+12-31 20:20:00.801 D/CCodecConfig( 3138):   string output.media-type.value = "video/raw"
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.color.matrix = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.color.primaries = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.color.range = 2
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.color.transfer = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.max-size.height = 240
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.max-size.width = 320
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.pixel-format.value = 35
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::i32 raw.rotation.flip = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::i32 raw.rotation.value = 0
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.sar.height = 1
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.sar.width = 1
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.size.height = 240
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2::u32 raw.size.width = 320
+12-31 20:20:00.801 D/CCodecConfig( 3138):   c2:
+12-31 20:20:00.805 I/MediaCodec( 3138): MediaCodec will operate in async mode
+12-31 20:20:00.806 D/MediaCodec( 3138): flushMediametrics
+12-31 20:20:00.806 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe35af0, reason connectToSurface
+12-31 20:20:00.806 I/MediaCodec( 3138): [c2.android.avc.decoder] setting surface generation to 3213313
+12-31 20:20:00.806 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe35af0, reason connectToSurface(reconnect)
+12-31 20:20:00.806 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe35af0, reason connectToSurface(reconnect)
+12-31 20:20:00.806 D/CCodec  ( 3138): [c2.android.avc.decoder] buffers are bound to CCodec for this session
+12-31 20:20:00.806 D/CCodecConfig( 3138): no c2 equivalents for csd-1
+12-31 20:20:00.806 D/CCodecConfig( 3138): no c2 equivalents for native-window
+12-31 20:20:00.806 D/CCodecConfig( 3138): no c2 equivalents for flags
+12-31 20:20:00.807 D/CCodecConfig( 3138): config failed => CORRUPTED
+12-31 20:20:00.807 D/CCodecConfig( 3138): c2 config diff is   c2::u32 raw.max-size.height = 1080
+12-31 20:20:00.807 D/CCodecConfig( 3138):   c2::u32 raw.max-size.width = 1920
+12-31 20:20:00.807 D/CCodecConfig( 3138):   c2::u32 raw.size.height = 1080
+12-31 20:20:00.807 D/CCodecConfig( 3138):   c2::u32 raw.size.width = 1920
+12-31 20:20:00.807 W/Codec2Client( 3138): query -- param skipped: index = 1107298332.
+12-31 20:20:00.807 D/CCodec  ( 3138): client requested max input size 1566720, which is smaller than what component recommended (2097152); overriding with component recommendation.
+12-31 20:20:00.807 W/CCodec  ( 3138): This behavior is subject to change. It is recommended that app developers double check whether the requested max input size is in reasonable range.
+12-31 20:20:00.807 D/CCodec  ( 3138): encoding statistics level = 0
+12-31 20:20:00.807 D/CCodec  ( 3138): setup formats input: AMessage(what = 0x00000000) = {
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t height = 1080
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t level = 65536
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t max-input-size = 2097152
+12-31 20:20:00.807 D/CCodec  ( 3138):   string mime = "video/avc"
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t profile = 65536
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t width = 1920
+12-31 20:20:00.807 D/CCodec  ( 3138):   Rect crop(0, 0, 1919, 1079)
+12-31 20:20:00.807 D/CCodec  ( 3138): }
+12-31 20:20:00.807 D/CCodec  ( 3138): setup formats output: AMessage(what = 0x00000000) = {
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t android._color-format = 2135033992
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t android._video-scaling = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t rotation-degrees = 0
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-standard = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-range = 2
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-transfer = 3
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t sar-height = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t sar-width = 1
+12-31 20:20:00.807 D/CCodec  ( 3138):   Rect crop(0, 0, 1919, 1079)
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t width = 1920
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t height = 1080
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t max-height = 1080
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t max-width = 1920
+12-31 20:20:00.807 D/CCodec  ( 3138):   string mime = "video/raw"
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t android._dataspace = 260
+12-31 20:20:00.807 D/CCodec  ( 3138):   int32_t color-format = 2130708361
+12-31 20:20:00.807 D/CCodec  ( 3138): }
+12-31 20:20:00.808 I/CCodecConfig( 3138): query failed after returning 12 values (BAD_INDEX)
+12-31 20:20:00.808 D/MediaCodec( 3138): keep callback message for reclaim
+12-31 20:20:00.813 W/Codec2Client( 3138): query -- param skipped: index = 1342179345.
+12-31 20:20:00.813 W/Codec2Client( 3138): query -- param skipped: index = 2415921170.
+12-31 20:20:00.813 W/Codec2Client( 3138): query -- param skipped: index = 1610614798.
+12-31 20:20:00.814 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+12-31 20:20:00.814 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Query output surface allocator returned 0 params => BAD_INDEX (6)
+12-31 20:20:00.815 I/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Created output block pool with allocatorID 18 => poolID 28 - OK
+12-31 20:20:00.815 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] Configured output block pool ids 28 => OK
+12-31 20:20:00.815 D/Codec2-OutputBufferQueue( 3138): C2SurfaceSyncMemory created 20(20)
+12-31 20:20:00.815 D/Codec2-OutputBufferQueue( 3138): remote graphic buffer migration 0/0
+12-31 20:20:00.815 D/Codec2Client( 3138): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-31 20:20:00.815 D/Codec2Client( 3138): setOutputSurface -- generation=3213313 consumer usage=0x900 sync
+12-31 20:20:00.815 D/Codec2Client( 3138): Surface configure completed
+12-31 20:20:00.951 D/ActivityManager(  534): sync unfroze 1106 com.android.settings for 10
+12-31 20:20:00.951 D/ActivityManager(  534): sync unfroze 2208 com.android.dynsystem:dynsystem for 10
+12-31 20:20:00.952 D/ActivityManager(  534): sync unfroze 2169 com.android.dynsystem for 10
+12-31 20:20:00.952 D/ActivityManager(  534): sync unfroze 2118 com.android.localtransport for 10
+12-31 20:20:00.952 D/ActivityManager(  534): sync unfroze 1608 com.android.keychain for 10
+12-31 20:20:01.014 D/CCodecConfig( 3138): c2 config diff is   c2::u32 output.delay.value = 5
+12-31 20:20:01.014 D/Codec2-OutputBufferQueue( 3138): set max dequeue count 15 from update
+12-31 20:20:01.168 D/CCodecConfig( 3138): c2 config diff is   c2::u32 raw.color.matrix = 1
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.color.primaries = 1
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.color.transfer = 3
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.height = 1080
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.left = 0
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.top = 0
+12-31 20:20:01.168 D/CCodecConfig( 3138):   c2::u32 raw.crop.width = 1920
+12-31 20:20:02.512 D/ActivityManager(  534): freezing 1723 android.process.acore
+12-31 20:20:02.780 D/ActivityManager(  534): freezing 3089 com.android.webview:webview_apk
+12-31 20:20:02.842 W/BpBinder( 3275): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 20:20:06.636 I/chromium( 3138): [INFO:CONSOLE(31)] "Allow attribute will take precedence over 'allowfullscreen'.", source: https://vietnamese.pureeye.art/film.js?v=7804281b (31)
+12-31 20:20:06.941 I/chromium( 3138): [INFO:CONSOLE(26)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube-nocookie.com') does not match the recipient window's origin ('https://vietnamese.pureeye.art').", source: https://vietnamese.pureeye.art/film.js?v=7804281b (26)
+12-31 20:20:07.239 I/chromium( 3138): [INFO:CONSOLE(26)] "Failed to execute 'postMessage' on 'DOMWindow': The target origin provided ('https://www.youtube-nocookie.com') does not match the recipient window's origin ('https://vietnamese.pureeye.art').", source: https://vietnamese.pureeye.art/film.js?v=7804281b (26)
+12-31 20:20:07.328 I/chromium( 3138): [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-31 20:20:07.675 I/chromium( 3138): [INFO:CONSOLE(1005)] "The deviceorientation events are blocked by permissions policy. See https://github.com/w3c/webappsec-permissions-policy/blob/master/features.md#sensor-features", source: https://www.youtube-nocookie.com/s/player/e03ac44d/player_embed_es6_tcl.vflset/en_US/base.js (1005)
+12-31 20:20:08.660 W/cr_media( 3138): Requires MODIFY_AUDIO_SETTINGS and RECORD_AUDIO. No audio device will be available for recording
+12-31 20:20:08.747 I/chromium( 3138): [INFO:CONSOLE(1)] "Failed to create WebGPU Context Provider", source:  (1)
+12-31 20:20:17.614 W/cr_MediaCodecBridge( 3138): Releasing: c2.android.avc.decoder
+12-31 20:20:17.614 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe37d00, reason connectToSurface
+12-31 20:20:17.614 I/MediaCodec( 3138): [c2.android.avc.decoder] setting surface generation to 3213314
+12-31 20:20:17.614 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe37d00, reason connectToSurface(reconnect)
+12-31 20:20:17.614 D/SurfaceUtils( 3138): connecting to surface 0x7820cfe37d00, reason connectToSurface(reconnect)
+12-31 20:20:17.615 D/Codec2-OutputBufferQueue( 3138): C2SurfaceSyncMemory created 20(20)
+12-31 20:20:17.615 D/Codec2-OutputBufferQueue( 3138): remote graphic buffer migration 0/0
+12-31 20:20:17.615 D/Codec2Client( 3138): setOutputSurface -- failed to set consumer usage (6/BAD_INDEX)
+12-31 20:20:17.615 D/Codec2Client( 3138): setOutputSurface -- generation=3213314 consumer usage=0x900 sync
+12-31 20:20:17.616 D/Codec2Client( 3138): Surface configure completed
+12-31 20:20:17.616 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe35af0, reason disconnectFromSurface
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.617 D/CCodecBufferChannel( 3138): [c2.android.avc.decoder#947] MediaCodec discarded an unknown buffer
+12-31 20:20:17.618 W/cr_MediaCodecBridge( 3138): Codec released
+12-31 20:20:17.622 D/SurfaceUtils( 3138): disconnecting from surface 0x7820cfe37d00, reason disconnectFromSurface
+12-31 20:20:17.622 D/MediaCodec( 3138): flushMediametrics
+12-31 20:20:17.622 D/MediaCodec( 3138): flushMediametrics
+12-31 20:20:17.622 W/MediaCodec( 3138): no metrics handle found
+12-31 20:20:18.692 W/BpBinder( 3352): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 1106 com.android.settings
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 2208 com.android.dynsystem:dynsystem
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 2169 com.android.dynsystem
+12-31 20:20:20.965 D/ActivityManager(  534): freezing 2118 com.android.localtransport
+12-31 20:20:20.966 D/ActivityManager(  534): freezing 1608 com.android.keychain
+12-31 20:20:47.682 W/BpBinder( 3368): Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.

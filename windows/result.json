@@ -1,0 +1,112 @@
+[
+ [
+  "first start: page",
+  true,
+  "Xin ch\u00e0o!\n0\ndays in a row\n0/300\nlessons finished\n0\nwords and sentences in traini"
+ ],
+ [
+  "first start: voices of the first level are on the device",
+  true,
+  "1064"
+ ],
+ [
+  "first start: voices in lesson s01",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "first start: voices in lesson t01",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/t/....mp3\"}"
+ ],
+ [
+  "first start: voices in lesson d03",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "first start: #/advanced",
+  true,
+  ""
+ ],
+ [
+  "first start: #/read/rd-02/2",
+  true,
+  ""
+ ],
+ [
+  "first start: #/exam",
+  true,
+  ""
+ ],
+ [
+  "first start: #/tones",
+  true,
+  ""
+ ],
+ [
+  "first start: #/offline",
+  true,
+  ""
+ ],
+ [
+  "newest page",
+  true,
+  "7804281b"
+ ],
+ [
+  "app mark",
+  true,
+  ""
+ ],
+ [
+  "voices came from inside the program",
+  true,
+  ""
+ ],
+ [
+  "the website is shown",
+  true,
+  ""
+ ],
+ [
+  "film from YouTube in the app",
+  true,
+  "{\"here\":\"#/videos/t01\",\"frame\":true,\"answers\":6,\"at\":null,\"first\":\"{\\\"event\\\":\\\"onReady\\\",\\\"info\\\":null,\\\"channel\\\":\\\"widget\\\",\\\"id\\\":1}\"}"
+ ],
+ [
+  "save a film from GitHub",
+  true,
+  "1 | \u2713 Saved on this device. It plays without internet.\nRemove"
+ ],
+ [
+  "without internet: page",
+  true,
+  ""
+ ],
+ [
+  "saved film without internet",
+  true,
+  "{\"t\":5.873039,\"w\":1280,\"from\":\"/off/video/f_s01_sd.mp4\"}"
+ ],
+ [
+  "without internet: voices",
+  true,
+  "{\"played\":5,\"good\":5,\"from\":\"https://vietnamese.pureeye.art/off/audio/nf/....mp3\"}"
+ ],
+ [
+  "without internet: #/advanced",
+  true,
+  ""
+ ],
+ [
+  "without internet: #/exam/A1/l",
+  true,
+  ""
+ ],
+ [
+  "all steps done",
+  true,
+  ""
+ ]
+]
