@@ -1,0 +1,22 @@
+[package]
+name = "vietnamese-path"
+version = "1.0.1"
+edition = "2021"
+description = "Vietnamese Path: learn Vietnamese, also without internet"
+publish = false
+
+[dependencies]
+wry = "0.58.2"
+tao = "0.38.0"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_UI_WindowsAndMessaging", "Win32_UI_Shell", "Win32_Foundation"] }
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
